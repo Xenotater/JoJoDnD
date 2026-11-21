@@ -8,6 +8,7 @@ import AuthProvider from "./Components/Auth/AuthProvider";
 import {CookiesProvider} from "next-client-cookies/server";
 import {NextIntlClientProvider} from "next-intl";
 import ToastControllerProvider from "./Components/Layout/Toasts/ToastControllerProvider";
+import { GoogleTagManager } from '@next/third-parties/google'
 
 const playfair = Playfair({
   variable: "--font-playfair",
@@ -36,6 +37,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <GoogleTagManager gtmId="GTM-W4X4DX7H" />
       </head>
       <body className={`${playfair.variable} ${kameron.variable}`}>
         <CookiesProvider>
