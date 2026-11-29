@@ -1,7 +1,62 @@
 {
   "patches": [
     {
+      "version": "2.0.0",
+      "type": "website",
+      "title": "The Rewrite",
+      "date": "2026-12-31",
+      "notes": [
+        {
+          "content": "Completely rewrote the entire site from scratch using a new framework",
+          "notes": [
+            "This will allow for much more consistency, stability, and maintainability, making it significantly easier to fix existing features and create new ones."
+          ]
+        },
+        {
+          "content": "Imported all changes relating to the new 1.14 update for the system",
+          "notes": [
+            "This included adding support for multiple Class Variants, rather than just Standard and Modular, since Abridged now exists.",
+            "This also added a new section to the Rules page, and some improvements to the responsiveness of those tabs was necessary to support that."
+          ]
+        },
+        {
+          "content": "Added several long-desired quality of life features",
+          "notes": [
+            "A site-wide search bar that can allow you to easily find definitions for most things by name.",
+            "A preview window that shows up while hovering over most links and search results that allows you to peek at their definition without re-navigating.",
+            "A filter modal in most content lists that allows you to filter the items by type, source, etc."
+          ]
+        },
+        {
+          "content": "The Community Resources page now allows for direct upload and management of your own resources",
+          "notes": [
+            "This requires an approval process, but should make creating resources much easier compared to the previous process of manually sending the information to an admin.",
+            "As more are anticipated, Community Resources are now sortable and searchable, and can be 'liked' or 'upvoted' by users to boost their ranking in the default \"Top\" sort.",
+            "Existing resources will need to be assigned to a user account, please contact an admin to associate your resources."
+          ]
+        },
+        {
+          "content": "Added support for more future QoL additions",
+          "notes": [
+            "Translations are supported more broadly and easily.",
+            {
+              "content": "The editor can support multiple sheet styles.",
+              "notes": ["Our classic \"Standard\" style is the only one currently, but we have plans for more such as the \"5e\" style and potentially more."]
+            }
+          ]
+        },
+        {
+          "content": "Made several more improvements to security and consistency in the backend",
+          "notes": [
+            "Images are now hosted in an S3 bucket, rather than the horrible inefficiency of being stored as text in the database.",
+            "Passwords use a more secure hashing method. We don't believe the previous method resulted in any compromised accounts, but the new method is better and more standard. Your password will be updated automatically upon logging in."
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.14.0",
+      "type": "system",
       "title": "The Class Overhaul",
       "date": "2026-12-31",
       "notes": [
@@ -12,6 +67,7 @@
     },
     {
       "version": "1.13.1",
+      "type": "system",
       "date": "2025-07-07",
       "notes": [
         {
@@ -40,6 +96,7 @@
     },
     {
       "version": "1.13.0",
+      "type": "system",
       "title": "The Rules and Races Overhaul",
       "date": "2025-06-03",
       "notes": [
@@ -102,6 +159,7 @@
     },
     {
       "version": "1.12.3",
+      "type": "system",
       "date": "2025-01-27",
       "notes": [
         {
@@ -168,6 +226,7 @@
     },
     {
       "version": "1.12.2.4",
+      "type": "website",
       "date": "2024-10-19",
       "notes": [
         {
@@ -194,6 +253,7 @@
     },
     {
       "version": "1.12.2.1",
+      "type": "website",
       "date": "2024-09-10",
       "notes": [
         {
@@ -208,6 +268,7 @@
     },
     {
       "version": "1.12.2",
+      "type": "system",
       "date": "2024-09-09",
       "notes": [
         {
@@ -259,6 +320,7 @@
     },
     {
       "version": "1.12.1.7",
+      "type": "website",
       "date": "2024-08-22",
       "notes": [
         {
@@ -284,6 +346,7 @@
     },
     {
       "version": "1.12.1.6",
+      "type": "website",
       "date": "2024-08-17",
       "notes": [
         {
@@ -308,6 +371,7 @@
     },
     {
       "version": "1.12.1.4",
+      "type": "website",
       "date": "2024-08-04",
       "notes": [
         {
@@ -323,6 +387,7 @@
     },
     {
       "version": "1.12.1",
+      "type": "system",
       "date": "2024-07-16",
       "notes": [
         {
@@ -365,6 +430,7 @@
     },
     {
       "version": "1.12.0.1",
+      "type": "website",
       "date": "2024-06-03",
       "notes": [
         {
@@ -376,6 +442,7 @@
     },
     {
       "version": "1.12.0",
+      "type": "system",
       "title": "The Modular Update",
       "date": "2024-06-03",
       "notes": [
@@ -424,6 +491,7 @@
     },
     {
       "version": "1.11.7.2",
+      "type": "website",
       "date": "2024-05-01",
       "notes": [
         {
@@ -434,6 +502,7 @@
     },
     {
       "version": "1.11.7",
+      "type": "system",
       "date": "2024-05-01",
       "notes": [
         {
@@ -452,6 +521,7 @@
     },
     {
       "version": "1.11.6",
+      "type": "system",
       "date": "2024-04-16",
       "notes": [
         {
@@ -466,6 +536,7 @@
     },
     {
       "version": "1.11.5",
+      "type": "system",
       "date": "2024-04-10",
       "notes": [
         {
@@ -505,6 +576,7 @@
     },
     {
       "version": "1.11.1.1",
+      "type": "website",
       "date": "2024-03-15",
       "notes": [
         {
@@ -521,6 +593,7 @@
     },
     {
       "version": "1.11.1",
+      "type": "system",
       "date": "2024-03-15",
       "notes": [
         {
@@ -548,6 +621,7 @@
     },
     {
       "version": "1.11.0",
+      "type": "system",
       "title": "The \"Smaller\" Update",
       "date": "2024-02-18",
       "notes": [
@@ -594,6 +668,7 @@
     },
     {
       "version": "1.10.1",
+      "type": "system",
       "date": "2023-11-09",
       "notes": [
         {
@@ -614,6 +689,7 @@
     },
     {
       "version": "1.10.0.2",
+      "type": "website",
       "date": "2023-10-07",
       "notes": [
         {
@@ -629,6 +705,7 @@
     },
     {
       "version": "1.10.0.1",
+      "type": "website",
       "date": "2023-10-05",
       "notes": [
         {
@@ -648,6 +725,7 @@
     },
     {
       "version": "1.10.0",
+      "type": "system",
       "title": "The Here-And-There Rework",
       "date": "2023-10-04",
       "notes": [
@@ -684,6 +762,7 @@
     },
     {
       "version": "1.9.1",
+      "type": "system",
       "date": "2023-08-18",
       "notes": [
         {
@@ -718,6 +797,7 @@
     },
     {
       "version": "1.9.0",
+      "type": "system",
       "title": "The High-Level Stand Overhaul",
       "date": "2023-08-01",
       "notes": [
@@ -752,16 +832,19 @@
     },
     {
       "version": "1.8.1.2",
+      "type": "website",
       "date": "2023-06-14",
       "notes": ["Reworded the text on the Community Resources button to be more clear", "Removed any discord discriminators since they're mostly not a thing anymore", "Fixed some spelling errors within several feats"]
     },
     {
       "version": "1.8.1.1",
+      "type": "website",
       "date": "2023-06-03",
       "notes": ["Changed the image representing Non-Supernatural classes"]
     },
     {
       "version": "1.8.1",
+      "type": "system",
       "date": "2023-06-03",
       "notes": [
         {
@@ -781,6 +864,7 @@
     },
     {
       "version": "1.8.0.1",
+      "type": "website",
       "date": "2023-05-29",
       "notes": [
         {
@@ -792,6 +876,7 @@
     },
     {
       "version": "1.8.0",
+      "type": "system",
       "title": "The Ripple & Spin Rework",
       "date": "2023-05-29",
       "notes": [
@@ -805,6 +890,7 @@
     },
     {
       "version": "1.7.0.2",
+      "type": "website",
       "date": "2023-04-12",
       "notes": [
         {
@@ -816,6 +902,7 @@
     },
     {
       "version": "1.7.0.1",
+      "type": "website",
       "date": "2023-04-11",
       "notes": [
         {
@@ -828,6 +915,7 @@
     },
     {
       "version": "1.7.0",
+      "type": "system",
       "title": "The Undead Rework",
       "date": "2023-04-11",
       "notes": [
@@ -845,6 +933,7 @@
     },
     {
       "version": "1.6.1.2",
+      "type": "website",
       "date": "2023-04-05",
       "notes": [
         {
@@ -860,6 +949,7 @@
     },
     {
       "version": "1.6.1.1",
+      "type": "website",
       "date": "2023-03-29",
       "notes": [
         "Fixed a logic issue with the editor's autofill for Stand stat multiplication caused by the toggle added in v1.6.0.1",
@@ -873,6 +963,7 @@
     },
     {
       "version": "1.6.1",
+      "type": "system",
       "date": "2023-03-29",
       "notes": [
         {
@@ -887,6 +978,7 @@
     },
     {
       "version": "1.6.0.2",
+      "type": "website",
       "date": "2023-03-05",
       "notes": [
         {
@@ -898,6 +990,7 @@
     },
     {
       "version": "1.6.0.1",
+      "type": "website",
       "date": "2023-03-04",
       "notes": [
         {
@@ -912,6 +1005,7 @@
     },
     {
       "version": "1.6.0",
+      "type": "system",
       "title": "The Familiar System",
       "date": "2023-03-04",
       "notes": [
@@ -927,6 +1021,7 @@
     },
     {
       "version": "1.5.1.2",
+      "type": "website",
       "date": "2023-02-17",
       "notes": [
         {
@@ -938,6 +1033,7 @@
     },
     {
       "version": "1.5.1.1",
+      "type": "website",
       "date": "2023-02-17",
       "notes": [
         {
@@ -949,6 +1045,7 @@
     },
     {
       "version": "1.5.1",
+      "type": "system",
       "date": "2023-02-17",
       "notes": [
         "Added a new item to the rules section, Speed Duels",
@@ -960,6 +1057,7 @@
     },
     {
       "version": "1.5.0",
+      "type": "system",
       "title": "The Weapon Rework",
       "date": "2023-01-26",
       "notes": [
@@ -991,10 +1089,12 @@
       ]
     },
     {
+      "type": "system",
       "date": "2022-12-30",
       "notes": ["Tweaked Scarflesh, Stoneflesh, and Catlike Agility", "Replaced the old description for summoning a Revenge Stand, which should've been removed in the last update", "Fixed a couple of typos"]
     },
     {
+      "type": "system",
       "title": "The Revenge-Type Rework",
       "date": "2022-12-27",
       "notes": [
@@ -1022,6 +1122,7 @@
       ]
     },
     {
+      "type": "system",
       "title": "The Hive-Type Rework",
       "date": "2022-10-24",
       "notes": [
@@ -1049,10 +1150,12 @@
       ]
     },
     {
+      "type": "website",
       "date": "2022-09-27",
       "notes": ["Fixed wide images breaking the image box on character sheets", "Moved the editor's login button and made it much more obvious", "Improved button spacing for mobile and wider desktops", "Tidied up a few things on the main page and navbar"]
     },
     {
+      "type": "website",
       "date": "2022-09-23",
       "notes": [
         "Added ads to the site to support hosting costs, our goal is for these to be as non-intrusive as possible so please let us know if you have any issues with their placement/content.",
@@ -1066,10 +1169,12 @@
       ]
     },
     {
+      "type": "website",
       "date": "2022-09-06",
       "notes": ["You can now create an account and save your characters on the website, rather than needing to import/export data or recreate it everytime. Your sheets are now accessible from anywhere!", "The import/export options still exist, for those who want to use them or for sharing your sheets with others.", "The overall layout and functionality of the editor has been improved."]
     },
     {
+      "type": "system",
       "date": "2022-08-29",
       "notes": [
         "Ranged Attack has been almost completely changed for balance and flavor purposes",
@@ -1081,10 +1186,12 @@
       ]
     },
     {
+      "type": "website",
       "date": "2022-06-06",
       "notes": ["Passions have been buffed slightly to give more proficiencies, check the website for more details."]
     },
     {
+      "type": "website",
       "date": "2022-02-11",
       "notes": [
         {
@@ -1094,6 +1201,7 @@
       ]
     },
     {
+      "type": "website",
       "title": "The Editor",
       "date": "2022-02-04",
       "notes": [
@@ -1104,6 +1212,7 @@
       ]
     },
     {
+      "type": "website",
       "title": "Website Launch",
       "date": "2022-01-30",
       "notes": [
@@ -1115,16 +1224,19 @@
     },
     {
       "version": "0.51",
+      "type": "system",
       "date": "2021-10-11",
       "notes": ["The module document has been updated and polished after significant playtesting", "Work on the website has begun"]
     },
     {
       "version": "0.03",
+      "type": "system",
       "date": "2020-07-05",
       "notes": ["First \"complete\" version of the document complete."]
     },
     {
       "version": "0",
+      "type": "system",
       "title": "The Beginning",
       "date": "2019-12-07",
       "notes": ["Work on the module first began"]

@@ -18,6 +18,7 @@ export type ResourceSort = "A-Z" | "Top" | "New";
 
 export interface PatchNote {
   version?: string;
+  type: "system" | "website";
   title?: string;
   date: Date;
   notes: (string | NestedNote)[];
