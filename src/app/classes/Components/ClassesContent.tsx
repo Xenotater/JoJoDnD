@@ -74,27 +74,23 @@ export default function ClassesContent({data}: {data: ClassData | undefined}) {
       </div>
       {(varData.hDice || varData.dc || varData.aDice) &&
         <div className="flex flex-wrap gap-2 max-w-[65%] m-auto justify-center text-center">
-          <div className="flex flex-wrap grow gap-2 justify-center">
-            {varData.hDice &&
-              <>
-                <span className="min-w-[35%]"><b>Hit Dice:</b> {varData.hDice}</span>
-                <span className="min-w-[35%]"><b>Max Hp Increase:</b> {diceParse(varData.hDice).max} + Con</span>
-              </>
-            }
-          </div>
-          <div className="flex flex-wrap grow gap-2 justify-center">
-            {varData.aDice &&
-              <>
-                <span className="min-w-[35%]"><b>Attack Dice:</b> {varData.aDice[0]}</span>
-                <span className="min-w-[55%]"><b>Attack Dice past Level 11:</b> {varData.aDice[1]}</span>
-              </>
-            }
-          </div>
-          <div className="flex flex-wrap grow gap-2 justify-center">
-            {varData.dc &&
-              <span className="min-w-[55%]"><b>{varData.dcName ?? "DC"}:</b> {varData.dc}</span>
-            }
-          </div>
+          {varData.hDice &&
+            <div className="flex flex-wrap grow gap-2 justify-center">
+              <span className="min-w-[35%]"><b>Hit Dice:</b> {varData.hDice}</span>
+              <span className="min-w-[35%]"><b>Max Hp Increase:</b> {varData.maxHp ?? `${diceParse(varData.hDice).max} + Con`}</span>
+            </div>
+          }
+          {varData.aDice &&
+            <div className="flex flex-wrap grow gap-2 justify-center">
+              <span className="min-w-[35%]"><b>Attack Dice:</b> {varData.aDice[0]}</span>
+              <span className="min-w-[55%]"><b>Attack Dice past Level 11:</b> {varData.aDice[1]}</span>
+            </div>
+          }
+          {varData.dc &&
+            <div className="flex flex-wrap grow gap-2 justify-center">
+                <span className="min-w-[55%]"><b>{varData.dcName ?? "DC"}:</b> {varData.dc}</span>
+            </div>
+          }
         </div>
       }
       <div>

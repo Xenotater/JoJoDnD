@@ -253,8 +253,8 @@
             },
             {
               "nameExt": "Stand (Abridged)",
-              "hDice": "1d12 + 3",
-              "aDice": ["2d8", "3d10"],
+              "maxHp": "15 + Con",
+              "aDice": ["2d8", "3d8"],
               "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Range</u> may not be increased past 20 (2 meters).",
               "mults": [5, 4, 4, 2, 5, 3],
               "levels": [
@@ -285,7 +285,7 @@
                 },
                 {},
                 {
-                  "other": ["Attack Dice Increases to 3d10"]
+                  "other": ["Attack Dice Increases to 3d8"]
                 },
                 {
                   "other": ["Ability Score Improvement"]
@@ -482,6 +482,70 @@
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
                 }
               ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "10 + Con",
+              "aDice": ["2d6", "2d8"],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except for <u>Power</u> and <u>Durability</u>. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Power</u> and <u>Durability</u> may not be increased past their initial values.",
+              "mults": [4, 4, 4, 11, 4, 4],
+              "levels": [
+                {
+                  "abilities": ["Custom Ability", "Armored Stand", "OR", "Detached Senses", "OR"],
+                  "feats": ["Skirmisher"]
+                },
+                {
+                  "abilities": ["Slippery", "Melee Barrage", "OR", "Precise Force", "OR", "Ranged Attack"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Distant Defense", "OR", "Doubled Range", "OR", "Improved Awareness"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"],
+                  "feats": ["Aura of Awareness", "OR", "Commentator", "OR", "Level-Headed"]
+                },
+                {
+                },
+                {
+                  "other": ["Attack Dice Increases to 2d8"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Improved Slippery", "OR", "Perfected Standsense"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
+                }
+              ]
             }
           ],
           "otherCols": [
@@ -653,6 +717,71 @@
                 {
                   "abilities": ["Zealous Focus"],
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "7 + Con",
+              "aDice": ["2d6", "3d6"],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except for <u>Precision</u>. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +20</li><li>Classic Progression: 6d4 (or 15) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Precision</u> may not be increased past its initial values.",
+              "mults": [4, 3, 5, 6, 4, 3],
+              "levels": [
+                {
+                  "abilities": ["Programmed Stand", "Custom Ability"]
+                },
+                {
+                  "abilities": ["Armored Stand", "OR", "Doubled Range", "OR", "Self-Preservation"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Stand Marking", "OR"],
+                  "feats": ["Oblivious Facade"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"],
+                  "feats": ["Consistent Skills", "OR", "Ever Vigilant", "OR", "Motivated"]
+                },
+                {
+                },
+                {
+                  "other": ["Attack Dice Increases to 2d8"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Zealous Focus"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
                 }
               ]
             }
@@ -828,6 +957,70 @@
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
                 }
               ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "7 + Con",
+              "aDice": ["1d8", "1d10"],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Power</u> and <u>Durability</u> may not be increased past their initial values.",
+              "mults": [2, 4, 2, 5, 4, 6],
+              "levels": [
+                {
+                  "abilities": ["Custom Ability", "Defensive Ability", "OR", "Mobile Ability"]
+                },
+                {
+                  "abilities": ["Slippery", "OR", "Subtle Assistance", "Self-Acclimation", "OR"],
+                  "feats": ["Resilient"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Enhanced Custom Ability"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ultimate Stand Ability"]
+                },
+                {
+                  "other": ["Attack Dice Increases to 1d10"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Second Nature"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
+                }
+              ]
             }
           ],
           "otherCols": [
@@ -996,6 +1189,69 @@
                 {
                   "abilities": ["Condensed Material", "OR", "Fleeting Invulnerability"],
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "12 + Con",
+              "aDice": ["2d6", "3d6"],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>",
+              "mults": [4, 4, 6, 6, 4, 4],
+              "levels": [
+                {
+                  "abilities": ["Anchored Stand", "Custom Ability"]
+                },
+                {
+                  "abilities": ["Confident Provocation", "Detached Senses", "OR", "Doubled Range", "OR", "Immense Resistance"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Armored Stand", "OR", "Camouflage", "OR", "Juggernaut"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"],
+                  "feats": ["Energy Imbuement", "OR", "Object Stand", "OR", "Massive Stand", "OR", "Specialized Stand Senses"]
+                },
+                {
+                },
+                {
+                  "other": ["Attack Dice Increases to 3d6"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Condensed Material", "OR", "Fleeting Invulnerability"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
                 }
               ]
             }
@@ -1182,6 +1438,70 @@
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
                 }
               ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "15 + Con",
+              "aDice": ["2d8", "3d10"],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +20</li><li>Classic Progression: 6d4 (or 15) + Level of Stand User you're becoming</li></ul>",
+              "mults": [5, 4, 5, 6, 4, 4],
+              "levels": [
+                {
+                  "abilities": ["Custom Ability", "Armored Stand", "OR", "Immense Range", "OR", "Stand Marking"]
+                },
+                {
+                  "abilities": ["Confident Provocation"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Reckless Attack"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"],
+                  "feats": ["Burst", "OR", "Brutality", "OR", "Ever Vigilant"]
+                },
+                {
+                },
+                {
+                  "other": ["Attack Dice Increases to 3d10"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Hit List"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
+                }
+              ]
             }
           ],
           "otherCols": [
@@ -1355,6 +1675,70 @@
                 {
                   "abilities": ["Fleeting Invulnerability", "OR", "Regenerative Surge"],
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "12 + Con",
+              "aDice": ["1d10", "2d8"],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except for <u>Range</u>. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Range</u> may not be increased past 0.",
+              "mults": [4, 4, 5, 0, 4, 4],
+              "levels": [
+                {
+                  "abilities": ["Anchored Stand", "Custom Ability"]
+                },
+                {
+                  "abilities": ["Confident Provocation"],
+                  "feats": ["Equalizer", "Energy Imbuement", "OR", "Weapon Feat"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Melee Barrage", "OR", "Ranged Attack", "OR", "Senselink"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"],
+                  "feats": ["Anchored Immunity", "OR", "Resilient"]
+                },
+                {
+                },
+                {
+                  "other": ["Attack Dice Increases to 2d8"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Fleeting Invulnerability", "OR", "Regenerative Surge"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
                 }
               ]
             }
@@ -1542,6 +1926,81 @@
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
                 }
               ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": "10 + Con",
+              "aDice": ["1d10", "2d8"],
+              "other": [
+                {
+                  "name": "Swarm Attacks",
+                  "content": [
+                    "<p id='Swarm_Attacks'>While you may still make regular Stand Melee Attacks using your Stand's Attack Dice, you may also choose to instead use an Attack to force a target within Melee Range of at least 2 of your Stand Instances to make a Saving Throw against a Swarm Attack.",
+                    "<p>Choose one of the three following Saving Throws: Strength, Dexterity, or Constitution. Your target must make a Saving Throw of the chosen type (NOT using their Stand stats) with a DC of 8 + Proficiency Bonus + either your Strength or Dexterity Modifier (NOT Power or Precision). When you make a Swarm Attack, you may choose between the following options:</p>",
+                    "<p><ul class='list-disc'><li>Precise Swarm: 1d8 + Power Modifier damage (this damage increases to 2d6 at Level 11). Your opponent takes full damage if they fail the Saving Throw, or half if they succeed.</li><li>Violent Swarm: 1d12 + Power Modifier damage (this damage increases to 2d10 at Level 11). Your opponent takes full damage if they fail the Saving Throw, or none if they succeed.</li></ul></p>",
+                    "<p>This Ability's damage can be a type that you and your DM agree fits for your Stand. When you attack using less than half of the current (not total) instances of your Stand, your target has Advantage on the Saving Throw.</p>",
+                    "<p>Because Stand stats cannot be used for the Save, Stand Damage Reduction cannot be applied to the damage taken from Swarm Attacks."
+                  ]
+                }
+              ],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>",
+              "mults": [4, 3, 4, 9, 4, 4],
+              "levels": [
+                {
+                  "abilities": ["Split Stand", "Custom Ability"]
+                },
+                {
+                  "abilities": ["Surrounding Swarm", "Detached Senses", "OR", "Doubled Range", "OR", "Immense Resistance"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Armored Stand", "OR", "Immense Range", "OR", "Slippery"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Special Ability"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "feats": ["Menacing Aura", "OR", "Powerful Presence", "OR", "Unstoppable Willpower"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "other": ["Swarm Attack Dice increases to 2dx and Attack Dice increases to 2d8"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {},
+                {},
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {},
+                {
+                  "abilities": ["Great Recall"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
+                }
+              ]
             }
           ],
           "otherCols": [
@@ -1725,6 +2184,83 @@
                   "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
                 }
               ]
+            },
+            {
+              "nameExt": "Stand (Abridged)",
+              "maxHp": ["10 + Con"],
+              "other": [
+                {
+                  "name": "Act Types",
+                  "content": [
+                    "<p>Each time you gain a new Act, you must choose what type it is from the following list. Your Act Type determines the Attack Dice, Ability Score Multipliers, and Class Features gained for that Act.</p>",
+                    "<div class='flex flex-wrap gap-2 w-full justify-center text-center'><div class='flex flex-wrap gap-2'><div class='border-2 border-(--border) rounded-sm flex flex-col w-[275px] justify-evenly gap-1 p-2'><b>Close-Range</b><span>You gain <preview href='/abilities/Feat of Power'>Feat of Power</preview></span><span>Your Range Score may not go above 20</span><span>Attack Dice: 2d6 (3d6 past Level 11)</span><b>Ability Score Multipliers</b><table class='table-striped table-borders table-minor min-w-[200px] ml-auto mr-auto'><thead><tr><th>Stat</th><th>Multiplier</tr></thead><tbody><tr><td>Power</td><td>Str x4</td></tr><tr><td>Precision</td><td>Dex x4</td></tr><tr><td>Durability</td><td>Con x4</td></tr><tr><td>Range</td><td>Int x2</td></tr><tr><td>Speed</td><td>Wis x5</td></tr><tr><td>Stand Energy</td><td>Cha x3</td></tr></tbody></table></div><div class='border-2 border-(--border) rounded-sm flex flex-col w-[275px] justify-evenly gap-1 p-2'><b>Long-Range</b><span>You gain <preview href='/abilities/Slippery'>Slippery</preview></span><span>You may not increase your Power or Durability when Leveling Up.</span><span>Attack Dice: 1d10 (2d8 past Level 11)</span><b>Ability Score Multipliers</b><table class='table-striped table-borders table-minor min-w-[200px] ml-auto mr-auto'><thead><tr><th>Stat</th><th>Multiplier</tr></thead><tbody><tr><td>Power</td><td>Str x4</td></tr><tr><td>Precision</td><td>Dex x4</td></tr><tr><td>Durability</td><td>Con x4</td></tr><tr><td>Range</td><td>Int x9</td></tr><tr><td>Speed</td><td>Wis x4</td></tr><tr><td>Stand Energy</td><td>Cha x4</td></tr></tbody></table></div></div><div class='flex flex-wrap gap-2'><div class='border-2 border-(--border) rounded-sm flex flex-col w-[275px] justify-evenly gap-1 p-2'><b>Ability-Focused</b><span>You gain <preview href='/feats/Resilient'>Resilient</preview></span><span>You may not increase your Power or Durability when Leveling Up.</span><span>Attack Dice: 1d6 (1d8 past Level 11)</span><b>Ability Score Multipliers</b><table class='table-striped table-borders table-minor min-w-[200px] ml-auto mr-auto'><thead><tr><th>Stat</th><th>Multiplier</tr></thead><tbody><tr><td>Power</td><td>Str x2</td></tr><tr><td>Precision</td><td>Dex x3</td></tr><tr><td>Durability</td><td>Con x2</td></tr><tr><td>Range</td><td>Int x4</td></tr><tr><td>Speed</td><td>Wis x4</td></tr><tr><td>Stand Energy</td><td>Cha x6</td></tr></tbody></table></div><div class='border-2 border-(--border) rounded-sm flex flex-col w-[275px] justify-evenly gap-1 p-2'><b>Remote-Focused</b><span>You gain <preview href='/abilities/Programmed Stand'>Programmed Stand</preview></span><span>You may not increase your Precision when Leveling Up. If someone activates your Remote trigger, you may switch to your Remote-Focused Act as a Reaction.</span><span>Attack Dice: 1d12 (2d8 past Level 11)</span><b>Ability Score Multipliers</b><table class='table-striped table-borders table-minor min-w-[200px] ml-auto mr-auto'><thead><tr><th>Stat</th><th>Multiplier</tr></thead><tbody><tr><td>Power</td><td>Str x4</td></tr><tr><td>Precision</td><td>Dex x3</td></tr><tr><td>Durability</td><td>Con x4</td></tr><tr><td>Range</td><td>Int x5</td></tr><tr><td>Speed</td><td>Wis x4</td></tr><tr><td>Stand Energy</td><td>Cha x3</td></tr></tbody></table></div></div></div>"
+                  ]
+                }
+              ],
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except those restricted by each Act's Type. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>You put all of the points into each Act. When you gain a new Act, you may retroactively increase the stats of it to match its Level.",
+              "levels": [
+                {
+                  "abilities": ["Act 1 (Long Range)", "Custom Ability (Separate for each Act)"]
+                },
+                {
+                  "abilities": ["Armored Stand (Acts 1 and 3)", "OR", "Detached Senses (All Acts)", "Agile Stand (Acts 1 and 3)", "OR", "Distant Defense (Acts 1 and 2)"]
+                },
+                {
+                  "abilities": ["Act Modifier", "OR", "Melee Barrage (Acts 1 and 3)", "OR", "Ranged Attack (Acts 1 and 2)"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Act 2 (Ability-Focused)"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Act 3 (Close-Range)"]
+                },
+                {
+                  "other": ["Attack Dice increases for all Acts"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["<preview href='/artifacts/Stand Arrow#requiem'>The Requiem Quietly Plays</preview>", "Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Instant Swap", "OR", "Act 4 (Variant Rule)"],
+                  "other": ["<preview href='/artifacts/Heaven'>Heaven Calls</preview>"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Dice",
+                  "level": ["1dx", "1dx", "2dx", "3dx", "3dx", "4dx", "5dx", "5dx", "6dx", "7dx", "7dx", "8dx", "9dx", "9dx", "10dx", "11dx", "11dx", "12dx", "13dx", "13dx"]
+                }
+              ]
             }
           ],
           "otherCols": [
@@ -1795,7 +2331,8 @@
               "feats": ["Quick on your Feet", "OR", "Resilient", "OR", "Specialized Save"]
             },
             {
-              "feats": ["Trained Combatant", "Agility Feat", "OR", "Damage Type Feat"]
+              "feats": ["Trained Combatant", "Agility Feat", "OR", "Damage Type Feat"],
+              "other": ["Ability Score Improvement"]
             },
             {
               "other": ["Gain another Class Feature from a previous Level"]
@@ -1912,6 +2449,81 @@
                   "abilities": ["Perfected Ripple"]
                 }
               ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "12 + Con",
+              "levels": [
+                {
+                  "abilities": ["Ripple Basics", "Custom Ripple Technique", "Healing Ripple", "Spiritual Ripple (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Confident Provocation", "Sunshield", "Ripple Fighting Style"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Ripple Perception", "Rippling Weapon", "Elemental Overdrive", "OR", "Sendo Overdrive", "OR", "Sunlight Yellow Overdrive"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Enhanced Custom Ripple Technique"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                  "feats": ["Adrenaline Rush", "OR", "Skirmisher", "OR", "Veteran Sprinter"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Quick on your Feet", "OR", "Resilient", "OR", "Specialized Save"]
+                },
+                {
+                  "feats": ["Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Perfected Ripple"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Phys. Bonus",
+                  "level": ["", "+1", "", "+1", "", "+1", "", "+1", "", "+1", "", "+1", "", "+1", "", "+1", "", "+1", "", "+1"]
+                },
+                {
+                  "name": "Unarmed Dice",
+                  "level": ["2d8", "2d8", "2d8", "2d8", "2d10", "2d10", "2d10", "2d10", "2d10", "2d12", "2d12", "2d12", "2d12", "2d12", "3d10", "3d10", "3d10", "3d10", "3d10", "3d10"]
+                }
+              ]
             }
           ]
         },
@@ -1986,7 +2598,7 @@
             },
             {
               "feats": ["Trained Combatant"],
-              "other": ["Ability Score Improvement"]
+              "other": ["Gain another Class Feature from a previous Level"]
             },
             {
               "feats": ["Familiar Synergy", "OR", "Specialized Save", "OR", "Weapon Attribute Specialist"]
@@ -2087,12 +2699,87 @@
                   "abilities": ["Perfected Spiral"]
                 }
               ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "10 + Con",
+              "levels": [
+                {
+                  "abilities": ["Spin Basics", "Custom Spin Technique", "Forced Motion", "Sculpt Sphere", "Spiritual Spin (Variant Rule)"],
+                  "feats": ["Equalizer"]
+                },
+                {
+                  "abilities": ["Spin Fighting Style", "Return to Sender", "Harden Flesh"]
+                },
+                {
+                  "abilities": ["Wrist Memory", "Medicinal Spin", "OR", "Muscle Contraction", "OR", "Tendon Twister"],
+                  "feats": ["Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Enhanced Custom Spin Technique"]
+                },
+                {
+                  "abilities": ["Preparing For Infinity"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "feats": ["Calculating", "OR", "Enfeebler", "OR", "Familiar Bond"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Burst", "OR", "Combat Medic", "OR", "Focus"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Perfected Spiral"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Pro. in Spin",
+                  "level": ["x1", "x1", "x1", "x1", "x1", "x1", "x2", "x2", "x2", "x2", "x2", "x2", "x2", "x3", "x3", "x3", "x3", "x3", "x3", "x3"]
+                },
+                {
+                  "name": "Spin Dice",
+                  "level": [1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6]
+                }
+              ]
             }
           ],
           "otherCols": [
             {
               "name": "Pro. in Spin",
-              "level": ["x1", "x1", "x1", "x1", "x1", "x1", "x2", "x2", "x2", "x2", "x2", "x2", "x3", "x3", "x3", "x3", "x3", "x3", "x3", "x3"]
+              "level": ["x1", "x1", "x1", "x1", "x1", "x1", "x2", "x2", "x2", "x2", "x2", "x2", "x2", "x3", "x3", "x3", "x3", "x3", "x3", "x3"]
             },
             {
               "name": "Spin Dice",
@@ -2249,6 +2936,76 @@
                 },
                 {
                   "abilities": ["Revelation"]
+                }
+              ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "7 + Con",
+              "levels": [
+                {
+                  "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Divination Fighting Style", "Commune", "OR", "Soul Read", "OR"],
+                  "feats": ["Familiar Bond"]
+                },
+                {
+                  "abilities": ["Disaster's Flow", "Fortune(ate)", "OR", "Scrying"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"],
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Faster Rituals", "OR", "Thread Reader", "OR", "Weaken Spirit"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "feats": ["Aura of Awareness", "Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Calculating", "OR", "Ever Vigilant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Revelation"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Max Insight per Creature",
+                  "level": ["3", "3", "4", "4", "4", "5", "5", "5", "6", "6", "6", "7", "7", "7", "8", "8", "8", "9", "10", "10"]
                 }
               ]
             }

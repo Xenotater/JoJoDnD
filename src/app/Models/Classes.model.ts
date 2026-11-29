@@ -8,6 +8,7 @@ export interface ClassData {
   examples?: string[];
   links?: string[];
   hDice?: string;
+  maxHp?: string;
   dcName?: string;
   dc?: string;
   aDice?: string[];
