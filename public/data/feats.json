@@ -158,9 +158,8 @@
       "name": "Exemplar",
       "desc": "You're an inspiring person that leads by example and you serve as a model for others to look up to.",
       "effects": [
-        "At any time, you may give 1 point of Inspiration to anyone you can see or hear as a Free Action.",
-        "You may give out an amount of points of Inspiration equal to your Proficiency Bonus per Long Rest.",
-        "If you give a point of Inspiration to someone using this Feat, they may use a Free Action to give it to someone they can see or hear. You can only use a single point of Inspiration from the same Exemplar each Long Rest, but if you give your point of Inspiration to someone else you can gain another one. The Inspiration expires if not used by the end of the next Long Rest."
+        "At any time, you may give 1 point of Teamwork or Determination to anyone that can see or hear you as a Free Action. Each creature can only gain 1 point of either this way per Long Rest. Points of Determination gained this way can exceed one's maximum. If the point is not used before the end of the target's next Long Rest, it is lost.",
+        "You may use this Feat an amount of times equal to your Charisma Modifier per Long Rest."
       ],
       "tags": ["Active", "Buff", "Limited Uses"]
     },
@@ -197,14 +196,14 @@
     {
       "name": "Heart of Lies",
       "desc": "You've defeated countless enemies and overcome all challenges presented to you, dropping every foe in your way.",
-      "effects": ["When an enemy dies and you have damaged it at least once, roll a d4. If you roll a 3 or 4, you gain a point of Inspiration."],
+      "effects": ["When an enemy dies and you have damaged it at least once since its last Long Rest, you gain a point of Determination, up to your maximum."],
       "prereq": "Cannot have Heart of Truth",
       "tags": ["Passive", "Other", "Has Prerequisite"]
     },
     {
       "name": "Heart of Truth",
       "desc": "You've gone through a lot in life. You've witnessed struggle, pain, and possibly even death itself. You've seen the absolute worst of Humanity. and that is why it is of absolute importance that you achieve your goals.",
-      "effects": ["Whenever you or an ally within 5 meters of you uses a point of Inspiration, you may roll a d4. If you roll a 3 or 4, the spent point is regained."],
+      "effects": ["Whenever you or an ally within 5 meters of you uses a point of Determination or Teamwork, you may use a Reaction to roll a d6. If you roll a 3 or higher, the spent point is regained."],
       "prereq": "Cannot have Heart of Lies",
       "tags": ["Passive", "Other", "Has Prerequisite"]
     },

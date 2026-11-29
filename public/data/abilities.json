@@ -681,7 +681,7 @@
       "classes": ["Rip"],
       "desc": [
         "You may use this Action when you touch a living creature, or a Ripple conductor. After performing this Action, you are no longer able to spend Ripple Points or use any Ripple Class Features. Your Strength, Dexterity, and Constitution Scores all drop to 3, and you lose a point of each Score for every additional 10 seconds that pass. This stat reduction cannot be slowed, reduced, or reversed, and you die when your physical stats drop to 0.",
-        "Your target gains a permanent stat increase of +4 to a physical stat of their choice, and a +2 to the other physical stats. Additionally, your target has Advantage on all d20 rolls for the next 10 minutes and gains all of your Inspiration, if you have any."
+        "Your target gains a permanent stat increase of +4 to a physical stat of their choice, and a +2 to the other physical stats. This can exceed their maximum Ability Scores. Additionally, your target has Advantage on all d20 rolls for the next 10 minutes and gains all of your Teamwork, as well as your Determination up to their maximum."
       ],
       "tags": ["Ripple", "Active", "Other"]
     },

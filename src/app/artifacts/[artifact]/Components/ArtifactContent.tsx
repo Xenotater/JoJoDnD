@@ -17,7 +17,7 @@ export default function ArtifactContent({data}: {data: ArtifactData | undefined}
       <div className="flex flex-col items-center">
         <FancyImage type="border" className="mb-2 max-w-[80%] max-h-[40vh] w-auto" src={`/images/artifacts/${cleanName(data.name)}.webp`} alt={data.name}/>
         {data.lore &&
-          <i className="text-center">{data.lore}</i>
+          <HTMLInclusiveText as={"i"} className="text-center" text={data.lore}/>
         }
       </div>
       <div>
