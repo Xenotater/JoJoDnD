@@ -162,7 +162,7 @@
             {
               "subheading": "Determination",
               "details": [
-                "Determination is a consumable attribute that allows you to reroll any d20 roll that you didn't like the result of, taking the higher result. You spend 1 Determination for each d20 reroll, and you keep all modifiers used on the roll initially (Advantage/Disadvantage, bonuses, penalties, extra dice, etc). You can reroll as many times as you have Determination left, and  have a maximum amount of Determination equal to 2 + your Charisma Modifier (minimum of 1) each play session, with it refilling at the start of a new session.",
+                "Determination is a consumable attribute that allows you to reroll any d20 roll that you didn't like the result of, taking the higher result. You spend 1 Determination for each d20 reroll, and you keep all modifiers used on the roll initially (Advantage/Disadvantage, bonuses, penalties, extra dice, etc). You can reroll as many times as you have Determination left, and  have a maximum amount of Determination equal to 2 + your Charisma Modifier (minimum of 1) which refills each Long Rest.",
                 "Determination is a resource that both Player Characters and Non-Player Characters get."
                 ]
             },
