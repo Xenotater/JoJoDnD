@@ -123,7 +123,7 @@
         "name": "Leadership Experience",
         "desc": "You have Proficiency in two of the following: Bluff, Diplomacy, Perception, Presence, Supernatural, or Vibe."
       },
-      "alt": "Proficiency in the other mental Saving Throw (Int, Wis, Cha) you didn't pick.",
+      "alt": "Proficiency in the other Mental Saving Throw (Int, Wis, Cha) you didn't pick.",
       "tags": ["Int", "Wis", "Cha", "Bluff", "Diplomacy", "Perception", "Presence", "Supernatural", "Vibe", "Saving Throw"]
     },
     {
@@ -177,7 +177,7 @@
       "desc": "Students aim to learn about and gain experience in a wide variety of things, exploring what they'd like to do with their future.",
       "examples": ["High School Students", "College Students"],
       "saves": "You are Proficient in any two Saving Throws of your choice.",
-      "ability": "You get +2 to one stat of your choice, +1 to three stats of your choice, and -1 to two stats of your choice.",
+      "ability": "You get +2 to one Stat of your choice, +1 to three Stats of your choice, and -1 to two Stats of your choice.",
       "custom": {
         "name": "Constant Improvement",
         "desc": "You have Proficiency in three Skills of your choice."

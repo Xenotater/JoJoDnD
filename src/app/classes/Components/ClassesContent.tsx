@@ -32,7 +32,7 @@ export default function ClassesContent({data}: {data: ClassData | undefined}) {
 
   return (
     <div className="w-full h-full flex flex-col gap-4 mb-4">
-      <div className="w-full flex justify-between">
+      <div className="w-full flex flex-wrap-reverse xs:flex-nowrap justify-between">
         <ContentHeading className="underline mb-0">{varData.nameExt ? `${varData.name} ${varData.nameExt}` : varData.name}</ContentHeading>
         {data.variants &&
           <select className="mt-1 border rounded-sm h-min p-2 bg-white" value={variant} onChange={(e) => setVariant(e.target.value)}>

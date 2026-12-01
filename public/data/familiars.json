@@ -16,7 +16,7 @@
         },
         {
           "name": "Rolling Familiar Stats",
-          "content": ["<p>When rolling stats for a Familiar, roll their physical stats and Wisdom the same as you would for any other character.", "For Intelligence and Charisma, roll 2d6 + 2 and drop the lowest d6.</p>"]
+          "content": ["<p>When rolling Stats for a Familiar, roll their physical Stats and Wisdom the same as you would for any other character.", "For Intelligence and Charisma, roll 2d6 + 2 and drop the lowest d6.</p>"]
         },
         {
           "name": "Creature Size",
@@ -659,7 +659,7 @@
       },
       {
         "name": "Animal Instincts",
-        "desc": ["Your Familiar has a +4 bonus to any Vibe Checks made against a creature that they've just met for the first time. Additionally, they grant a +4 bonus to your Initiative rolls."]
+        "desc": ["Your Familiar has a +4 bonus to any Vibe Checks made against a creature that they've just met for the first time. Additionally, they grant a +4 bonus to your Initiative Rolls."]
       },
       {
         "name": "Camouflage",

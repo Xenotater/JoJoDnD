@@ -45,13 +45,15 @@
             {
               "subheading": "Ability Scores",
               "details": [
-                "Ability Scores measure the basic physical and mental aspects of your character. Are they strong? Wise? Tough? These values reflect those generalized attributes. You may also see them commonly called \"stats\" or \"scores\".",
+                "Ability Scores measure the basic physical and mental aspects of your character. Are they strong? Wise? Tough? These values reflect those generalized attributes. You may also see them commonly called \"Stats\" or \"Scores\".",
                 "For most Humans, the lowest an Ability Score can naturally be is 6, and the maximum is 20. However, there are ways to increase a Score further through means such as <preview href='/abilities/Undead%20Nature'>Undeath</preview>, <preview href='/classes/Ripple'>The Ripple</preview>, and the <preview href='/feats/Superhuman'>Superhuman</preview> Feat."
               ],
               "compactDetails": [
+                "<u><b>Physical Stats</b></u>",
                 "<b>Strength (Str):</b> A measure of your ability to lift, move, or perform other feats of physical might. A character with high Strength can lift large rocks, throw a ball a great distance, and have an easier time dealing with effects that would restrict their movement.",
                 "<b>Dexterity (Dex):</b> A measure of your ability to dodge, move swiftly, sneak, balance, and perform delicate tasks. A character with high Dexterity can sneak effectively, walk on a tightrope, pickpocket, and have an easier time dealing with effects that would deal damage in an area like explosives.",
                 "<b>Constitution (Con):</b> A measure of your ability to take hits, shrug off harmful toxins, and exert yourself for long periods. A character with high Constitution can take more damage before going down, run for many kilometers with ease, survive more easily in extreme climates, and have an easier time dealing with toxins and effects that cause decay.",
+                "<br/><u><b>Mental Stats</b></u>",
                 "<b>Intelligence (Int):</b> A measure of your ability to recall information, think critically, and deduce information. A character with high Intelligence can recall specific and relevant information, solve a puzzle or mystery, and have an easier time dealing with effects that change their perception or involve illusions or psychic abilities.",
                 "<b>Wisdom (Wis):</b> A measure of your ability to perceive, think creatively, and use practical problem solving skills. A character with high Wisdom can detect someone's movement from several rooms away, think of using a bedsheet as a makeshift rope, track a person or animal, and have an easier time dealing with effects related to someone's willpower.",
                 "<b>Charisma (Cha):</b> A measure of your ability to socially influence others through charm, wit, and a few well-placed words. A character with high Charisma can persuade someone to do them a favor, intimidate someone out of a fight, tell a convincing lie, hold the attention of a group, and have an easier time dealing with effects that would Possess or influence them."
@@ -68,7 +70,7 @@
               "subheading": "Stand Ability Scores and Modifiers",
               "details": [
                 "<preview href='/classes/Stands'>Stands</preview> also have their own attributes, determined by the Ability Scores of their User and which type of Stand they are.",
-                "Unlike regular characters, Stands gain points upon Levelling-Up which may be spread between their Ability Scores as desired to increase them.",
+                "Unlike regular characters, Stands gain points upon Leveling Up which may be spread between their Ability Scores as desired to increase them.",
                 "Stand Ability Modifiers are still calculated using these scores, but use a simpler formula of x/10 rounded down."
               ],
               "compactDetails": [
@@ -211,7 +213,7 @@
             {
               "subheading": "Ranged Effects",
               "details": [
-                "Some mechanics, such as ranged weapons, senses, and other wide-area effects, may have specific ranges that they're most effective in. This is often notated in the form \"SR/LR\", where SR and LR are the Short and Long Ranges of the effect, respectively. When targeting the Short Range, Checks and Attack Rolls may be made normally. However, when targeting the Long Range, Checks and Attack Rolls are made with Disadvantage.",
+                "Some mechanics, such as ranged weapons, senses, and other wide-area effects, may have specific Ranges that they're most effective in. This is often notated in the form \"SR/LR\", where SR and LR are the Short and Long Ranges of the effect, respectively. When targeting the Short Range, Checks and Attack Rolls may be made normally. However, when targeting the Long Range, Checks and Attack Rolls are made with Disadvantage.",
                 "For example, when firing a pistol, which has the Ranged (20/60) attribute, you can fire at anything within its Short Range of 20m normally, or anything within 20-60m with Disadvantage."
               ]
             },
@@ -291,13 +293,13 @@
             {
               "subheading": "Abilities",
               "details": [
-                "<a href='/abilities'>Abilities</a> are the core Features available to a <a href='/classes'>Class</a>. Compared to <a href='/feats'>Feats</a>, Abilities tend to be more specific and restricted, and are only able to be gained by Levelling-Up in a Class that has access to them."
+                "<a href='/abilities'>Abilities</a> are the core Features available to a <a href='/classes'>Class</a>. Compared to <a href='/feats'>Feats</a>, Abilities tend to be more specific and restricted, and are only able to be gained by Leveling Up in a Class that has access to them."
               ]
             },
             {
               "subheading": "Feats",
               "details": [
-                "<a href='/feats'>Feats</a> are more general, typically not <a href='/classes'>Class</a>-specific Features that give you access to special techniques and bonuses. You always have an amount of Feats equal to your Proficiency Bonus, and can take any that you meet the prerequisite for. Sometimes you may gain a Feat while Levelling-Up in a Class. Feats gained through Levelling-Up do not count against the number you may have based on your PB.",
+                "<a href='/feats'>Feats</a> are more general, typically not <a href='/classes'>Class</a>-specific Features that give you access to special techniques and bonuses. You always have an amount of Feats equal to your Proficiency Bonus, and can take any that you meet the prerequisite for. Sometimes you may gain a Feat while Leveling Up in a Class. Feats gained through Leveling Up do not count against the number you may have based on your PB.",
                 "You may switch out your PB-based Feats anytime you Level-Up.",
                 "If you have an <preview href='/classes/Act-Type'>Act-Type Stand</preview> or <preview href='/classes/Stands#Substands'>Substand</preview>, you may use any Feats you have that you meet the prerequisite for with that Stand. Feats are not form-specific, unlike the <a href='/abilities'>Abilities</a> you gain with these Stands."
               ]
@@ -335,13 +337,13 @@
               ],
               "other": [
                 "Characters should be built roughly in this order:",
-                "<ol class='list-decimal'><li>Roll and assign Stats using your DM's preferred method</li><li>Choose your character's <a href='/passions'>Passion</a> and Proficiencies</li><li>Note the Features of your character's <a href='/races'>Race</a></li><li>Choose a number of <a href='/feats'>Feats</a> equal to your character's Proficiency Bonus</li><li>Choose which Class(es) your character will be playing and note the Features gained from it at your starting Level</li><li>Determine your characters Hit Points, Armor Class, and other smaller stats based on your previous choices</li><li>Talk to your DM regarding your Starting Equipment, the setting, and your character's backstory</li><li>If your character is a <preview href='/classes/Stands'>Stand User</preview>, determine your Stand's stats as well and figure out how you want its Ability to function</li></ol>"
+                "<ol class='list-decimal'><li>Roll and assign Stats using your DM's preferred method</li><li>Choose your character's <a href='/passions'>Passion</a> and Proficiencies</li><li>Note the Features of your character's <a href='/races'>Race</a></li><li>Choose a number of <a href='/feats'>Feats</a> equal to your character's Proficiency Bonus</li><li>Choose which Class(es) your character will be playing and note the Features gained from it at your starting Level</li><li>Determine your characters Hit Points, Armor Class, and other smaller Stats based on your previous choices</li><li>Talk to your DM regarding your Starting Equipment, the setting, and your character's backstory</li><li>If your character is a <preview href='/classes/Stands'>Stand User</preview>, determine your Stand's Stats as well and figure out how you want its Ability to function</li></ol>"
               ]
             }
           ]
         },
         {
-          "heading": "Leveling-Up",
+          "heading": "Leveling Up",
           "items": [
             {
               "subheading": "Milestone Leveling",
@@ -353,7 +355,7 @@
               "subheading": "Experience Leveling",
               "details": [
                 "Experience (Exp) is a point value that determines when a character can Level-Up, rather than relying on reaching story milestones. Experience can be gained from several sources, including as a reward for completing quests or objectives, or defeating an enemy.",
-                "It is important to be careful with Experience gain, as having it too readily available may result in players going on unnecessary side-quests to, for example, kill every rat in the city, just for Experience, or generally become higher Level than they're meant to be for combat balance. It may be advised for the Dungeon Master to set a Level cap, allowing players to gain more Exp but not Levelling-Up until they hit a requisite milestone, finding a happy medium between the two methods of Levelling.",
+                "It is important to be careful with Experience gain, as having it too readily available may result in players going on unnecessary side-quests to, for example, kill every rat in the city, just for Experience, or generally become higher Level than they're meant to be for combat balance. It may be advised for the Dungeon Master to set a Level cap, allowing players to gain more Exp but not Leveling Up until they hit a requisite milestone, finding a happy medium between the two methods of Leveling.",
                 "The chart below shows the total Exp needed to reach a corresponding Level, as well as the corresponding Proficiency Bonus at that Level."
               ],
               "other": [
@@ -395,7 +397,7 @@
             {
               "subheading": "Modular Classes",
               "details": [
-                "Your Dungeon Master may desire to use Modular characters, rather than using the normal Level-Up tables. Modular characters still gain Class Features when Levelling-Up, but will often instead gain the \"{Classname} Feature\" <a href='/abilities?search=feature'>Ability</a>. This special Ability allows you to choose from any of the Features associated with a Class, so long as you meet any listed prerequisites. If the Feature specifies that it can be taken multiple times, you may take one you've taken before."
+                "Your Dungeon Master may desire to use Modular characters, rather than using the normal Level-Up tables. Modular characters still gain Class Features when Leveling Up, but will often instead gain the \"{Classname} Feature\" <a href='/abilities?search=feature'>Ability</a>. This special Ability allows you to choose from any of the Features associated with a Class, so long as you meet any listed prerequisites. If the Feature specifies that it can be taken multiple times, you may take one you've taken before."
               ]
             },
             {
@@ -424,7 +426,7 @@
             {
               "subheading": "Initiative",
               "details": [
-                "Turn order is determined by an Initiative roll, a special Skill Check made by all characters at the start of combat. A d20 is rolled, then the Dexterity and Wisdom Modifiers are added to the result. Turns proceed in order from highest Initiative to lowest. For ties between a player and an NPC, the player should typically go first. For ties between players, they may decide who goes first.",
+                "Turn order is determined by an Initiative Roll, a special Skill Check made by all characters at the start of combat. A d20 is rolled, then the Dexterity and Wisdom Modifiers are added to the result. Turns proceed in order from highest Initiative to lowest. For ties between a player and an NPC, the player should typically go first. For ties between players, they may decide who goes first.",
                 "The start of each round of Turns is called the Top of Initiative. Many per-round effects, such as Stand Damage Reduction, regeneration, and more, reset or occur at the Top of Initiative."
               ]
             },
@@ -524,7 +526,7 @@
                 "These actions aren't necessarily common parts of your Action Economy and function in unique ways."
               ],
               "compactDetails": [
-                "<b>Hold Turn:</b> Allows you to choose to take your Turn later in the round than your Initiative roll would normally have you act. Specifically, you may choose one of your allies to act after their Turn. When taking this action, you may choose whether or not to take this order for just this round or the entire encounter.",
+                "<b>Hold Turn:</b> Allows you to choose to take your Turn later in the round than your Initiative Roll would normally have you act. Specifically, you may choose one of your allies to act after their Turn. When taking this action, you may choose whether or not to take this order for just this round or the entire encounter.",
                 "<b>Ready:</b> Allows you to choose a predetermined <u>Action</u> to take at a later point, instead of on your Turn, in response to something happening. When the trigger occurs, you may then expend your <u>Reaction</u> to execute the <u>Action</u> you specified.",
                 "<b>Use an Object:</b> The Economy consumed to use an object greatly depends on what kind of object is being used, and how. Complicated objects may take a full <u>Action</u> to use, while less complicated ones may only take a single <u>Attack</u> or <u>Bonus Action</u>."
               ]
@@ -586,7 +588,7 @@
             {
               "subheading": "Resistances, Immunities, and Vulnerabilities",
               "details": [
-                "Some characters are particularly weak or strong against certain types of damage. There are several ways to achieve this, depending on what <a href='/classes'>Class</a>, <a href='/abilities'>Abilities</a>, and <a href='/feats'>Feats</a> your character has. <b>Vulnerability</b> to a damage type causes you to take double the damage dealt to you, while <b>Resistance</b> causes you to take half. <b>Immunity</b> to a type causes you to take no damage from it at all.",
+                "Some characters are particularly weak or strong against certain types of damage. There are several ways to achieve this, depending on what <a href='/classes'>Class</a>, <a href='/abilities'>Abilities</a>, and <a href='/feats'>Feats</a> your character has. <b>Vulnerability</b> to a Damage Type causes you to take double the damage dealt to you, while <b>Resistance</b> causes you to take half. <b>Immunity</b> to a type causes you to take no damage from it at all.",
                 "These attributes may not stack with each other. You may not be doubly Resistant to a type of damage, nor may you use a Resistance to cancel out a Vulnerability."
               ]
             },
@@ -627,7 +629,7 @@
               "compactDetails": [
                 "<b>Blinded:</b> Blind creatures cannot see, failing any sight-based Skill Check. Melee Attacks and Ranged Attacks in Short Range made by Blinded creatures are at Disadvantage, and they automatically fail any Ranged Attacks at Long Range. Attacks targeting Blinded creatures are at Advantage. Creatures with a different way of sensing their surroundings (such as <preview href='/abilities/Ripple%20Perception'>Ripple Perception</preview> or <preview href='/feats/Additional%20Sense'>Additional Sense</preview>) are immune to the penalties of Blindness so long as what they try to detect is within range.",
                 "<b>Charmed:</b> Charmed creatures cannot attack or willingly harm the creature Charming them. The creature causing Charmed can make a single Charisma Skill Check at Advantage against one or more creatures Charmed by them each turn as a Free Action, able to command them if they beat a DC of 10 + Charisma Modifier + Proficiency Bonus of the target. Charmed creatures cannot be ordered to do anything that would cause harm to themselves.",
-                "<b>Confused:</b> Confused creatures have Disadvantage to all mental (Int, Wis, Cha) Skill Checks, Saving Throws, and Attack Rolls. In addition, they cannot perceive anything outside of a range of 5 + their Perception Bonus (minimum 2) in meters away from them. The Disadvantage does not apply to rolls made to remove Confusion.",
+                "<b>Confused:</b> Confused creatures have Disadvantage to all Mental (Int, Wis, Cha) Skill Checks, Saving Throws, and Attack Rolls. In addition, they cannot perceive anything outside of a range of 5 + their Perception Bonus (minimum 2) in meters away from them. The Disadvantage does not apply to rolls made to remove Confusion.",
                 "<b>Deafened:</b> Deafend creatures cannot hear, automatically failing any Skill Check that uses their hearing. If they are Flanked, those Flanking it get Advantage to hit them rather than a +2 Bonus. Flanking is explained further in the <preview href='/rules/Combat#Flanking'>Combat</preview> section.",
                 "<b>Decay:</b> Decaying creatures are prevented from gaining HP or Temp HP from any source. They may still be revived from Downed, gaining 1 HP through healing or the Revive Action.",
                 "<b>Downed:</b> When someone's HP is reduced to 0, they become Downed. Downed creatures become Incapacitated and Prone until they are tended to or healed in some way. They drop anything they were holding and may not take actions or perceive anything. Unless they were Downed through a Non-Lethal Strike, the afflicted must begin rolling Death Saving Throws on each of their Turns. Death Saves always have a DC of 10 and a +0 Modifier, but can benefit from effects such as <preview href='/feats/Aura%20of%20Awareness'>Aura of Awareness</preview>. After three successes, they become Stable, no longer needing to make Death Saves unless they're damaged again while still at 0 HP. After three failed Saves, the afflicted dies. A Downed (but not dead) creature may be revived and lose this Condition through any source of healing, or someone using the Revive action to either Stabilize them (but keep them Downed) or bring them back to 1 HP. If a creature is damaged at any time while Downed, they must make a Death Save, even if they were Stable. Downed creatures that are Stable may benefit from Resting when able. Resting is explained further below.",

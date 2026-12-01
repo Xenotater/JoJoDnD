@@ -62,7 +62,7 @@ export default function RacesContent({data}: {data: RaceData | undefined}) {
       }
       {data.levels &&
         <div>
-          <ContentHeading as="h3">Levelling Up</ContentHeading>
+          <ContentHeading as="h3">Leveling Up</ContentHeading>
           <LevelTable showProf={false} headBg={data.theme} beforeLabels={["Energy Required"]} levels={
             data.levels.map((l) => ({
               beforeEx: [l.energy.toString()],

@@ -20,11 +20,11 @@
           "name": "Stand Stats",
           "content": [
             "<p class='text-center'><b>Ability Conversion Chart:</b></p><table class='table-striped table-borders table-minor m-auto'><thead><tr><th>Ability</th><th>Stand Ability</th></tr></thead><tbody><tr><td>Strength</td><td>Power</td></tr><tr><td>Dexterity</td><td>Precision</td></tr><tr><td>Constitution</td><td>Durability</td></tr><tr><td>Intelligence</td><td>Range</td></tr><tr><td>Wisdom</td><td>Speed</td></tr><tr><td>Charisma</td><td>Stand Energy</td></tr></tbody></table>",
-            "<p><b>Stand Stat Modifiers: </b>Stand stats are based on the User's stats. To get the Modifiers for these Stats, simply divide their Score by 10.</p>",
+            "<p><b>Stand Stat Modifiers: </b>Stand Stats are based on the User's Stats. To get the Modifiers for these Stats, simply divide their Score by 10.</p>",
             "<p><b>Damage Reduction: </b>Stands have natural resistance against damage, determined by their Durability Mod. Your Stand can resist that many points of damage per round. For example, a Stand with a 100 Durability would be able to resist 10 points of damage per round, and a Stand with 40 would only be able to resist 4. Physical attacks that hit Stands deal no damage, unless specifically stated otherwise. The only types of damage that may deal damage to Stands is damage dealt by Stands, or the Abilities of Stands. It should be noted that if the User is in the radius of a Saving Throw, Damage Reduction cannot be applied to any damage inflicted unless it is a Physical Save that the Stand is able to assist with. Your Stand's Damage Reduction resets at the top of each round of Initiative.</p>",
             "<p><b>Stand Movement: </b>Stands have a Movement Speed equal to twice their Stand's Speed Mod in meters, or a Movement Speed equal to their User, whichever is higher. Stands and Users each have a separate Movement Action. Independant-Type Stands can only move the base 10 Meters that a regular Human can, unless they have a specific Ability that allows them to increase it.</p>",
             "<p><b>Stand Range: </b>Your Stand may move a number of meters away from you equal to its Range Mod, with a minimum of 1m.</p>",
-            "<p><b>Abilities and Stand Energy: </b>The amount of Energy your Stand has is based on their Stand Energy Mod. Normal Abilities typically cost 1 point and Special Abilities generally cost more depending on the Stand type. However, the cost may vary depending on how strong the Ability is at the DMs discretion, for example the Ability to stop time might cost double the normal cost. Stand Energy always fully replenishes when outside of combat. 1 Stand Energy is also replenished when you take the dodge action.</p>"
+            "<p><b>Abilities and Stand Energy: </b>The amount of Energy your Stand has is based on their Stand Energy Mod. Normal Abilities typically cost 1 point and Special Abilities generally cost more depending on the Stand Type. However, the cost may vary depending on how strong the Ability is at the DMs discretion, for example the Ability to stop time might cost double the normal cost. Stand Energy always fully replenishes when outside of combat. 1 Stand Energy is also replenished when you take the dodge action.</p>"
           ]
         },
         {
@@ -50,7 +50,7 @@
           "name": "Skill Checks and Saving Throws",
           "content": [
             "<p>Your Stand may assist you or anyone the Stand is protecting while within 2 meters of the one being assisted. This works for any physical Skill Checks or Saving Throws, unless otherwise specified. This allows you to use Power instead of Strength, Precision instead of Dexterity, and Durability instead of Constitution. If the Check or Save is successful, you may use the Stand's DR (with excess damage going to the you if protecting someone), even if it's specified that you can't use the Stand Stat to assist the result. DR may not be applied on failure.</p>",
-            "<p>Stands, unless otherwise specified, do not have mental stats, and cannot assist you with Intelligence, Wisdom, or Charisma Checks or Saving Throws. <preview href='/classes/Independent-Type'>Independent</preview> or <preview href='/feats/Sentient Stand'>Sentient Stands</preview> can use their mental stats in place of yours if they are better, and they can use their DR if you succeed the Check/Save and still take damage.</p>"
+            "<p>Stands, unless otherwise specified, do not have Mental Stats, and cannot assist you with Intelligence, Wisdom, or Charisma Checks or Saving Throws. <preview href='/classes/Independent-Type'>Independent</preview> or <preview href='/feats/Sentient Stand'>Sentient Stands</preview> can use their Mental Stats in place of yours if they are better, and they can use their DR if you succeed the Check/Save and still take damage.</p>"
           ]
         },
         {
@@ -58,7 +58,7 @@
           "content": [
             "<p>There are 9 different Stand Types which each function very differently from eachother. You may either choose one of these 9, or roll a d100 and choose from the table below:</p>",
             "<table class='table-striped table-borders table-minor m-auto'><thead><tr><th>Result</th><th>Stand Type</th></tr></thead><tbody><tr><td>1-35</td><td>Power</td></tr><tr><td>36-49</td><td>Ranged</td></tr><tr><td>50-69</td><td>Enhancement</td></tr><tr><td>70-79</td><td>Remote</td></tr><tr><td>80-89</td><td>Ability</td></tr><tr><td>90-93</td><td>Independent</td></tr><tr><td>94-97</td><td>Hive</td></tr><tr><td>98-99</td><td>Revenge</td></tr><tr><td>100</td><td>Act</td></tr></tbody></table>",
-            "<p id='multi-type'><b>Multi-Type Stands: </b>Some Stands have attributes of several different types of Stand. For these Stand's Stats, take the average of each stat multiplier for the two respective types and use those multipliers, rounded down, when figuring out your initial Stand stats. Furthermore, if there are any limitations on a Stand type's stat increases still apply. For example, if a Stand is both a Power/Enhancement-Type you cannot have a Range stat above 20, even if the initial average would be higher. You also take the lower of the Attack Dice if you are using two types of Stands, and you get an equal amount of each Hit Dice, alternating each Level and starting with the lower one. For Class Features, you get all of the Level 1 Features, but must choose which type's Features to take for each subsequent Level.</p>"
+            "<p id='multi-type'><b>Multi-Type Stands: </b>Some Stands have attributes of several different types of Stand. For these Stand's Stats, take the average of each Stat multiplier for the two respective types and use those multipliers, rounded down, when figuring out your initial Stand Stats. Furthermore, if there are any limitations on a Stand Type's Stat increases still apply. For example, if a Stand is both a Power/Enhancement-Type you cannot have a Range Stat above 20, even if the initial average would be higher. You also take the lower of the Attack Dice if you are using two types of Stands, and you get an equal amount of each Hit Dice, alternating each Level and starting with the lower one. For Class Features, you get all of the Level 1 Features, but must choose which type's Features to take for each subsequent Level.</p>"
           ]
         },
         {
@@ -74,11 +74,11 @@
           "name": "Substands",
           "content": [
             "<p id='Substands'><small><b>Examples of Substands:</b> <a href='https://jojowiki.com/Sheer_Heart_Attack' target='_blank'>Killer Queen's Sheer Heart Attack</a> and <a href='https://jojowiki.com/King_Crimson#Epitaph'>King Crimson's Epitaph</a></small></p>",
-            "<p>Substands are extremely rare types of Stands that form under extreme conditions. These sorts of Stands typically occur when there is a great mental divide within the Stand User, or when a Stand User undergoes a massive amount of development very quickly. When you get the trait <preview href='/abilities/Special Ability'>Special Ability</preview>, rather than giving yourself a Special Ability, you may take the <preview href='/feats/Substand'>Substand Feat</preview> to give yourself a Substand. Substands use the same rules as regular stands, and Level-Up and gain points to their stats in the exact same way that your primary Stand does, but it may be a different type of Stand with its own Ability.</p>",
+            "<p>Substands are extremely rare types of Stands that form under extreme conditions. These sorts of Stands typically occur when there is a great mental divide within the Stand User, or when a Stand User undergoes a massive amount of development very quickly. When you get the trait <preview href='/abilities/Special Ability'>Special Ability</preview>, rather than giving yourself a Special Ability, you may take the <preview href='/feats/Substand'>Substand Feat</preview> to give yourself a Substand. Substands use the same rules as regular stands, and Level-Up and gain points to their Stats in the exact same way that your primary Stand does, but it may be a different type of Stand with its own Ability.</p>",
             "<p>You may switch between your Stand and Substand as a Bonus Action when both your Stand is within 2 meters of you. When you summon your Stand, it defaults to the Stand you most recently summoned, though you can switch this with a Bonus Action at any time.</p>",
             "<p>If one Stand has more Stand Energy than the other and you switch to the one with less, the amount of Stand Energy available is reduced to that maximum of the other Stand and remains at that amount until combat ends. For example a primary Stand with 12/12 maximum energy switching to a Substand with 7 max Energy brings the Stand's energy to 7. Even if you switch back to the primary Stand without spending any Energy, the primary Stand now has 7/12 Energy remaining. Energy spent in either form takes away from the same Stand Energy pool.</p>",
             "<p>Upon initially gaining your Substand, your health will need to be recalculated to make up for your potential new focus on melee or a new powerful Ability. Your Hit Dice will function the same way as a Multi-Type Stand would, alternating between the two Hit Dice each Level-Up and starting with the lower one.</p>",
-            "<p>Aside from what is mentioned here, Substands are completely seperate Stands from their primary Stand, having different stats, a unique Custom Ability (not Special Ability), and gaining seperate Class Features upon Level-Up.</p>"
+            "<p>Aside from what is mentioned here, Substands are completely seperate Stands from their primary Stand, having different Stats, a unique Custom Ability (not Special Ability), and gaining seperate Class Features upon Level-Up.</p>"
           ]
         },
         {
@@ -1522,7 +1522,7 @@
           "desc": "Independent-Types are Stands that either are their users, or operate independently of them, bound to a physical object. This means the Stand has infinite range, is extremely durable, but can be damaged by mundane means. If the User and Stand are separate, this means they can both work together, but the User is more vulnerable to attack. If the User is the Stand itself, it means the Stand doesn't have to worry about protecting its User and can focus on achieving its goals.",
           "notes": [
             "Some Independent Stands did in fact have a User at some point, or might even still have a User. They are not linked together though, as damaging the Stand does no harm to the User and vice versa. However, if a person does or did have an Independent-Type Stand they are still able to sense Stands and Ghosts, just like a normal Stand User would. Independent Stands with a User still roll Initiative and take their Turn separately.",
-            "Even if there is no User, Independent Stands still have the 6 regular Ability Scores for the sake of determining other stats and mental Checks/Saves. They can also still be hit 'directly' whether they do or don't have a separate User."
+            "Even if there is no User, Independent Stands still have the 6 regular Ability Scores for the sake of determining other Stats and Mental Checks/Saves. They can also still be hit 'directly' whether they do or don't have a separate User."
           ],
           "hDice": "1d10",
           "dcName": "Stand DC",
@@ -1774,8 +1774,8 @@
                 "<p id='Swarm_Attacks'>While you may still make regular Stand Melee Attacks using your Stand's Attack Dice, you may also choose to instead use an Attack to force a target within Melee Range of at least 2 of your Stand Instances to make a Saving Throw against a Swarm Attack.",
                 "<p>Choose one of the three following Saving Throws: Strength, Dexterity, or Constitution. Your target must make a Saving Throw of the chosen type (NOT using their Stand stats) with a DC of 8 + Proficiency Bonus + either your Strength or Dexterity Modifier (NOT Power or Precision). When you make a Swarm Attack, you may choose between the following options:</p>",
                 "<p><ul class='list-disc'><li>Precise Swarm: 1d6 + Power Modifier damage (this damage increases to 2d6 at Level 11). Your opponent takes full damage if they fail the Saving Throw, or half if they succeed.</li><li>Violent Swarm: 1d10 + Power Modifier damage (this damage increases to 2d10 at Level 11). Your opponent takes full damage if they fail the Saving Throw, or none if they succeed.</li></ul></p>",
-                "<p>This Ability's damage can be a type that you and your DM agree fits for your Stand. When you attack using less than half of the current (not total) instances of your Stand, your target has Advantage on the Saving Throw.</p>",
-                "<p>Because Stand stats cannot be used for the Save, Stand Damage Reduction cannot be applied to the damage taken from Swarm Attacks."
+                "<p>This Ability's damage can be a type that you and your DM agree fits for your Stand. When you attack using less than half of the current (not total) Instances of your Stand, your target has Advantage on the Saving Throw.</p>",
+                "<p>Because Stand Stats cannot be used for the Save, Stand Damage Reduction cannot be applied to the damage taken from Swarm Attacks."
               ]
             }
           ],
@@ -1938,8 +1938,8 @@
                     "<p id='Swarm_Attacks'>While you may still make regular Stand Melee Attacks using your Stand's Attack Dice, you may also choose to instead use an Attack to force a target within Melee Range of at least 2 of your Stand Instances to make a Saving Throw against a Swarm Attack.",
                     "<p>Choose one of the three following Saving Throws: Strength, Dexterity, or Constitution. Your target must make a Saving Throw of the chosen type (NOT using their Stand stats) with a DC of 8 + Proficiency Bonus + either your Strength or Dexterity Modifier (NOT Power or Precision). When you make a Swarm Attack, you may choose between the following options:</p>",
                     "<p><ul class='list-disc'><li>Precise Swarm: 1d8 + Power Modifier damage (this damage increases to 2d6 at Level 11). Your opponent takes full damage if they fail the Saving Throw, or half if they succeed.</li><li>Violent Swarm: 1d12 + Power Modifier damage (this damage increases to 2d10 at Level 11). Your opponent takes full damage if they fail the Saving Throw, or none if they succeed.</li></ul></p>",
-                    "<p>This Ability's damage can be a type that you and your DM agree fits for your Stand. When you attack using less than half of the current (not total) instances of your Stand, your target has Advantage on the Saving Throw.</p>",
-                    "<p>Because Stand stats cannot be used for the Save, Stand Damage Reduction cannot be applied to the damage taken from Swarm Attacks."
+                    "<p>This Ability's damage can be a type that you and your DM agree fits for your Stand. When you attack using less than half of the current (not total) Instances of your Stand, your target has Advantage on the Saving Throw.</p>",
+                    "<p>Because Stand Stats cannot be used for the Save, Stand Damage Reduction cannot be applied to the damage taken from Swarm Attacks."
                   ]
                 }
               ],
@@ -2035,7 +2035,7 @@
           "hDice": "1d8",
           "dcName": "Stand DC",
           "dc": "8 + Cha + Proficiency Bonus",
-          "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except those restricted by each Act's Type. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +10</li><li>Classic Progression: 2d4 (or 5) + Level of Stand User you're becoming</li></ul>You put all of the points into each Act. When you gain a new Act, you may retroactively increase the stats of it to match its Level.",
+          "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except those restricted by each Act's Type. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +10</li><li>Classic Progression: 2d4 (or 5) + Level of Stand User you're becoming</li></ul>You put all of the points into each Act. When you gain a new Act, you may retroactively increase the Stats of it to match its Level.",
           "theme": "rgb(77, 168, 107)",
           "levels": [
             {
@@ -2197,7 +2197,7 @@
                   ]
                 }
               ],
-              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except those restricted by each Act's Type. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>You put all of the points into each Act. When you gain a new Act, you may retroactively increase the stats of it to match its Level.",
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except those restricted by each Act's Type. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>You put all of the points into each Act. When you gain a new Act, you may retroactively increase the Stats of it to match its Level.",
               "levels": [
                 {
                   "abilities": ["Act 1 (Long Range)", "Custom Ability (Separate for each Act)"]
@@ -2533,7 +2533,7 @@
           "examples": ["Gyro Zeppeli", "Johnny Joestar"],
           "links": ["Gyro_Zeppeli", "Johnny_Joestar"],
           "keywords": ["Buff/Debuff", "Tricky", "Versatile"],
-          "desc": "Spin is a Sacred Art that utilizes the Golden Ratio, the natural flow of energy within the universe to create more energy than is used. While using The Golden Ratio as a reference Spin Users may throw a sphere with a very specific technique to produce a variety of strange and miraculous effects.",
+          "desc": "Spin is a Sacred Art that utilizes the Golden Ratio, the natural flow of energy within the universe to create more energy than is used. While using The Golden Ratio as a reference Spin Users may throw a Sphere with a very specific technique to produce a variety of strange and miraculous effects.",
           "hDice": "1d8",
           "dcName": "Spin DC",
           "dc": "8 + Dex + Proficiency Bonus",
@@ -3026,7 +3026,7 @@
       "extra": [
         {
           "name": "Gaining a Stand",
-          "desc": "If a person in a Non-Supernatural Class gains a Stand, they may erase all of their <preview href='/abilities/Abilities'>Abilities</preview>, <preview href='/feats/Feats'>Feats</preview>, and Proficiencies, and then convert them into the respective Stand Type that they obtain. For example, if a Level 5 Warrior gains a Power-Type Stand, they may opt to simply become a Level 5 Power-Type Stand User instead of multiclassing. When you become a Stand User your Max HP reverts to what it was originally, then you re-roll for every Level gained. However, you do not have to give up all of your Levels, and you may have Levels in both a Supernatural and Non-Supernatural Class. Any instances of Trained Combatant instead become a Feat of your choice if you have any Levels in Stand User."
+          "desc": "If a person in a Non-Supernatural Class gains a Stand, they may erase all of their <preview href='/abilities/Abilities'>Abilities</preview>, <preview href='/feats/Feats'>Feats</preview>, and Proficiencies, and then convert them into the respective Stand Type that they obtain. For example, if a Level 5 Warrior gains a Power-Type Stand, they may opt to simply become a Level 5 Power-Type Stand User instead of multiclassing. When you become a Stand User your Max HP reverts to what it was originally, then you re-roll for every Level gained. However, you do not have to give up all of your Levels, and you may have Levels in both a Supernatural and Non-Supernatural Class. Any copies of Trained Combatant instead become a Feat of your choice if you have any Levels in Stand User."
         }
       ],
       "subTypes": [
