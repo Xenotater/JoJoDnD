@@ -68,7 +68,7 @@
         "name": "Athletic Experience",
         "desc": "You have Proficiency in two of the following: Athletics, Acrobatics, Finesse, Grit, Medicine, or Presence."
       },
-      "alt": "Proficiency in the other physical Saving Throw (Str, Dex, Con) that you did not pick.",
+      "alt": "Proficiency in the other Physical Saving Throw (Str, Dex, Con) that you did not pick.",
       "tags": ["Str", "Dex", "Con", "Athletics", "Acrobatics", "Finesse", "Grit", "Medicine", "Presence", "Saving Throw"]
     },
     {
