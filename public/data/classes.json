@@ -3354,6 +3354,7 @@
           "keywords": ["Information", "Support", "Utility"],
           "desc": "Scholars use their great knowledge and experience to perform a variety of tasks with great speed and focus. Scholars are masterminds who learn extremely quickly and can help others by providing them with valuable information and assistance. They have few techniques or tricks to help them in combat, but more than make up for it with their utility and information-gathering abilities.",
           "hDice": "1d6",
+          "maxHp": "6 + Int",
           "theme": "gray",
           "levels": [
             {
