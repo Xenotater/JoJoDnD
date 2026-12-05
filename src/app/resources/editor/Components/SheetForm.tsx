@@ -21,7 +21,7 @@ export default function SheetForm() {
     }
     else {
       const newData = {...data, [name]: value};
-      manager.save({...loaded, data: newData as CharacterData})
+      manager.save({...loaded, name: newData.name ?? loaded.name, data: newData as CharacterData})
     }
   };
   

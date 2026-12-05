@@ -1118,6 +1118,8 @@
       "desc": "Your soul has been fragmented in some way, allowing you to technically wield two Stands at once.",
       "effects": [
         "You gain the ability to use a <preview href='/classes/Stands#Substands'>Substand</preview>, a portion of your Stand that functions as its own independent entity.",
+        "This Substand exists in place of your Special Ability, which you lose access to.",
+        "You do not gain any Feats from the table of your Substand's Stand Type.",
         "If you take this Feat twice, you gain the following benefits to use with your Substand:<ul><li>Once per Turn, you may do one of the following with the Stand you do not have currently summoned:<ul><li>Make a single Attack</li><li>Use a single Ability</li><li>Have the Stand assist you with a single Skill Check or Saving Throw</li><li>Have the Stand protect you from a single Attack with its Stand AC</li></ul>These actions still consume whatever Action Economy they normally would.</li></ul>You may use these benefits an amount of times equal to half your Proficiency Bonus (rounded down) per Short or Long Rest. If you are out of uses and wish to use it more times, you may do so by taking a level of Exhaustion for each additional use."
       ],
       "prereq": "<preview href='/abilities/Special Ability'>Special Ability</preview>",
