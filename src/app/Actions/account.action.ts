@@ -6,7 +6,6 @@ import { sendEmail } from "../Utilities/aws.utility";
 import RecoveryEmailBody from "../Components/Emails/RecoveryEmail";
 import { logError } from "../Utilities/logging.utility";
 import { getServerSession } from "next-auth";
-import { log } from "console";
 
 export async function doCreateAccount(formData: FormData) {
   const user = formData.get("username")?.toString() ?? "";

@@ -16,7 +16,7 @@ export default function CharacterInfoCard({data, closeCallback, updateCallback}:
   const toasts = useToastController();
   const t = useTranslations("Editor.ui");
   const {data: session} = useSession();
-  const [imgSrc, setImgSrc] = useState(`${manager.bucketUrl}/Characters/${session?.user.name}_${data.id}.webp`);
+  const [imgSrc, setImgSrc] = useState(`${manager.bucketUrl}/Characters/${session?.user.name?.toLowerCase()}_${data.id}.webp`);
   const isFolder = data.parent_id != undefined;
 
   const handleClick = async () => {

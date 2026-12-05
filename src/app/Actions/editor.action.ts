@@ -29,8 +29,8 @@ async function getCharacter(id: number) {
   if (resp.status == 200) {
     const char: {id: number; username: string; name: string; data: string; folder_id: number; modified_ts: Date} = (await resp.json())[0];
     const data = formToJson<CharacterData>(JSON.parse(char.data));
-    const img = `${await getBucketURL()}/Characters/${char.username}_${char.id}.webp?v=${char.modified_ts}`;
-    const img2 = `${await getBucketURL()}/Characters/${char.username}_${char.id}_alt.webp?v=${char.modified_ts}`;
+    const img = `${await getBucketURL()}/Characters/${char.username.toLowerCase()}_${char.id}.webp?v=${char.modified_ts}`;
+    const img2 = `${await getBucketURL()}/Characters/${char.username.toLowerCase()}_${char.id}_alt.webp?v=${char.modified_ts}`;
     return {...char, img, img2, data} as Character;
   }
   return undefined;
@@ -118,7 +118,7 @@ export async function doUploadCharacterImage(fileData: FormData, id: number, isA
   const session = await getServerSession(authOptions);
   if (!session?.user?.name) return 401;
 
-  const imgName = `${session.user.name}_${id}${isAlt ? "_alt" : ""}.webp`;
+  const imgName = `${session.user.name.toLowerCase()}_${id}${isAlt ? "_alt" : ""}.webp`;
   const resp = await postS3File(fileData, `Characters/${imgName}`);
   if (resp) {
     sendImageNotification(imgName);
@@ -131,8 +131,8 @@ export async function doDuplicateCharacter(id: number, currentFolder = 0) {
   if (!char) return 401;
   const resp = await doSaveCharacterData({...char, id: -1, folder_id: currentFolder});
   if (resp != null) {
-    await copyS3File(`Characters/${char.username}_${char.id}.webp`, `Characters/${char.username}_${resp}.webp`, false);
-    await copyS3File(`Characters/${char.username}_${char.id}_alt.webp`, `Characters/${char.username}_${resp}_alt.webp`, false);
+    await copyS3File(`Characters/${char.username.toLowerCase()}_${char.id}.webp`, `Characters/${char.username.toLowerCase()}_${resp}.webp`, false);
+    await copyS3File(`Characters/${char.username.toLowerCase()}_${char.id}_alt.webp`, `Characters/${char.username.toLowerCase()}_${resp}_alt.webp`, false);
     return 200;
   }
   return 500;
@@ -150,8 +150,8 @@ export async function doDeleteCharacter(id: number) {
   if (!char) return 401;
   const resp = await doDBQuery(`DELETE FROM characters WHERE id = ? LIMIT 1`, [`${id}`], false);
   if (resp != null) {
-    await delS3File(`Characters/${char.username}_${char.id}.webp`, false);
-    await delS3File(`Characters/${char.username}_${char.id}_alt.webp`, false);
+    await delS3File(`Characters/${char.username.toLowerCase()}_${char.id}.webp`, false);
+    await delS3File(`Characters/${char.username.toLowerCase()}_${char.id}_alt.webp`, false);
   }
   return resp.status;
 }

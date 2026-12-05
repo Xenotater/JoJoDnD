@@ -18,7 +18,7 @@ export default function CommunityResourceCard({data, userUpvotes, bucketURL, ima
   const [imgSrcName, setImgSrcName] = useState(data.name.toLowerCase().replaceAll(" ", "-").replaceAll(/[^a-z0-9-_]/g, ""));
   const auth = useAuth();
   const {data: session} = useSession();
-  const belongsToUser = data.username == session?.user?.name;
+  const belongsToUser = session?.user.name && data.username == session.user.name;
   
 
   const swapImgSrc = async () => {

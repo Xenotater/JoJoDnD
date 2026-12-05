@@ -25,7 +25,7 @@ export async function doGetResources(page: number = 1, sort: ResourceSort = "Top
 }
 
 export async function doCountResourcePages(search = "", user = "") {
-  const resp = await doDBQuery(`SELECT COUNT(id) AS 'count' FROM resources  WHERE username LIKE ? AND status LIKE ? AND name LIKE ?`, [user || "%", user ? "%" : "approved", `%${search}%`], false);
+  const resp = await doDBQuery(`SELECT COUNT(id) AS 'count' FROM resources WHERE username LIKE ? AND status LIKE ? AND name LIKE ?`, [user || "%", user ? "%" : "approved", `%${search}%`], false);
   if (resp.status == 200) {
     return Math.ceil((await resp.json())[0].count as number / resourcesPerPage);
   }
