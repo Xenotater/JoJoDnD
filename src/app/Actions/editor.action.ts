@@ -459,7 +459,7 @@ async function sendImageNotification(name: string) {
         items: [
           {
             media: {
-              url: `${await getBucketURL()}/Characters/${name}`
+              url: `${await getBucketURL()}/Characters/${name}?v=${new Date().toISOString()}`
             }
           }
         ]

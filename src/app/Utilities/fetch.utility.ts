@@ -41,7 +41,7 @@ export async function doFetch(endpoint: string, method: HTTP_METHOD, body: unkno
     headers: headers
   });
   logResponse(response);
-  return {body: await response.json(), status: response.status};
+  return {body: response.body ? await response.json() : {}, status: response.status};
 }
 
 export interface FetchResponse {

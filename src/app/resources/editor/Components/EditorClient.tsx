@@ -8,7 +8,7 @@ import SheetForm from "./SheetForm";
 import {useCharacterManager} from "./CharacterManagement/CharacterManagementContext";
 import {Chart, RadialLinearScale, PointElement, LineElement, Tooltip, Filler} from "chart.js";
 import {useLocale, useTranslations} from "next-intl";
-import {doCaptureSheetImage, doCaptureSheetPDF, doSaveCharacterData, doUploadCharacterImage} from "@/app/Actions/editor.action";
+import {doCaptureSheetImage, doCaptureSheetPDF, doGetCharacterData, doSaveCharacterData, doUploadCharacterImage} from "@/app/Actions/editor.action";
 import {base64ToFile, fileToFormData} from "@/app/Utilities/misc.utility";
 import {useEffect, useRef, useState} from "react";
 import Select from "@/app/Components/Layout/Forms/Controlled/Select";
@@ -41,14 +41,14 @@ export default function EditorClient() {
   const handleSave = async () => {
     const char = manager.loadedCharacter;
     const newId = await doSaveCharacterData({...char, img: undefined, img2: undefined});
-    manager.save({...char, id: newId}, false);
-    if (char.img && /^data:/.test(char.img)) await doUploadCharacterImage(fileToFormData(base64ToFile(char.img, `${char.name}`)), newId);
-    if (char.img2 && /^data:/.test(char.img2)) await doUploadCharacterImage(fileToFormData(base64ToFile(char.img2, `${char.name}_alt`)), newId, true);
-    if (newId)
+    if (newId) {
+      if (char.img && /^data:/.test(char.img)) await doUploadCharacterImage(fileToFormData(base64ToFile(char.img, `${char.name}`)), newId);
+      if (char.img2 && /^data:/.test(char.img2)) await doUploadCharacterImage(fileToFormData(base64ToFile(char.img2, `${char.name}_alt`)), newId, true);
+      manager.save(await doGetCharacterData(newId) ?? {...char, id: newId}, false, false);
       toasts.displayMessage(t("ui.Character.saved"), {type: "Success"});
+    }
     else
-      
-        toasts.displayMessage(t("ui.error"), {type: "Success"});
+      toasts.displayMessage(t("ui.error"), {type: "Error"});
   };
 
   const doDownloadPDF = async () => {
