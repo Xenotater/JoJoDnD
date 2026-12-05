@@ -28,10 +28,12 @@ async function getCharacter(id: number) {
   const resp = await doDBQuery("SELECT id, username, name, data, folder_id, modified_ts FROM characters WHERE id = ? LIMIT 1", [`${id}`], false);
   if (resp.status == 200) {
     const char: {id: number; username: string; name: string; data: string; folder_id: number; modified_ts: Date} = (await resp.json())[0];
-    const data = formToJson<CharacterData>(JSON.parse(char.data));
-    const img = `${await getBucketURL()}/Characters/${char.username.toLowerCase()}_${char.id}.webp?v=${char.modified_ts}`;
-    const img2 = `${await getBucketURL()}/Characters/${char.username.toLowerCase()}_${char.id}_alt.webp?v=${char.modified_ts}`;
-    return {...char, img, img2, data} as Character;
+    if (char) {
+      const data = formToJson<CharacterData>(JSON.parse(char.data));
+      const img = `${await getBucketURL()}/Characters/${char.username.toLowerCase()}_${char.id}.webp?v=${char.modified_ts}`;
+      const img2 = `${await getBucketURL()}/Characters/${char.username.toLowerCase()}_${char.id}_alt.webp?v=${char.modified_ts}`;
+      return {...char, img, img2, data} as Character;
+    }
   }
   return undefined;
 }

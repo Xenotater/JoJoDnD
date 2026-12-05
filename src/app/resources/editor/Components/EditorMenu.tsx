@@ -15,6 +15,9 @@ import { useSession } from "next-auth/react";
 import { useTranslations } from "next-intl";
 import { useAuth } from "@/app/Components/Auth/AuthContextProvider";
 import { formToJson, jsonToForm } from "@/app/Utilities/misc.utility";
+import Input from "@/app/Components/Layout/Forms/Controlled/Input";
+import { doGetCharacterData } from "@/app/Actions/editor.action";
+import { useToastController } from "@/app/Components/Layout/Toasts/ToastControllerProvider";
 
 export default function EditorMenu() {
   const {data: session} = useSession();
@@ -25,6 +28,7 @@ export default function EditorMenu() {
   const importRef = useRef<HTMLInputElement>(null);
   const exportRef = useRef<HTMLAnchorElement>(null);
   const t = useTranslations("Editor");
+  const toasts = useToastController();
 
   const toggleMenu = (state = !menuOpen) => {
     if (state) {
@@ -75,6 +79,16 @@ export default function EditorMenu() {
 
       link.click();
     }
+  }
+
+  const handleLoad = async (id: number) => {
+    const char = await doGetCharacterData(id);
+    if (char) {
+      manager.save(char, true, false);
+      toasts.displayMessage(`Character ${id} loaded`, {type: "Success"});
+    }
+    else
+      toasts.displayMessage(`Character ${id} not found`, {type: "Error"});
   }
 
   return (
@@ -136,6 +150,17 @@ export default function EditorMenu() {
                   </option> */}
                 </select>
               </div>
+              {session?.user.role === "admin" &&
+                <>
+                  <Divider className="border-white mb-2 mt-2" />
+                  <div className="flex w-full flex-col items-center text-white">
+                    <label className="text-lg">Loaded Character:</label>
+                    <div className="flex w-full justify-between items-center">
+                      <Input type="number" className="bg-white text-black w-full" value={manager.loadedCharacter.id} onBlur={(e) => handleLoad(parseInt(e.target.value))} onKeyDown={(e) => e.key === "Enter" && handleLoad(parseInt(e.currentTarget.value))} />
+                    </div>
+                  </div>
+                </>
+              }
             </div>
           </div>
         )}
