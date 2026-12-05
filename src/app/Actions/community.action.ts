@@ -19,7 +19,7 @@ export async function doGetResources(page: number = 1, sort: ResourceSort = "Top
   const resp = await doDBQuery(`SELECT id, name, description, link, variants, meta, upvotes, status, username, contact, clones, modified_ts FROM resources WHERE status LIKE ? AND username LIKE ? AND name LIKE ? ORDER BY ${sortMap[sort]} LIMIT ? OFFSET ?`,
     [user ? "%" : "approved", user || "%", `%${search}%`, resourcesPerPage.toString(), ((page - 1) * resourcesPerPage).toString()], false);
   if (resp.status == 200) {
-    return (await resp.json()).map((r: {username: string, contact: string}) => ({...r, username: r.username == session?.user.name ? r.username : undefined, contact: r.username == session?.user.name ? r.contact : undefined})) as CommunityResource[];
+    return (await resp.json()).map((r: {username: string, contact: string}) => ({...r, username: r.username == session?.user.name ? r.username : undefined, contact: r.username === session?.user.name ? r.contact : undefined})) as CommunityResource[];
   }
   return null;
 }

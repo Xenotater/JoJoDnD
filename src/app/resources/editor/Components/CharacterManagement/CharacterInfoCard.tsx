@@ -32,6 +32,9 @@ export default function CharacterInfoCard({data, closeCallback, updateCallback}:
         toasts.displayMessage(t("Character.loaded"), {type: "Success"});
         closeCallback();
       }
+      else {
+        toasts.displayMessage(t("error"), {type: "Error"});
+      }
     }
   }
 

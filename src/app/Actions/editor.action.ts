@@ -20,7 +20,7 @@ async function getWithPermission(id: number) {
   const session = await getServerSession(authOptions);
   if (!session?.user?.name) return null;
   const char = await getCharacter(id);
-  if (char && (char?.username == session.user.name || session.user.role == "admin")) return char;
+  if (char && (char?.username.toLowerCase() == session.user.name.toLowerCase() || session.user.role == "admin")) return char;
   return null;
 }
 
@@ -186,7 +186,7 @@ async function getFolderWithPermission(id: number) {
   const resp = await doDBQuery(`SELECT * FROM folders WHERE id = ? LIMIT 1`, [`${id}`], false);
   if (resp.status == 200) {
     const folder = (await resp.json())[0] as CharacterFolder;
-    if (folder && (folder?.username == session.user.name || session.user.role == "admin")) return folder;
+    if (folder && (folder?.username.toLowerCase() == session.user.name.toLowerCase() || session.user.role == "admin")) return folder;
   }
   return null;
 }
