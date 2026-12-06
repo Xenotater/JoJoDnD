@@ -962,7 +962,7 @@
               "nameExt": "Stand (Abridged)",
               "maxHp": "7 + Con",
               "aDice": ["1d8", "1d10"],
-              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Power</u> and <u>Durability</u> may not be increased past their initial values.",
+              "levelUp": "Every Level-Up in this Class, you will gain a number of points to put into any of your Stand's Ability Scores, except for <u>Power</u> and <u>Durability</u>. The number of points you get depends on which of the modes of progression below your DM is using:<ul class='list-disc'><li>Linear Progression: +15</li><li>Classic Progression: 4d4 (or 10) + Level of Stand User you're becoming</li></ul>Your Stand's <u>Power</u> and <u>Durability</u> may not be increased past their initial values.",
               "mults": [2, 4, 2, 5, 4, 6],
               "levels": [
                 {
@@ -2053,8 +2053,7 @@
               "other": ["Gain another Class Feature from a previous Level"]
             },
             {
-              "abilities": ["Act 2 (Ability-Focused)", "Defensive Ability (Act 2)", "OR", "Mobile Ability (Act 2)"],
-              "feats": ["Deadly Accuracy"]
+              "abilities": ["Act 2 (Ability-Focused)", "Defensive Ability (Act 2)", "OR", "Mobile Ability (Act 2)"]
             },
             {
               "abilities": ["Self-Acclimation (Act 2)", "OR", "Stand Energy Recharge (Act 2)", "OR"],
@@ -2276,6 +2275,241 @@
       "name": "Sacred Arts",
       "desc": "Sacred Arts are techniques that help to understand or alter fate. These Sacred Arts allow mortals to take Fate's power into their own hands, warping the flow of destiny with their mortal will.",
       "subTypes": [
+        {
+          "name": "Divination",
+          "keywords": ["Buff/Debuff", "Information", "Utility"],
+          "desc": "Divination is an ancient tradition, the Sacred Art of reading Fate's workings across time and space. Users of Divination are able to obtain information that cannot be gained otherwise, and can tip the flow of Fate in their favor by using said information.",
+          "exampleOf": "Divination Users",
+          "hDice": "1d6",
+          "theme": "rgb(205, 146, 174)",
+          "dcName": "Divination DC",
+          "dc": "8 + Dex + Proficiency Bonus",
+          "levels": [
+            {
+              "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
+              "feats": ["Equalizer", "Weapon Feat"]
+            },
+            {
+              "abilities": ["Divination Fighting Style", "Commune", "OR", "Soul Read", "OR"],
+              "feats": ["Familiar Bond"]
+            },
+            {
+              "abilities": ["Disaster's Flow", "OR", "Fortune(ate)", "OR", "Scrying"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "abilities": ["Familiar Focus", "OR", "Medium", "OR", "Prophecy"],
+              "feats": ["Trained Combatant"],
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Faster Rituals", "OR", "Thread Reader", "OR", "Weaken Spirit"]
+            },
+            {
+              "abilities": ["Astral Projection", "OR", "Vessel"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Additional Sense", "OR", "Fortune Teller"]
+            },
+            {
+              "feats": ["Aura of Awareness", "Trained Combatant"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Calculating", "OR", "Ever Vigilant"]
+            },
+            {
+              "feats": ["Enfeebler", "OR", "Stroke of Luck"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Trained Combatant", "Confident Support", "OR", "Practical Experience"]
+            },
+            {
+              "feats": ["Commentator", "OR", "Focus"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Agility Feat", "OR", "Sharp Mind"]
+            },
+            {
+              "feats": ["Elementalist", "OR", "Specialized Save"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Revelation"]
+            }
+          ],
+          "variants": [
+            {
+              "nameExt": "(Modular)",
+              "levels": [
+                {
+                  "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Divination Fighting Style", "Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Divination Feature", "Divination Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "feats": ["Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Divination Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Divination Feature"]
+                },
+                {
+                  "abilities": ["Revelation"]
+                }
+              ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "7 + Con",
+              "levels": [
+                {
+                  "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Divination Fighting Style", "Commune", "OR", "Soul Read", "OR"],
+                  "feats": ["Familiar Bond"]
+                },
+                {
+                  "abilities": ["Disaster's Flow", "OR", "Fortune(ate)", "OR", "Scrying"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"],
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Faster Rituals", "OR", "Thread Reader", "OR", "Weaken Spirit"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "feats": ["Aura of Awareness", "Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Calculating", "OR", "Ever Vigilant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Revelation"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Max Insight per Creature",
+                  "level": ["3", "3", "4", "4", "4", "5", "5", "5", "6", "6", "6", "7", "7", "7", "8", "8", "8", "9", "10", "10"]
+                }
+              ]
+            }
+          ],
+          "otherCols": [
+            {
+              "name": "Max Insight per Creature",
+              "level": ["3", "3", "3", "4", "4", "4", "5", "5", "5", "6", "6", "6", "7", "7", "7", "8", "8", "8", "9", "10"]
+            }
+          ]
+        },
         {
           "name": "Ripple",
           "nameExt": "/ Hamon",
@@ -2786,236 +3020,6 @@
               "level": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6]
             }
           ]
-        },
-        {
-          "name": "Divination",
-          "keywords": ["Buff/Debuff", "Information", "Utility"],
-          "desc": "Divination is an ancient tradition, the Sacred Art of reading Fate's workings across time and space. Users of Divination are able to obtain information that cannot be gained otherwise, and can tip the flow of Fate in their favor by using said information.",
-          "exampleOf": "Divination Users",
-          "hDice": "1d6",
-          "theme": "rgb(205, 146, 174)",
-          "levels": [
-            {
-              "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
-              "feats": ["Equalizer", "Weapon Feat"]
-            },
-            {
-              "abilities": ["Divination Fighting Style", "Commune", "OR", "Soul Read", "OR"],
-              "feats": ["Familiar Bond"]
-            },
-            {
-              "abilities": ["Disaster's Flow", "Fortune(ate)", "OR", "Scrying"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "abilities": ["Familiar Focus", "OR", "Medium", "OR", "Prophecy"],
-              "feats": ["Trained Combatant"],
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Faster Rituals", "OR", "Thread Reader", "OR", "Weaken Spirit"]
-            },
-            {
-              "abilities": ["Astral Projection", "OR", "Vessel"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Additional Sense", "OR", "Fortune Teller"]
-            },
-            {
-              "feats": ["Aura of Awareness", "Trained Combatant"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Calculating", "OR", "Ever Vigilant"]
-            },
-            {
-              "feats": ["Enfeebler", "OR", "Stroke of Luck"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Trained Combatant", "Confident Support", "OR", "Practical Experience"]
-            },
-            {
-              "feats": ["Commentator", "OR", "Focus"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Agility Feat", "OR", "Sharp Mind"]
-            },
-            {
-              "feats": ["Elementalist", "OR", "Specialized Save"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Revelation"]
-            }
-          ],
-          "variants": [
-            {
-              "nameExt": "(Modular)",
-              "levels": [
-                {
-                  "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
-                  "feats": ["Equalizer", "Weapon Feat"]
-                },
-                {
-                  "abilities": ["Divination Fighting Style", "Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Divination Feature", "Divination Feature"],
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "feats": ["Trained Combatant"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Divination Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Divination Feature"]
-                },
-                {
-                  "abilities": ["Revelation"]
-                }
-              ]
-            },
-            {
-              "nameExt": "(Abridged)",
-              "maxHp": "7 + Con",
-              "levels": [
-                {
-                  "abilities": ["Divination Basics", "Custom Divination Technique", "Insight", "Spiritual Divination (Variant Rule)"],
-                  "feats": ["Equalizer", "Weapon Feat"]
-                },
-                {
-                  "abilities": ["Divination Fighting Style", "Commune", "OR", "Soul Read", "OR"],
-                  "feats": ["Familiar Bond"]
-                },
-                {
-                  "abilities": ["Disaster's Flow", "Fortune(ate)", "OR", "Scrying"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "feats": ["Trained Combatant"],
-                  "other": ["Gain another Class Feature from a previous Level"]
-                },
-                {
-                  "abilities": ["Faster Rituals", "OR", "Thread Reader", "OR", "Weaken Spirit"]
-                },
-                {
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                },
-                {
-                },
-                {
-                  "feats": ["Aura of Awareness", "Trained Combatant"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                },
-                {
-                  "feats": ["Calculating", "OR", "Ever Vigilant"]
-                },
-                {
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                },
-                {
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                },
-                {
-                },
-                {
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                },
-                {
-                  "abilities": ["Revelation"]
-                }
-              ],
-              "otherCols": [
-                {
-                  "name": "Max Insight per Creature",
-                  "level": ["3", "3", "4", "4", "4", "5", "5", "5", "6", "6", "6", "7", "7", "7", "8", "8", "8", "9", "10", "10"]
-                }
-              ]
-            }
-          ],
-          "otherCols": [
-            {
-              "name": "Max Insight per Creature",
-              "level": ["3", "3", "3", "4", "4", "4", "5", "5", "5", "6", "6", "6", "7", "7", "7", "8", "8", "8", "9", "10"]
-            }
-          ]
         }
       ]
     },
@@ -3030,6 +3034,236 @@
         }
       ],
       "subTypes": [
+        {
+          "name": "Artisan",
+          "theme": "gray",
+          "hDice": "1d8",
+          "keywords": ["Specialized", "Tricky", "Utility"],
+          "desc": "Artisans are masters of a specific craft who have figured out how to utilize the skills of their trade in unconventional but effective ways. Artisans are extremely specialized, and their builds are heavily determined by their skill set.",
+          "levels": [
+            {
+              "abilities": ["Artisan's Specialty", "Supernatural Item (Variant Rule)"],
+              "feats": ["Equalizer", "Weapon Feat"]
+            },
+            {
+              "abilities": ["Artisan Fighting Style", "Artisan's Resurgence", "Signature Move"]
+            },
+            {
+              "other": ["Ability Score Improvement"],
+              "abilities": ["Improved Specialty"]
+            },
+            {
+              "abilities": ["Always Prepared", "OR", "Fast Hands"],
+              "feats": ["Trained Combatant"],
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Just Got Lost", "OR", "Labwork"]
+            },
+            {
+              "abilities": ["Flexible Body", "OR", "Flexible Mind", "OR", "Well Educated"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Consistent Skills", "OR", "Extra Experience", "OR", "Jack of All Trades"]
+            },
+            {
+              "feats": ["Trained Combatant", "Quick on your Feet", "OR", "Resilient", "OR", "Scarflesh"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Commentator", "OR", "Focus", "OR", "Sharp Mind"]
+            },
+            {
+              "feats": ["Adrenaline Rush", "OR", "Agility Feat", "OR", "Swift Recovery"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Trained Combatant", "Heavy Sleeper", "OR", "Light Sleeper"]
+            },
+            {
+              "feats": ["Damage Type Feat", "OR", "Pacifist"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Additional Sense", "OR", "Level-Headed", "OR", "Smite"]
+            },
+            {
+              "feats": ["Hyperspecialization", "OR", "Practical Experience"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Perfected Specialty"]
+            }
+          ],
+          "variants": [
+            {
+              "nameExt": "(Modular)",
+              "levels": [
+                {
+                  "abilities": ["Artisan's Specialty", "Artisan Feature", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer"]
+                },
+                {
+                  "abilities": ["Artisan Fighting Style", "Artisan's Resurgence", "Signature Move"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature", "Artisan Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"],
+                  "feats": ["Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Artisan Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Artisan Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Artisan Feature"]
+                },
+                {
+                  "abilities": ["Perfected Specialty"]
+                }
+              ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "10 + Con",
+              "levels": [
+                {
+                  "abilities": ["Artisan's Specialty", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Artisan Fighting Style", "Artisan's Resurgence", "Signature Move"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Improved Specialty"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Just Got Lost", "OR", "Labwork"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant", "Quick on your Feet", "OR", "Resilient", "OR", "Scarflesh"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Commentator", "OR", "Focus", "OR", "Sharp Mind"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Perfected Specialty"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Artisan Charges",
+                  "level": ["3", "4", "5", "5", "6", "6", "7", "7", "8", "8", "9", "9", "10", "10", "11", "11", "12", "12", "13", "14"]
+                }
+              ]
+            }
+          ],
+          "otherCols": [
+            {
+              "name": "Artisan Charges",
+              "level": ["2", "2", "3", "3", "4", "4", "5", "5", "6", "6", "7", "7", "8", "8", "9", "9", "10", "10", "11", "12"]
+            }
+          ]
+        },
         {
           "name": "Assassin",
           "keywords": ["Hard-Hitting", "Stealth", "Tricky"],
@@ -3183,6 +3417,77 @@
                   "abilities": ["Reaping Strikes"]
                 }
               ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "10 + Con",
+              "levels": [
+                {
+                  "abilities": ["Steady Aim", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Assassin Fighting Style", "Ruthless Strikes", "Signature Move"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Improved Steady Aim", "OR", "Shadow Stepper"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Expert Assassin"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "feats": ["Brutality", "OR", "Guard Breaker", "OR", "Trapper"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Consistent Skills", "OR", "Damage Type Feat"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Reaping Strikes"]
+                }
+              ],
+              "notes": ["When receiving a \"Ruthless DC Bonus\" on Level-Up, the DC for your <preview href='/abilities/Ruthless Strikes'>Ruthless Strikes</preview> gets a bonus equal to the amount shown."],
+              "otherCols": [
+                {
+                  "name": "Ruthless DC",
+                  "level": ["", "+1", "+1", "+1", "+1", "+1", "+2", "+2", "+2", "+2", "+2", "+3", "+3", "+3", "+3", "+3", "+4", "+4", "+4", "+5"]
+                }
+              ]
             }
           ]
         },
@@ -3198,8 +3503,7 @@
               "feats": ["Equalizer", "Weapon Feat"]
             },
             {
-              "abilities": ["Consul Fighting Style", "Confident Provocation", "Signature Move"],
-              "feats": ["Art of Distraction"]
+              "abilities": ["Consul Fighting Style", "Confident Provocation", "Signature Move"]
             },
             {
               "other": ["Ability Score Improvement"],
@@ -3346,6 +3650,534 @@
                   "abilities": ["Perfected Encouragement"]
                 }
               ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "10 + Con",
+              "levels": [
+                {
+                  "abilities": ["Encouragement Dice", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Consul Fighting Style", "Confident Provocation", "Signature Move"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Encouraging Protection", "OR", "Lasting Encouragement"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Teamworker"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "feats": ["Art of Distraction", "OR", "Clever Disguise", "OR", "Immediate Connection", "OR", "Interpreter"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Overheal", "OR", "Smite", "OR", "Unstoppable Willpower"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Perfected Encouragement"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Enc. Die",
+                  "level": ["d6", "d6", "d6", "d6", "d8", "d8", "d8", "d8", "d8", "d10", "d10", "d10", "d10", "d10", "d12", "d12", "d12", "d12", "d12", "d12"]
+                },
+                {
+                  "name": "Bonus Enc. Dice",
+                  "level": ["+1", "+1", "+2", "+2", "+2", "+2", "+3", "+3", "+3", "+3", "+4", "+4", "+4", "+4", "+5", "+5", "+5", "+5", "+6", "+7"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Heavyweight",
+          "theme": "gray",
+          "hDice": "1d12",
+          "keywords": ["Close-Combat", "Durable", "Powerhouse"],
+          "desc": "Heavyweights use their bulky physiques in tandem with techniques that put their opponent's force against themselves. They can shrug off injuries, ignore negative conditions, and are unparalleled in sheer physical might.",
+          "levels": [
+            {
+              "abilities": ["Bullish Brawn", "Supernatural Item (Variant Rule)"],
+              "feats": ["Equalizer", "Weapon Feat"]
+            },
+            {
+              "abilities": ["Heavyweight Fighting Style", "Confident Provocation", "Signature Move"],
+              "feats": ["Trained Combatant"]
+            },
+            {
+              "other": ["Ability Score Improvement"],
+              "abilities": ["Rejuvenation"]
+            },
+            {
+              "abilities": ["Flexible Body", "OR", "Go Ahead and Take It"],
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Improved Rejuvenation", "Goading Strike", "OR", "Long Reach", "OR", "You First"]
+            },
+            {
+              "abilities": ["Condition Negation", "OR", "Great Throw"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "feats": ["Trained Combatant"],
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Feel No Pain", "OR", "Scarflesh", "OR", "Swift Recovery"]
+            },
+            {
+              "feats": ["Berserker", "OR", "Resilient", "OR", "Tanky"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Motivated", "OR", "Overheal", "OR", "Unstoppable Willpower"]
+            },
+            {
+              "feats": ["Trained Combatant", "Adrenaline Rush", "OR", "Superhuman"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Headhunter", "OR", "Quick on your Feet", "OR", "Specialized Save"]
+            },
+            {
+              "feats": ["Agility Feat", "OR", "Heavy Sleeper"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Trained Combatant", "Damage Type Feat", "OR", "Whirlwind Attacker"]
+            },
+            {
+              "feats": ["Brutality", "OR", "Guard Breaker", "OR", "Smite"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Legendary Brawn"]
+            }
+          ],
+          "variants": [
+            {
+              "nameExt": "(Modular)",
+              "levels": [
+                {
+                  "abilities": ["Bullish Brawn", "Heavyweight Feature", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer"]
+                },
+                {
+                  "abilities": ["Heavyweight Fighting Style", "Confident Provocation", "Signature Move"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature", "Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature", "Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "feats": ["Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Heavyweight Feature"]
+                },
+                {
+                  "abilities": ["Legendary Brawn"]
+                }
+              ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "15 + Con",
+              "levels": [
+                {
+                  "abilities": ["Bullish Brawn", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Heavyweight Fighting Style", "Confident Provocation", "Signature Move"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Rejuvenation"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Improved Rejuvenation"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                  "feats": ["Berserker", "OR", "Resilient", "OR", "Tanky"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Motivated", "OR", "Overheal", "OR", "Unstoppable Willpower"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Legendary Brawn"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Ability Score Max",
+                  "level": ["20", "22", "22", "22", "22", "22", "24", "24", "24", "24", "24", "26", "26", "26", "26", "26", "28", "28", "28", "30"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ranger",
+          "theme": "gray",
+          "keywords": ["Scouting", "Stealth", "Support"],
+          "desc": "Rangers are masters of stealth and the wilds. They allow themselves and allies to navigate hardship and environments through various tricks they had to learn the hard way. Rangers are capable scouts, assassins, and guides, but need support from an ally, whether party member or animal companion, to truly shine.",
+          "hDice": "1d8",
+          "levels": [
+            {
+              "abilities": ["Survivalist", "Supernatural Item (Variant Rule)"],
+              "feats": ["Equalizer", "Weapon Feat", "OR", "Familiar Bond"]
+            },
+            {
+              "abilities": ["Ranger Fighting Style", "Ranger's Recovery", "Signature Move"]
+            },
+            {
+              "abilities": ["Improved Survivalist"],
+              "feats": ["Trained Combatant"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "abilities": ["Animal Friend", "OR", "Bushcraft Alarms", "OR", "Wild's Peace"],
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Natural Explorer", "Always Prepared", "OR", "Shadow Stepper", "OR", "Uncanny Swiftness"]
+            },
+            {
+              "abilities": ["Fast Hands", "OR", "Ranger's Stakeout", "OR", "Ranger's Scouting"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Trained Combatant", "Ever Vigilant", "OR", "Resilient", "OR", "Trapper"]
+            },
+            {
+              "feats": ["Aura of Awareness", "OR", "Additional Sense"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Combat Medic", "OR", "Improvised Healing", "OR", "Pressure Point Manipulator"]
+            },
+            {
+              "feats": ["Burst", "OR", "Extra Experience", "OR", "Focus"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "feats": ["Trained Combatant", "Quick on your Feet", "OR", "Overheal", "OR", "Specialized Save"],
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Assassin", "OR", "Calculating", "OR", "Headhunter"]
+            },
+            {
+              "feats": ["Clever Disguise", "OR", "Familiar Synergy", "OR", "Light Sleeper"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "feats": ["Immense Impact", "OR", "Sentinel", "OR", "Veteran Sprinter"]
+            },
+            {
+              "feats": ["Agility Feat", "OR", "Damage Type Feat"],
+              "other": ["Ability Score Improvement"]
+            },
+            {
+              "other": ["Gain another Class Feature from a previous Level"]
+            },
+            {
+              "abilities": ["Perfected Survivalist"]
+            }
+          ],
+          "variants": [
+            {
+              "nameExt": "(Modular)",
+              "levels": [
+                {
+                  "abilities": ["Survivalist", "Ranger Feature", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer"]
+                },
+                {
+                  "abilities": ["Ranger Fighting Style", "Ranger's Recovery", "Signature Move"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "feats": ["Trained Combatant"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ranger Feature", "Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature", "Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ranger Feature", "Ranger Feature"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Ranger Feature"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "abilities": ["Ranger Feature"]
+                },
+                {
+                  "abilities": ["Perfected Survivalist"]
+                }
+              ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "10 + Con",
+              "levels": [
+                {
+                  "abilities": ["Survivalist", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat", "OR", "Familiar Bond"]
+                },
+                {
+                  "abilities": ["Ranger Fighting Style", "Ranger's Recovery", "Signature Move"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Improved Survivalist"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"]
+                },
+                {
+                  "abilities": ["Natural Explorer"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "feats": ["Aura of Awareness", "OR", "Additional Sense"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Combat Medic", "OR", "Improvised Healing", "OR", "Pressure Point Manipulator"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Perfected Survivalist"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Elemental Resistances",
+                  "level": ["+1 Resistance", "+1 Resistance", "+2 Resistances", "+2 Resistances", "+2 Resistances", "+2 Resistances", "+2 Resistances", "+3 Resistances", "+3 Resistances", "+3 Resistances", "+3 Resistances", "+3 Resistances", "+4 Resistances", "+4 Resistances", "+4 Resistances", "+4 Resistances", "+4 Resistances", "+5 Resistances", "+5 Resistances", "+6 Resistances"]
+                }
+            ]
             }
           ]
         },
@@ -3500,6 +4332,75 @@
                 },
                 {
                   "abilities": ["Paragon of Knowledge"]
+                }
+              ]
+            },
+            {
+              "nameExt": "(Abridged)",
+              "maxHp": "7 + Int",
+              "levels": [
+                {
+                  "abilities": ["Scholarly Combatant", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
+                },
+                {
+                  "abilities": ["Scholar Fighting Style", "Field Study", "Signature Move"]
+                },
+                {
+                  "other": ["Ability Score Improvement"],
+                  "abilities": ["Aura of Knowledge"]
+                },
+                {
+                  "other": ["Gain another Class Feature from a previous Level"],
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "abilities": ["Dedicated Study"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant", "Additional Sense", "OR", "Heavy Sleeper", "OR", "Interpreter", "OR", "Light Sleeper"],
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Combat Medic", "OR", "Consistent Skills", "OR", "Level-Headed"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Paragon of Knowledge"]
+                }
+              ],
+              "otherCols": [
+                {
+                  "name": "Bonus Profs",
+                  "level": ["+1 Skill Prof", "+2 Skill Profs", "+2 Skill Profs", "+2 Skill Profs", "+2 Skill Profs", "+2 Skill Profs", "+3 Skill Profs", "+3 Skill Profs", "+3 Skill Profs", "+3 Skill Profs", "+3 Skill Profs", "+4 Skill Profs", "+4 Skill Profs", "+4 Skill Profs", "+4 Skill Profs", "+4 Skill Profs", "+5 Skill Profs", "+5 Skill Profs", "+5 Skill Profs", "+6 Skill Profs"]
                 }
               ]
             }
@@ -3666,479 +4567,75 @@
                   "abilities": ["Weapon Aficionado"]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "name": "Artisan",
-          "theme": "gray",
-          "hDice": "1d6",
-          "keywords": ["Specialized", "Tricky", "Utility"],
-          "desc": "Artisans are masters of a specific craft who have figured out how to utilize the skills of their trade in unconventional but effective ways. Artisans are extremely specialized, and their builds are heavily determined by their skill set.",
-          "levels": [
-            {
-              "abilities": ["Artisan's Specialty", "Supernatural Item (Variant Rule)"],
-              "feats": ["Equalizer", "Weapon Feat"]
             },
             {
-              "abilities": ["Artisan Fighting Style", "Artisan's Resurgence", "Signature Move"]
-            },
-            {
-              "other": ["Ability Score Improvement"],
-              "abilities": ["Improved Specialty"]
-            },
-            {
-              "abilities": ["Always Prepared", "OR", "Fast Hands"],
-              "feats": ["Trained Combatant"],
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Just Got Lost", "OR", "Labwork"]
-            },
-            {
-              "abilities": ["Flexible Body", "OR", "Flexible Mind", "OR", "Well Educated"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Consistent Skills", "OR", "Extra Experience", "OR", "Jack of All Trades"]
-            },
-            {
-              "feats": ["Trained Combatant", "Quick on your Feet", "OR", "Resilient", "OR", "Scarflesh"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Commentator", "OR", "Focus", "OR", "Sharp Mind"]
-            },
-            {
-              "feats": ["Adrenaline Rush", "OR", "Agility Feat", "OR", "Swift Recovery"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Trained Combatant", "OR", "Heavy Sleeper", "OR", "Light Sleeper"]
-            },
-            {
-              "feats": ["Damage Type Feat", "OR", "Pacifist"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Additional Sense", "OR", "Level-Headed", "OR", "Smite"]
-            },
-            {
-              "feats": ["Hyperspecialization", "OR", "Practical Experience"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Perfected Specialty"]
-            }
-          ],
-          "variants": [
-            {
-              "nameExt": "(Modular)",
+              "nameExt": "(Abridged)",
+              "maxHp": "12 + Con",
               "levels": [
                 {
-                  "abilities": ["Artisan's Specialty", "Artisan Feature", "Supernatural Item (Variant Rule)"],
-                  "feats": ["Equalizer"]
+                  "abilities": ["Damage Minimum", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer", "Weapon Feat"]
                 },
                 {
-                  "abilities": ["Artisan Fighting Style", "Artisan's Resurgence", "Signature Move"]
-                },
-                {
-                  "other": ["Ability Score Improvement"],
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature", "Artisan Feature"],
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"],
-                  "feats": ["Trained Combatant"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"],
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "abilities": ["Artisan Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Artisan Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Artisan Feature"]
-                },
-                {
-                  "abilities": ["Perfected Specialty"]
-                }
-              ]
-            }
-          ],
-          "otherCols": [
-            {
-              "name": "Artisan Charges",
-              "level": ["2", "2", "3", "3", "4", "4", "5", "5", "6", "6", "7", "7", "8", "8", "9", "9", "10", "10", "11", "12"]
-            }
-          ]
-        },
-        {
-          "name": "Heavyweight",
-          "theme": "gray",
-          "hDice": "1d12",
-          "keywords": ["Close-Combat", "Durable", "Powerhouse"],
-          "desc": "Heavyweights use their bulky physiques in tandem with techniques that put their opponent's force against themselves. They can shrug off injuries, ignore negative conditions, and are unparalleled in sheer physical might.",
-          "levels": [
-            {
-              "abilities": ["Bullish Brawn", "Supernatural Item (Variant Rule)"],
-              "feats": ["Equalizer", "Weapon Feat"]
-            },
-            {
-              "abilities": ["Heavyweight Fighting Style", "Confident Provocation", "Signature Move"],
-              "feats": ["Trained Combatant"]
-            },
-            {
-              "other": ["Ability Score Improvement"],
-              "abilities": ["Rejuvenation"]
-            },
-            {
-              "abilities": ["Flexible Body", "OR", "Go Ahead and Take It"],
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Improved Rejuvenation", "Goading Strike", "OR", "Long Reach", "OR", "You First"]
-            },
-            {
-              "abilities": ["Condition Negation", "OR", "Great Throw"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "feats": ["Trained Combatant"],
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Feel No Pain", "OR", "Scarflesh", "OR", "Swift Recovery"]
-            },
-            {
-              "feats": ["Berserker", "OR", "Resilient", "OR", "Tanky"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Motivated", "OR", "Overheal", "OR", "Unstoppable Willpower"]
-            },
-            {
-              "feats": ["Trained Combatant", "Adrenaline Rush", "OR", "Superhuman"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Headhunter", "OR", "Quick on your Feet", "OR", "Specialized Save"]
-            },
-            {
-              "feats": ["Agility Feat", "OR", "Heavy Sleeper"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "other": ["Ability Score Improvement"],
-              "feats": ["Trained Combatant", "Damage Type Feat", "OR", "Whirlwind Attacker"]
-            },
-            {
-              "feats": ["Brutality", "OR", "Guard Breaker", "OR", "Smite"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Legendary Brawn"]
-            }
-          ],
-          "variants": [
-            {
-              "nameExt": "(Modular)",
-              "levels": [
-                {
-                  "abilities": ["Bullish Brawn", "Heavyweight Feature", "Supernatural Item (Variant Rule)"],
-                  "feats": ["Equalizer"]
-                },
-                {
-                  "abilities": ["Heavyweight Fighting Style", "Confident Provocation", "Signature Move"],
+                  "abilities": ["Warrior Fighting Style", "Confident Provocation", "Signature Move"],
                   "feats": ["Trained Combatant"]
                 },
                 {
                   "other": ["Ability Score Improvement"],
-                  "abilities": ["Heavyweight Feature"]
+                  "abilities": ["Warrior's Discipline"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature", "Heavyweight Feature"]
+                  "other": ["Gain another Class Feature from a previous Level"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature", "Heavyweight Feature"]
+                  "abilities": ["Improved Fighting Style"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"],
                   "other": ["Ability Score Improvement"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"],
                   "feats": ["Trained Combatant"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"],
+                  "feats": ["Feel No Pain", "OR", "Scarflesh", "OR", "Sentinel"],
                   "other": ["Ability Score Improvement"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"]
+                  "feats": ["Headhunter", "OR", "Guerilla Fighter", "OR", "Skirmisher", "OR", "Veteran Sprinter"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"],
-                  "feats": ["Trained Combatant"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Heavyweight Feature"]
-                },
-                {
-                  "abilities": ["Heavyweight Feature"]
-                },
-                {
-                  "abilities": ["Heavyweight Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Heavyweight Feature"]
-                },
-                {
-                  "abilities": ["Heavyweight Feature"],
+                  "other": ["Ability Score Improvement"],
                   "feats": ["Trained Combatant"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"],
+                },
+                {
+                },
+                {
                   "other": ["Ability Score Improvement"]
                 },
                 {
-                  "abilities": ["Heavyweight Feature"]
                 },
                 {
-                  "abilities": ["Legendary Brawn"]
+                  "feats": ["Trained Combatant"]
+                },
+                {
+                  "other": ["Ability Score Improvement"]
+                },
+                {
+                },
+                {
+                  "abilities": ["Weapon Aficionado"]
                 }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Ranger",
-          "theme": "gray",
-          "keywords": ["Scouting", "Stealth", "Support"],
-          "desc": "Rangers are masters of stealth and the wilds. They allow themselves and allies to navigate hardship and environments through various tricks they had to learn the hard way. Rangers are capable scouts, assassins, and guides, but need support from an ally, whether party member or animal companion, to truly shine.",
-          "hDice": "1d8",
-          "levels": [
-            {
-              "abilities": ["Survivalist", "Supernatural Item (Variant Rule)"],
-              "feats": ["Equalizer", "Weapon Feat", "OR", "Familiar Bond"]
-            },
-            {
-              "abilities": ["Ranger Fighting Style", "Ranger's Recovery", "Signature Move"]
-            },
-            {
-              "abilities": ["Improved Survivalist"],
-              "feats": ["Trained Combatant"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "abilities": ["Animal Friend", "OR", "Bushcraft Alarms", "OR", "Wild's Peace"],
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Natural Explorer", "Always Prepared", "OR", "Shadow Stepper", "OR", "Uncanny Swiftness"]
-            },
-            {
-              "abilities": ["Fast Hands", "OR", "Ranger's Stakeout", "OR", "Ranger's Scouting"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Trained Combatant", "Ever Vigilant", "OR", "Resilient", "OR", "Trapper"]
-            },
-            {
-              "feats": ["Aura of Awareness", "OR", "Additional Sense"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Combat Medic", "OR", "Improvised Healing", "OR", "Pressure Point Manipulator"]
-            },
-            {
-              "feats": ["Burst", "OR", "Extra Experience", "OR", "Focus"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "feats": ["Trained Combatant", "Quick on your Feet", "OR", "Overheal", "OR", "Specialized Save"],
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Assassin", "OR", "Calculating", "OR", "Headhunter"]
-            },
-            {
-              "feats": ["Clever Disguise", "OR", "Familiar Synergy", "OR", "Light Sleeper"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "feats": ["Immense Impact", "OR", "Sentinel", "OR", "Veteran Sprinter"]
-            },
-            {
-              "feats": ["Agility Feat", "OR", "Damage Type Feat"],
-              "other": ["Ability Score Improvement"]
-            },
-            {
-              "other": ["Gain another Class Feature from a previous Level"]
-            },
-            {
-              "abilities": ["Perfected Survivalist"]
-            }
-          ],
-          "variants": [
-            {
-              "nameExt": "(Modular)",
-              "levels": [
+              ],
+              "otherCols": [
                 {
-                  "abilities": ["Survivalist", "Ranger Feature", "Supernatural Item (Variant Rule)"],
-                  "feats": ["Equalizer"]
-                },
-                {
-                  "abilities": ["Ranger Fighting Style", "Ranger's Recovery", "Signature Move"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "feats": ["Trained Combatant"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Ranger Feature", "Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature", "Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Ranger Feature", "Ranger Feature"],
-                  "feats": ["Trained Combatant"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Ranger Feature"],
-                  "other": ["Ability Score Improvement"]
-                },
-                {
-                  "abilities": ["Ranger Feature"]
-                },
-                {
-                  "abilities": ["Perfected Survivalist"]
+                  "name": "Ability Score Bonus",
+                  "level": ["", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", ""]
                 }
               ]
             }

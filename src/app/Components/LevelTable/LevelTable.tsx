@@ -48,7 +48,7 @@ export default function LevelTable(props: LevelTableProps) {
             <tr key={`level-${i+1}`}>
               <td>{i+1}</td>
               {(props.showProf ?? true) &&
-                <td>+{calcPB(i)}</td>
+                <td>+{calcPB(i+1)}</td>
               }
               {props.beforeLabels && props.beforeLabels.map((l, j) => (
                 <td key={`before-item-${i}-${j}`}>{level.beforeEx ? level.beforeEx[j] : ""}</td>

@@ -99,7 +99,7 @@ export default function ClassesContent({data}: {data: ClassData | undefined}) {
       </div>
       {varData.notes &&
         varData.notes.map((n, i) => (
-          <p key={`${varData.name}-note-${i}`}><small><b>Note:</b> <i>{n}</i></small></p>
+          <p key={`${varData.name}-note-${i}`}><small><b>Note:</b> <HTMLInclusiveText as="i" text={n}/></small></p>
         ))
       }
       {varData.extra &&
