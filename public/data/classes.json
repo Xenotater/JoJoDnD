@@ -84,7 +84,7 @@
         {
           "name": "Stand Whispers",
           "content": [
-            "<p>Those who have the potential to gain a Stand and are destined to in the future may have what is known as a Stand Whisper. This is an Ability that manifests itself before the User actually has controll over their Stand, which may not necessarily be the same as their Stand Ability would be. We see examples of this in <a href='https://jojowiki.com/Joseph_Joestar'>Joseph</a>'s \"Your Next Line is\" being a form of future prediction, young <a href='https://jojowiki.com/Giorno_Giovanna'>Giorno</a> growing grass to cover the injured gangster, and <a href='https://jojowiki.com/Guido_Mista'>Mista</a>'s ability to dodge bullets at point-blank range. Stand Whispers are often subconscious, but the User can utilize them to their full potential if they take notice of how the Ability functions. The Whispers disappear once the User obtains their Stand.</p>",
+            "<p>Those who have the potential to gain a Stand and are destined to in the future may have what is known as a Stand Whisper. This is an Ability that manifests itself before the User actually has control over their Stand, which may not necessarily be the same as their Stand Ability would be. We see examples of this in <a href='https://jojowiki.com/Joseph_Joestar'>Joseph</a>'s \"Your Next Line is\" being a form of future prediction, young <a href='https://jojowiki.com/Giorno_Giovanna'>Giorno</a> growing grass to cover the injured gangster, and <a href='https://jojowiki.com/Guido_Mista'>Mista</a>'s ability to dodge bullets at point-blank range. Stand Whispers are often subconscious, but the User can utilize them to their full potential if they take notice of how the Ability functions. The Whispers disappear once the User obtains their Stand.</p>",
             "<p>Stand Whispers may manifest differently for someone destined for an <preview href='/classes/Act-Type'>Act-Type</preview> Stand, taking the form of Act 0. Act 0 Stands do not have an Ability, nor any real capacity to move, attack, dodge, or evade. If they can even be summoned at all, they manifest as a large egg. Once <preview href='/abilities/Act 1'>Act 1</preview> manifests, this Act ceases to exist. When necessary, an Act 0 Stand may be treated as having a x1 Multiplier for Range and Durability and a x0 in the other scores.</p>"
           ]
         }
@@ -519,7 +519,7 @@
                 {
                 },
                 {
-                  "other": ["Attack Dice Increases to 2d8"]
+                  "other": ["Attack Dice Increases to 3d6"]
                 },
                 {
                   "other": ["Ability Score Improvement"]
@@ -1039,7 +1039,7 @@
           "links": ["High_Priestess", "Strength", "Wheel_of_Fortune", "The_Fool", "Love_Deluxe"],
           "keywords": ["Durable", "Long-Range", "Unstoppable"],
           "desc": "Enhancement-Type Stands are bound to tangible objects from their environment, making them powerful, durable, and with a long range, but making the presence of the supernatural obvious to those unable to see Stands, as well as able to be damaged by mundane means. They are often unsubtle and blunt, and while not every task needs a hammer, sometimes a hammer is the most useful tool for the job.",
-          "notes": ["Enhancement-Type Stands are powerful, but all damage types are able to harm them, not just Stand damage types."],
+          "notes": ["Enhancement-Type Stands are powerful, but all damage type are able to harm them, not just Stand damage types."],
           "hDice": "1d10",
           "dcName": "Stand DC",
           "dc": "8 + Cha + Proficiency Bonus",
@@ -1305,7 +1305,7 @@
               "other": ["Ability Score Improvement"]
             },
             {
-              "abilities": ["Armored Stand", "OR", "Feat of Power", "OR", "Melee Barrage"],
+              "abilities": ["Feat of Power", "OR", "Melee Barrage"],
               "other": ["Gain another Class Feature from a previous Level"]
             },
             {
@@ -2521,7 +2521,7 @@
           "dc": "8 + Con + Proficiency Bonus",
           "keywords": ["Healer", "Powerhouse", "Undead Annihilator"],
           "desc": "Users of the Sacred Art of The Ripple are able to harness Hamon Energy, the energy of life itself. So long as they can breathe, users of The Ripple can use Hamon to heal, harm, annihilate Undead, and empower their physical abilities.",
-          "notes": ["When receiving a \"Phys. Bonus\" on Level-Up, you gain that bonus to one of your physical (Str, Dex, Con) Ability Scores"],
+          "notes": ["When receiving a \"Phys. Bonus\" on Level-Up, you gain that bonus to one of your physical (Str, Dex, Con) Ability Scores."],
           "theme": "rgb(253, 255, 108)",
           "levels": [
             {
@@ -2679,7 +2679,6 @@
                   "abilities": ["Ripple Feature"]
                 },
                 {
-                  "other": [],
                   "abilities": ["Perfected Ripple"]
                 }
               ]
@@ -2732,6 +2731,7 @@
                 {
                 },
                 {
+                  "abilities": ["Deep Pass Overdrive"],
                   "other": ["Ability Score Improvement"]
                 },
                 {
@@ -2807,7 +2807,7 @@
               "abilities": ["Enhanced Custom Spin Technique", "Expose Weakness", "OR", "Immense Friction", "OR", "Restraining Spin"]
             },
             {
-              "abilities": ["Preparing For Infinity", "Create Mirage", "OR", "Deflect Distance Attack"],
+              "abilities": ["Preparing For Infinity", "Create Mirage", "OR", "Deflect Distance Attack", "OR", "Self-Compresssion"],
               "other": ["Ability Score Improvement"]
             },
             {
@@ -3948,7 +3948,7 @@
               ],
               "otherCols": [
                 {
-                  "name": "Ability Score Max",
+                  "name": "Str/Con Max",
                   "level": ["20", "22", "22", "22", "22", "22", "24", "24", "24", "24", "24", "26", "26", "26", "26", "26", "28", "28", "28", "30"]
                 }
               ]
@@ -4264,8 +4264,8 @@
               "nameExt": "(Modular)",
               "levels": [
                 {
-                  "abilities": ["Scholarly Combatant", "Supernatural Item (Variant Rule)"],
-                  "feats": ["Equalizer", "Weapon Feat"]
+                  "abilities": ["Scholarly Combatant", "Scholar Feature", "Supernatural Item (Variant Rule)"],
+                  "feats": ["Equalizer"]
                 },
                 {
                   "abilities": ["Scholar Fighting Style", "Field Study", "Signature Move"]
@@ -4419,7 +4419,7 @@
               "feats": ["Equalizer", "Weapon Feat"]
             },
             {
-              "abilities": ["Confident Provocation", "Warrior Fighting Style", "Signature Move"],
+              "abilities": ["Warrior Fighting Style", "Confident Provocation", "Signature Move"],
               "feats": ["Trained Combatant"]
             },
             {
@@ -4634,7 +4634,7 @@
               ],
               "otherCols": [
                 {
-                  "name": "Ability Score Bonus",
+                  "name": "Stat Bonus",
                   "level": ["", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", "", "+2 OR +1 and + 1", "", ""]
                 }
               ]
