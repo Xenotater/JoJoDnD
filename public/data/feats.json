@@ -128,7 +128,7 @@
     },
     {
       "name": "Energy Imbuement",
-      "desc": "Some Stand Users are able to extend just a little bit of energy into a physical object, incorporating in into their Stand.",
+      "desc": "Some Stand Users are able to extend just a little bit of energy into a physical object, incorporating it into their Stand.",
       "effects": [
         "You may make an object a semi-permanent part of your Stand by imbuing it with Stand Energy for 8 hours.",
         "The object now deals Stand damage and gains the same resistance that the rest of your Stand has.",
@@ -545,7 +545,7 @@
     {
       "name": "Familiar Fighting Spirit",
       "desc": "Your Familiar is quite special, and through its strong fighting spirit, has developed a <preview href='/classes/Stand'>Stand</preview> of its own.",
-      "effects": ["In order for your Familiar to have a Stand, <b>both of you must have this Feat</b>.", "Your Familiar now uses Stand features rather than the ones normally gained by Familiars. They may also use Familiar Feats or regular Feats, and has an amount of Feats equal to their Proficiency Bonus like a regular character.", "They still roll Familiar Stats for determining Ability Scores, they keep their Size and they use the Familiar's scaling Ability dice."],
+      "effects": ["In order for your Familiar to have a Stand, <b>both of you must have this Feat</b>.", "Your Familiar now uses Stand features rather than the ones normally gained by Familiars. They may also use Familiar Feats or regular Feats, and have an amount of Feats equal to their Proficiency Bonus like a regular character.", "They still roll Familiar Stats for determining Ability Scores, they keep their Size and they use the Familiar's scaling Ability dice."],
       "tags": ["Passive", "Other", "Stat Change"]
     },
     {
@@ -584,7 +584,7 @@
       "name": "Epic Feats",
       "desc": "",
       "effects": [],
-      "subFeats": ["Extreme Motivation", "Immovable Object", "Legendary Recovery", "Skill Master", "Superhuman Ability", "Terrifying Aura", "Uncanny Reflexes", "Unstoppable Force", "Warrior's Zeal"],
+      "subFeats": ["Extreme Motivation", "Bane of Infrastructure", "Hyperadaptive", "Immovable Object", "Legendary Recovery", "Skill Master", "Superhuman Ability", "Terrifying Aura", "Uncanny Reflexes", "Unstoppable Force", "Warrior's Zeal"],
       "expanded": false
     },
     {
@@ -734,12 +734,7 @@
       "name": "Berserker",
       "desc": "Either by entering a trance, or through sheer adrenaline and rage, you have found a way to tap into a primal rage locked within you. You are able to use it to great destructive effect, at risk of pushing yourself far past your limits.",
       "effects": [
-        "As a Free Action, you may go Berserk. This lasts until you choose to exit this state or for an amount of Turns equal to twice your Proficiency Bonus, so long as you either make a Skill Check using Strength (including Grapple and Shove) or at least one Attack Roll using Strength on your Turn. When you going Berserk, you gain the following traits<ul>",
-        "While Berserk, your Strength Modifier increases by an amount equal to your Proficiency Bonus. If you have a Stand, your Stand's Power Modifier increases by the same amount.",
-        "Your Melee Attacks gain the <preview href='/weapons#attributes'>Siege</preview> attribute.",
-        "You gain Resistance to Piercing, Slashing, and Fire damage (so long as you are not Vulnerable).",
-        "You do not go unconscious when you hit 0 HP, but you still make Death Saves as normal until healed. If you fail all three Death Saves, you die as normal. Getting hit by anything still results in a failed Death Save.",
-        "Your mental faculties are unable to keep up while your body is in this accelerated state. Your sense of reason is reduced, replaced by a boiling rage that screams at you to destroy everyone and everything in your path. You have Disadvantage on all Intelligence, Wisdom, and Charisma Saving Throws, as well as all Intelligence and Charisma Checks except Intimidate.</ul>",
+        "As a Free Action, you may go Berserk. This lasts until you choose to exit this state or for an amount of Turns equal to twice your Proficiency Bonus, so long as you either make a Skill Check using Strength (including Grapple and Shove) or at least one Attack Roll using Strength on your Turn. While Berserk, you gain the following traits<ul><li>Your Strength Modifier increases by an amount equal to your Proficiency Bonus. If you have a Stand, your Stand's Power Modifier increases by the same amount.</li><li>Your Melee Attacks gain the <preview href='/weapons#attributes'>Siege</preview> attribute.</li><li>You gain Resistance to Piercing, Slashing, and Fire damage (so long as you are not Vulnerable).</li><li>You do not go unconscious when you hit 0 HP, but you still make Death Saves as normal until healed. If you fail all three Death Saves, you die as normal. Getting hit by anything still results in a failed Death Save.</li><li>Your mental faculties are unable to keep up while your body is in this accelerated state. Your sense of reason is reduced, replaced by a boiling rage that screams at you to destroy everyone and everything in your path. You have Disadvantage on all Intelligence, Wisdom, and Charisma Saving Throws, as well as all Intelligence and Charisma Checks except Intimidate.</li></ul>",
         "You may only go Berserk twice per Long Rest, but may take a level of Exhaustion in order to do so more than twice."
       ],
       "prereq": "Str 13+ and Con 13+",
@@ -765,7 +760,7 @@
       "name": "Class Initiate",
       "desc": "You've learned a few skills from others, allowing you to fight in a different way.",
       "effects": [
-        "You gain a single Level in a <a href='/classes'>Class</a> of your choice. Additional levels gained through Class Initiate do not increase your total Level (for the sake of Proficiency Bonus, Level-based damage effects against you, etc). You also do not gain Hit Points from the Levels taken, nor Ability Score Improvements (with the exception of +1 Physical Stat boosts from Ripple, and increasing your Stand Stats). Class Initiate Levels do count for anything requiring a Class prerequisite. Those with a Stand cannot gain Levels in a different Stand Type than the one they already have.",
+        "You gain a single Level in a <a href='/classes'>Class</a> of your choice. Additional levels gained through Class Initiate do not increase your total Level (for the sake of Proficiency Bonus, Level-based damage effects against you, etc). You also do not gain Hit Points from the Levels taken, nor Ability Score Improvements (with the exception of the Stat boosts from Ripple and Warrior, and increasing your Stand Stats). Class Initiate Levels do count for anything requiring a Class prerequisite. Those with a Stand cannot gain Levels in a different Stand Type than the one they already have.",
         "You can take this Feat multiple times to increase your Level in that Class by 1, or a different Class."
       ],
       "tags": ["Passive", "Other", "Stackable"]
@@ -834,7 +829,7 @@
     },
     {
       "name": "Slasher",
-      "desc": "You have the ability to deal grevious wounds using slashing attacks.",
+      "desc": "You have the ability to deal grievous wounds using slashing attacks.",
       "effects": [
         "As a Bonus Action, you may make a single Attack, so long as that Attack deals Slashing damage. When you land this Attack, you force your target to make a Save against a DC of 8 + twice your Proficiency Bonus. You choose one of the following options:<ul><li>The target is forced to make a Constitution (NOT Durability) Save. If they fail, the next time an enemy deals damage to them before the start of your next Turn, it is doubled.</li><li>If you roll a 1 on any of the Damage Dice for this Attack, reroll them, keeping the new result. Furthermore, if you roll the maximum amount on any Damage Dice, you roll another Damage Die of the same die size you rolled max on (neither of the reroll abilities apply to additional dice gained in this way).</li></ul>",
         "Those who have Vulnerability to Slashing have Disadvantage on the Saving Throws, those who have Resistances have Advantage on the Saves, and those who have Immunity are immune to these effects entirely."
@@ -867,33 +862,7 @@
       "name": "Weapon Attribute Specialist",
       "desc": "You have the capability to bring about the best in certain weapons.",
       "effects": [
-        "Choose up to 5 of the following <preview href='/weapons#attributes'>weapon attributes</preview>. Whenever you use a weapon with one of those properties, you gain additional buffs.<ul><li>AC Bonus: Gives an additional +1 to AC.",
-        "Ambush: Your target counts as Surprised, so long as you move before them in Initiative on the first turn of combat.",
-        "Bayonet: Bayonet damage increased to 1d10. Versatile increased to 1d12.",
-        "Bulky: You may move up to half your Movement Speed each Turn when Braced.",
-        "Complex: Only takes two Attacks to reload, rather than three.",
-        "Concealed: You may add your Proficiency Bonus in addition to other modifiers to any Check made to conceal a weapon with this property.",
-        "Conductive: When you make an Attack channeling electricity or Ripple, you may choose to have the physical damage of the weapon be lightning or radiant, depending on what you're channeling.",
-        "Firearm: Does not jam if a Natural 1 is rolled.",
-        "Fist: Whenever you make an Attack with a Fist weapon as a Bonus Action through any kind of Dual Wielding (normal or fighting style), you get an additional Attack that must be used as an Unarmed Strike or Fist weapon Attack.",
-        "Flame: Fire damage is doubled against flammable objects.",
-        "Hunker: You may move up to half your Movement Speed each Turn when gaining Cover from Hunker (can only be used if you have the Movement Speed available to do so).",
-        "Light: You may use a non-light weapon in one hand, so long as you have a light weapon in the other.",
-        "Limited Hand: Weapons or objects equipped no longer have to be Light, they just have to be one-handed weapons or small objects.",
-        "Open Hand: You have a +4 bonus to Checks made to Shove or maintain a Grapple you have on someone.",
-        "Point Blank: If this weapon is fired within Melee Range, it is considered a Melee Attack.",
-        "Radius: If the weapon has less than 5m of radius by default, it gains 1 additional meter. If it has more than 5 meters of radius by default, it gains 2 additional meters.",
-        "Ranged: When you miss with a ranged weapon Attack at less than half of it Short Range, you may use your Reaction to reroll the Attack Roll.",
-        "Reach: This weapon can attack targets from up to 3 meters away.",
-        "Reliable: If you roll a Nat 1, you may reroll the Attack Roll, keeping the new result.",
-        "Reload: You may also reload as a Bonus Action.",
-        "Remote: Can be detonated from up to 5km away.",
-        "Return: Catching a returning weapon becomes a Free Action.",
-        "Siege: This weapon deals triple damage to objects.",
-        "Timer: The timer may be set for up to 24 hours.",
-        "Thrown: The Short and Long Range of thrown weapons increases by 5 meters.",
-        "Two-Handed: When Attacking with a Two-Handed weapon, reroll any 1s, 2s, or 3s rolled on damage dice. You must keep the new result.",
-        "Versatile: When using one hand you may reroll any 1s rolled on the Damage Dice. When using two hands you may reroll any 1s or 2s on the Damage Dice. You must keep the new result in either case.</li></ul>",
+        "Choose up to 5 of the following <preview href='/weapons#attributes'>weapon attributes</preview>. Whenever you use a weapon with one of those properties, you gain additional buffs.<ul><li>AC Bonus: Gives an additional +1 to AC.</li><li>Ambush: Your target counts as Surprised, so long as you move before them in Initiative on the first turn of combat.</li><li>Bayonet: Bayonet damage increased to 1d10. Versatile increased to 1d12.</li><li>Bulky: You may move up to half your Movement Speed each Turn when Braced.</li><li>Complex: Only takes two Attacks to reload, rather than three.</li><li>Concealed: You may add your Proficiency Bonus in addition to other modifiers to any Check made to conceal a weapon with this property.</li><li>Conductive: When you make an Attack channeling electricity or Ripple, you may choose to have the physical damage of the weapon be lightning or radiant, depending on what you're channeling.</li><li>Firearm: Does not jam if a Natural 1 is rolled.</li><li>Fist: Whenever you make an Attack with a Fist weapon as a Bonus Action through any kind of Dual Wielding (normal or fighting style), you get an additional Attack that must be used as an Unarmed Strike or Fist weapon Attack.</li><li>Flame: Fire damage is doubled against flammable objects.</li><li>Hunker: You may move up to half your Movement Speed each Turn when gaining Cover from Hunker (can only be used if you have the Movement Speed available to do so).</li><li>Light: You may use a non-light weapon in one hand, so long as you have a light weapon in the other.</li><li>Limited Hand: Weapons or objects equipped no longer have to be Light, they just have to be one-handed weapons or small objects.</li><li>Open Hand: You have a +4 bonus to Checks made to Shove or maintain a Grapple you have on someone.</li><li>Point Blank: If this weapon is fired within Melee Range, it is considered a Melee Attack.</li><li>Radius: If the weapon has less than 5m of radius by default, it gains 1 additional meter. If it has more than 5 meters of radius by default, it gains 2 additional meters.</li><li>Ranged: When you miss with a ranged weapon Attack at less than half of its Short Range, you may use your Reaction to reroll the Attack Roll.</li><li>Reach: This weapon can attack targets from up to 3 meters away.</li><li>Reliable: If you roll a Nat 1, you may reroll the Attack Roll, keeping the new result.</li><li>Reload: You may also reload as a Bonus Action.</li><li>Remote: Can be detonated from up to 5km away.</li><li>Return: Catching a returning weapon becomes a Free Action.</li><li>Siege: This weapon deals triple damage to objects.</li><li>Timer: The timer may be set for up to 24 hours.</li><li>Thrown: The Short and Long Range of thrown weapons increases by 5 meters.</li><li>Two-Handed: When Attacking with a Two-Handed weapon, reroll any 1s, 2s, or 3s rolled on damage dice. You must keep the new result.</li><li>Versatile: When using one hand you may reroll any 1s rolled on the Damage Dice. When using two hands you may reroll any 1s or 2s on the Damage Dice. You must keep the new result in either case.</li></ul>",
         "You may take this Feat additional times if desired."
       ],
       "tags": ["Passive", "Offense", "Multiple Options"]
@@ -978,7 +947,7 @@
       "name": "Focus",
       "desc": "You're able to clear your mind and focus clearly on the task at hand.",
       "effects": [
-        "You gain a resource called Focus, which allows you to give yourself a +1 bonus to a Skill Check, Saving Throw, or Attack Roll that you're Proficient in. You may choose how much Focus to add after the result of the roll, but before your DM tells you if you succeed or failed.",
+        "You gain a resource called Focus, which allows you to give yourself a +1 bonus to a Skill Check, Saving Throw, or Attack Roll that you're Proficient in. You may choose how much Focus to add after the result of the roll, but before your DM tells you if you succeed or fail.",
         "The amount of Focus you have is equal to your Wisdom Modifier (minimum of 1) x Proficiency Bonus.",
         "You regain an amount of Focus equal to your Wisdom Modifier on a Short Rest, and regain it all on a Long Rest."
       ],
@@ -1036,14 +1005,14 @@
       "desc": "You have a tactical mind, able to quickly assess your situation and environment to help you and your allies make the most optimal choices.",
       "effects": [
         "You gain a resource known as Tactician Dice, getting an amount of d8s equal to your Intelligence Modifier. You regain all spent Tactician Dice on a Short or Long Rest. You may use these dice to perform one of the following effects. Any effects that require a Saving Throw use a DC of 8 + Intelligence Modifier + Proficiency Bonus.<ul ><li>Ally's Strike: As a Reaction you may direct an ally to make a single Attack, adding 1d8 to the Attack Roll. If the Attack lands, it deals additional damage equal to the d8's result + your Intelligence Modifier.</li><li>Ambassador: When you or an ally within 5m makes a Charisma Skill Check you may swap the Charisma Modifier bonus to instead use your Intelligence Modifier and add 1d8 to the result.</li><li>Assessment: When you or an ally within 5m makes a Skill Check to gather information in some way (Investigation, Medicine, Knowledge, Perception, Science, Supernatural, Survival, Vibe), you may spend a Reaction to add 1d8 plus your Intelligence Modifier to the roll if it fails, potentially resulting in a success.</li><li>Reposition: As a Reaction you may direct an ally within 5m to reposition themselves, letting them move an amount of meters equal to 1d8 plus your Intelligence Modifier. Opportunity Attacks may still be made against this ally, but with a -4 penalty.</li></ul>",
-        "You may take this Feat multiple times. If you take the Feat twice, your Tactician Dice become 1d12 instead of 1d8 and you gain 2 more dice per Short or Long Rest. Furthermore, if you do not like the result rolled on one of your Tactician Dice, you can spend another to reroll it as a Free Action, but you must keep the new result. Each time you take this Feat past the 2nd, you gain an additional 2 Tactician Dice."
+        "You may take this Feat multiple times. If you take the Feat twice, your Tactician Dice become d12s instead of d8s and you gain 2 more dice per Short or Long Rest. Furthermore, if you do not like the result rolled on one of your Tactician Dice, you can spend another to reroll it as a Free Action, but you must keep the new result. Each time you take this Feat past the 2nd, you gain an additional 2 Tactician Dice."
       ],
       "tags": ["Active", "Buff", "Offense", "Utility", "Defense", "Limited Uses", "Stackable"]
     },
     {
       "name": "Two Modes",
       "desc": "Interestingly, you have somehow gained power over your Stand, despite how incredibly volatile Remote Stands can be.",
-      "effects": ["At any time, as an Attack, you may switch to or from Ranged Mode.", "In Ranged Mode, Remote Stands may function as any other Stand does, in that they may be controlled by the User's will, and can follow specific commands. However, while in Ranged Mode, you may not use your Stand Ability or spend Stand Enegy in any way. If your Stand has Stand Marking active, that also deactivates upon changing to Ranged Mode.", "Your Stand's Stats do not change upon switching modes."],
+      "effects": ["At any time, as an Attack, you may switch to or from Ranged Mode.", "In Ranged Mode, Remote Stands may function as any other Stand does, in that they may be controlled by the User's will, and can follow specific commands. However, while in Ranged Mode, you may not use your Stand Ability or spend Stand Energy in any way. If your Stand has Stand Marking active, that also deactivates upon changing to Ranged Mode.", "Your Stand's Stats do not change upon switching modes."],
       "prereq": "<preview href='/abilities/Programmed Stand'>Programmed Stand</preview>",
       "tags": ["Active", "Other", "Has Prerequisite"]
     },
@@ -1081,7 +1050,7 @@
       "name": "Phenomenon Stand",
       "desc": "Your Stand's physical manifestation greatly weakens in exchange for a massive increase in your ability's potency.",
       "effects": [
-        "Your Stand's physical Stats (Power, Precision, Durability) all drop to 0 and cannot be increased in any manner. The physical manifestation of your Stand either becomes non-existant or so physically frail that it barely exists tangibly.",
+        "Your Stand's physical Stats (Power, Precision, Durability) all drop to 0 and cannot be increased in any manner. The physical manifestation of your Stand either becomes non-existent or so physically frail that it barely exists tangibly.",
         "You gain <preview href='/abilities/Enhanced Custom Ability'>Enhanced Custom Ability</preview>. If you already have Enhanced Custom Ability you get to choose an additional option from it.",
         "Your Range, Speed, and Stand Energy Stats all get a multiplier boost of 3. For example, an Ability-Type with a x4 for Int, x3 for Wis, and x5 for Cha would be boosted to x7, x6, and x8 respectively.",
         "To determine Stand AC, you may instead use 10 + Speed Modifier + Stand Energy Modifier. In addition, you may use Speed or Stand Energy to determine your Stand DR instead of Durability."

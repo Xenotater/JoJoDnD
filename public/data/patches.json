@@ -8,32 +8,19 @@
       "notes": [
         {
           "content": "Completely rewrote the entire site from scratch using a new framework",
-          "notes": [
-            "This will allow for much more consistency, stability, and maintainability, making it significantly easier to fix existing features and create new ones."
-          ]
+          "notes": ["This will allow for much more consistency, stability, and maintainability, making it significantly easier to fix existing features and create new ones."]
         },
         {
           "content": "Imported all changes relating to the new 1.14 update for the system",
-          "notes": [
-            "This included adding support for multiple Class Variants, rather than just Standard and Modular, since Abridged now exists.",
-            "This also added a new section to the Rules page, and some improvements to the responsiveness of those tabs was necessary to support that."
-          ]
+          "notes": ["This included adding support for multiple Class Variants, rather than just Standard and Modular, since Abridged now exists.", "This also added a new section to the Rules page, and some improvements to the responsiveness of those tabs was necessary to support that."]
         },
         {
           "content": "Added several long-desired quality of life features",
-          "notes": [
-            "A site-wide search bar that can allow you to easily find definitions for most things by name.",
-            "A preview window that shows up while hovering over most links and search results that allows you to peek at their definition without re-navigating.",
-            "A filter modal in most content lists that allows you to filter the items by type, source, etc."
-          ]
+          "notes": ["A site-wide search bar that can allow you to easily find definitions for most things by name.", "A preview window that shows up while hovering over most links and search results that allows you to peek at their definition without re-navigating.", "A filter modal in most content lists that allows you to filter the items by type, source, etc."]
         },
         {
           "content": "The Community Resources page now allows for direct upload and management of your own resources",
-          "notes": [
-            "This requires an approval process, but should make creating resources much easier compared to the previous process of manually sending the information to an admin.",
-            "As more are anticipated, Community Resources are now sortable and searchable, and can be 'liked' or 'upvoted' by users to boost their ranking in the default \"Top\" sort.",
-            "Existing resources will need to be assigned to a user account, please contact an admin to associate your resources."
-          ]
+          "notes": ["This requires an approval process, but should make creating resources much easier compared to the previous process of manually sending the information to an admin.", "As more are anticipated, Community Resources are now sortable and searchable, and can be 'liked' or 'upvoted' by users to boost their ranking in the default \"Top\" sort.", "Existing resources will need to be assigned to a user account, please contact an admin to associate your resources."]
         },
         {
           "content": "Added support for more future QoL additions",
@@ -47,22 +34,121 @@
         },
         {
           "content": "Made several more improvements to security and consistency in the backend",
-          "notes": [
-            "Images are now hosted in an S3 bucket, rather than the horrible inefficiency of being stored as text in the database.",
-            "Passwords use a more secure hashing method. We don't believe the previous method resulted in any compromised accounts, but the new method is better and more standard. Your password will be updated automatically upon logging in."
-          ]
+          "notes": ["Images are now hosted in an S3 bucket, rather than the horrible inefficiency of being stored as text in the database.", "Passwords use a more secure hashing method. We don't believe the previous method resulted in any compromised accounts, but the new method is better and more standard. Your password will be updated automatically upon logging in."]
         }
       ]
     },
     {
       "version": "1.14.0",
       "type": "system",
-      "title": "The Class Overhaul",
+      "title": "The Big Bad Update",
       "date": "2026-12-31",
       "notes": [
         {
-
-        }
+          "content": "Many smaller rules have been changed for better game balance and to encourage creative play!",
+          "notes": [
+            "Levels of Proficiency now capped at Mastery (PBx3) once again to prevent numbers from getting too crazy.",
+            {
+              "content": "Mounts and Vehicles have been added, as well as associated rules for them. They move in Movement Chunks, allowing them to move much faster, but with less accuracy than a normal creature.",
+              "notes": ["Mounts added: Camel, Donkey, Elephant, Horse, Mule, and Ox.", "Vehicles added: Skateboard, Bicycle, Dog-Pulled Sled, Chariot, Dirtbike, Motorcycle, ATV, Compact Car, Sports Car, Large Car, Truck, SUV, Semi-Truck, Oar-Propelled Boat, Motorboat, Sailboat, Small Plane, Propeller Plane, and Helicopter."]
+            },
+            {
+              "content": "Conditions simplified across the board, changing a lot of the annoying +/-2 and +/-4 to Advantage and Disadvantage instead, as well as some tweaks for simplicity.",
+              "notes": ["Changed Conditions: Blinded, Charmed, Confused, Deafened, Downed, Exhausted, Frightened, Grappled, Hypnotized, Incapacitated, Invisible, Overwhelmed, Petrified, Poisoned, Possessed, Prone, Restrained, Staggered, Stunned."]
+            },
+            {
+              "content": "Stand AC has been tweaked again! Its rules have been clarified and streamlined across the board. ",
+              "notes": ["If Stands are on their own and not protecting anything, there are three results, being Miss, Stand Hit, and Direct Hit. This makes having your Stand out on its own a little more risky, and actually allows opponents to feasibly fight against a long-range stand or a stand separated from its user."]
+            },
+            "Speed Duels are given slightly more use, as a method to obviously steal a held item from another creature, as well as a way to escape melee range without triggering an Opportunity Attack.",
+            {
+              "content": "Inspiration has been reworked into two new Mechanics, Determination and Teamwork!",
+              "notes": ["Determination: Allows for Rerolls, a per Long-Rest resource based on Charisma that all characters may access.", "Teamwork: Allows for various Teamwork-based abilities with nearby allies. Often given as a reward for collaborative play, naturally nudging players towards cooperation to solve their problems."]
+            }
+          ]
+        },
+        {
+          "content": "A few Miscellaneous changes to Races!",
+          "notes": ["Animals, Rock Animals, Familiars, and Chimeras have had their Movement Speeds increased to put them closer to the Movement Speeds of Mounts.", "Living Stand have some basic rules clarified, and gain Anchored Stand as a Racial Feature.", "Ultimate Being clarified, ensuring that while Undead Nature is lost, other features gained while Undead remain, as well as having more Maximum HP."]
+        },
+        "Passions given more information on Bonus Proficiencies, including Proficiencies being gained from Intelligence being included, as well as rules for specifics on taking Non-Skill Proficiencies for Bonus Proficiencies.",
+        {
+          "content": "Massive Changes to Classes, the main focus of the Update.",
+          "notes": [
+            {
+              "content": "All Classes all now:",
+              "notes": [
+                "Have Abridged Variants. Abridged Classes are for DMs trying to make NPCs or Players new to the system, having less Class Features, but are more powerful as a baseline.",
+                "Gain their important Class Features earlier. This allows for a focus on early to mid-game play, where numbers and balance is much easier. It also allows for easier multiclassing and clearly defines a Class Identity from early on. For levels 7 and higher, allows to take feats or Class Features not taken earlier.",
+                "Gain a dedicated flat Maximum HP increase, rather than a roll. Makes Maximum HP increases consistent across all levels, and makes early game play less punishing.",
+                "Have a short description to say what they specialize in, as well as some weaknesses they have. They also have keywords to quickly describe their playstyle and niche."
+              ]
+            },
+            {
+              "content": "New Class! It is known as Divination. It uses Rituals and Components in order to gain information relating to Fate that could not be obtained otherwise. The following abilities were added for it:",
+              "notes": ["Astral Projection, Commune, Custom Divination Technique, Disaster's Flow, Divination Basics, Divination Fighting Style, Familiar Focus, Faster Rituals,  Fortune(ate), Insight, Medium, Prophecy, Revelation, Scrying, Soul Read, Spiritual Divination (Variant Rule), Thread Reader, Vessel, and Weaken Spirit."]
+            },
+            {
+              "content": "All Classes are given additional abilities and a better identity.",
+              "notes": [
+                "Ability-Type, Enhancement-Type, Independent-Type, Power-Type, Scholar, and Warrior tweaked slightly to have better identity and more frontloaded features.",
+                {
+                  "content": "Act Type had several changes to them, including each of the variants only gaining one Class Feature Baseline",
+                  "notes": ["Close-Range gains Feat of Power, Long-Range gains Slippery, Ability-Focused gains Resilient, and Remote-Type gains Programmed Stand."]
+                },
+                {
+                  "content": "Artisan had a couple changes to make them more viable and interesting.",
+                  "notes": ["Artisan's Hit Dice increased to 1d8. Allows them to function either as better close-range or support characters without being too squishy.", "Artisan given reworked Improved Specialty, giving them a more interesting identity upon reaching level 3."]
+                },
+                "Assassin is given Ruthless Strikes and various features relating to it, giving them a distinct identity as a debuffer with combat utility.",
+                "Consul has Encouragement Dice buffed, as well as features that allow them to have more use in social situations.",
+                "Heavyweight is given more features to remove or shrug off debuffs, and to perform more combat utility.",
+                "Hive-Type given some more useful stand class features, as well as the unique Dismantle for utility.",
+                {
+                  "content": "Remote-Type had several changes, making them more faithful to their depiction in the source material.",
+                  "notes": ["Due to Stands at Long Range being easier to target, Programmed Stand now means any damage taken by the Stand is reduced to One-Third.", "Remote Stands given similar Stand Stat increases as Revenge-Type to make them more threatening on their own.", "However, to reflect the user being more vulnerable, Remote's Hit Dice was reduced to 1d6."]
+                },
+                "Ranged-Type rebalanced and tweaked to allow them to really fill the Jack-of-All Trades role, making them versatile without making them the best in every field.",
+                "Ranger is given a more clear identity with Class Features relating to support, utility, and interactions with the natural world.",
+                "Revenge-Type buffed to allow them to summon their stand more easily, with all of their Stand Summoning Options costing less Grudge Points, and Grudge Points also being able to be gained when nearby allies are provoked.",
+                "Ripple streamlined, with many useless features folded into Ripple Basics or Sunshield in order to make things more clear.",
+                "Spin streamlined similar to Ripple, folding useless features into Spin Basics and similar staple features gained earlier on."
+              ]
+            }
+          ]
+        },
+        {
+          "content": "Many abilities were changed or tweaked.",
+          "notes": [
+            "All ___ Feature Abilities for Modular Classes were overhauled to reflect the new levels and options available.",
+            "Added Abilities: Adapting Physicals, Agile Stand, Always Prepared, Animal Friend, Astral Projection, Bushcraft Alarms, Combat Analysis, Commune, Condition Negation, Cower, Custom Divination Technique, Dedicated Study, Disaster's Flow, Dismantle, Divination Basics, Divination Feature, Divination Fighting Style, Double-Tap, Encouraging Protection, Familiar Focus, Faster Rituals, Fast Hands, Flexible Body, Flexible Mind, Fortune(ate), Goading Strike, Go Ahead and Take It, Great Throw, Improved Steady Aim, Insight, Just Got Lost, Labwork, Long Reach, Medium, Natural Explorer, Precise Force, Protective Lunge, Quick Learner, Ranger's Scouting, Ranger's Stakeout, Revelation, Ripple Basics, Ruthless Follow-Up, Ruthless Strikes, Prophecy, Scrying, Senselink, Shadow Stepper, Soul Read, Spin Basics, Spiritual Divination (variant rule), Teamworker, Thread Reader, Uncanny Swiftness, Vessel, Warrior's Discipline, Weaken Spirit, Well Educated, Wild's Peace, and You First.",
+            "Changed Abilities: Act Modification, Artisan's Specialty (Chemist, Engineer, Herbalist), Blow for Blow, Bullish Brawn, Chimeric Nature, Conductor Shield, Consul Fighting Style, Damage Minimum, Deep Pass Overdrive, Defensive Ability, Distant Defense, Encouragement Dice, Feat of Power, Healing Ripple, Immense Power, Improved Awareness, Improved Specialty, Improved Survivalist, Improved Rejuvenation, Improved Slippery, Lasting Encouragement (previously Improved Encouragement Dice), Lifeweaver,  Melee Barrage, Mobile Ability, Perfected Standsense (previously Perfected Tremorsense), Programmed Stand, Ranger's Recovery, Reaping Strikes, Rejuvenation, Scholar Fighting Style, Scholarly Combatant, Self-Acclimation, Siege Combat, Signature Move, Silent Movement, Stand Leap, Sunshield, Survivalist, Undead Nature, and Warrior Fighting Style.",
+            "Removed Abilities: Act 0, Artisan's Specialty (Fortune Teller specifically), Healing Hands, Liquid Solidification, Spherical Spin, Slowed Aging, Toxin Expulsion, Stand Pickpocketing."
+          ]
+        },
+        {
+          "content": "Several Feats added, and many existing feats changed.",
+          "notes": [
+            {
+              "content": "New Feats:",
+              "notes": [
+                "Abridged Feats: A list of simple and easy feats for those using Abridged Classes.",
+                "Agility Feats: A list of feats that allow for buffs to the Dodge Action.",
+                "Aura of Clarity: Gives bonuses to self and allies against mental saves and certain conditions.",
+                "Dabbler: Allows characters to take a Class Feature from a Class they don't have.",
+                "Damage Type Feats: A list of feats that enhance a Damage Type.",
+                "Hyperspecialization: Allows for something to have Proficiency beyond Mastery.",
+                "Pacifist: Gives quicker actions in combat, in exchange for not being able to fight properly unless provoked.",
+                "Smite: Charisma-based additional damage, deals additional if an ally was attacked recently.",
+                "Stand Feat: A list of feats that modify one’s Stand."
+              ]
+            },
+            "Changed Feats: Aura of Awareness, Brutality, Burst, Class Initiate, Deadly Accuracy, Elementalist, Enhanced Stand Senses, Exemplar, Heart of Lies, Heart of Truth, Oblivious Facade, Shared Stand, Sharp Mind, Specialized Stand Senses, Substand (previously Substand Expert), Tactician, and Two Modes.",
+            "Epic Feats completely revamped, making them more powerful, interesting, and unique."
+          ]
+        },
+        "Some Explosive Weapons had their Ranges made consistent with other explosive weapons: Guided Missile Launcher (600/600), Molotov Cocktail (15/15), and RPG (400/400).",
+        "Stand Arrow (specifically obtaining Requiem) tweaked due to Inspiration changing to Determination and Teamwork."
       ]
     },
     {

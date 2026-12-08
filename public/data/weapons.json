@@ -909,7 +909,7 @@
       "tooltip": "This weapon grants {X} to any Check made to conceal it."
     },
     "Conductive": {
-      "desc": "Energy currents, such as electricity or the Ripple, may run through this weapon without harming the weilder."
+      "desc": "Energy currents, such as electricity or the Ripple, may run through this weapon without harming the wielder."
     },
     "Firearm": {
       "desc": "This weapon makes a loud sound which can be heard up to 0.5km away. It also jams if a Natural 1 is rolled while using it, requiring an Attack to un-jam the weapon before it may be fired again. This weapon's ammunition doesn't function when wet."
@@ -959,7 +959,7 @@
       "desc": "This weapon can be triggered as a Bonus Action from up to 1km away."
     },
     "Return": {
-      "desc": "After throwing this weapopn, you may use your Reaction to catch it, putting it back in your inventory."
+      "desc": "After throwing this weapon, you may use your Reaction to catch it, putting it back in your inventory."
     },
     "Siege": {
       "desc": "This weapon deals double damage to objects."

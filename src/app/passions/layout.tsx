@@ -20,9 +20,15 @@ export default function PassionsLayout({
   return (
     <div className="w-full h-full">
       <PageTitle title="Passions"/>
-      <div className="content text-center mb-4">
-        <h4 className="mb-1"><b><u>The World of JoJo&apos;s</u></b></h4>
-        <p>JoJo&apos;s Bizarre Adventure typically takes place in a modern world filled almost completely with Humans. Passions add variety when building a character.</p>
+      <div className="flex flex-col md:flex-row gap-4 mb-4">
+        <div className="content text-center">
+          <h4 className="mb-1"><b><u>The World of JoJo&apos;s</u></b></h4>
+          <p>JoJo&apos;s Bizarre Adventure typically takes place in a modern world filled almost completely with Humans. Passions add variety when building a character.</p>
+        </div>
+        <div className="content text-center">
+          <h4 className="mb-1"><b><u>Additional Proficiencies</u></b></h4>
+          <p>When gaining Additional Proficiencies from your Passion you may select 1 Skill Proficiency, 2 sets of tools, 3 instruments, or 3 languages. You may also spend two Proficiencies to become Proficient in a weapon Type or Specialization</p>
+        </div>
       </div>
       <div className="flex flex-wrap md:flex-nowrap gap-4">
         <div className="shrink-0 w-full md:w-auto">
