@@ -27,7 +27,7 @@ export default function PassionsLayout({
         </div>
         <div className="content text-center">
           <h4 className="mb-1"><b><u>Additional Proficiencies</u></b></h4>
-          <p>When gaining Additional Proficiencies from your Passion you may select 1 Skill Proficiency, 2 sets of tools, 3 instruments, or 3 languages. You may also spend two Proficiencies to become Proficient in a weapon Type or Specialization</p>
+          <p>When gaining each Additional Proficiency from your Passion you may select 1 Skill Proficiency, 2 sets of tools, 3 instruments, or 3 languages. You may also spend two Proficiencies to become Proficient in a weapon Type or Specialization</p>
         </div>
       </div>
       <div className="flex flex-wrap md:flex-nowrap gap-4">
