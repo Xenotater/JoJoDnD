@@ -18,7 +18,7 @@ export default function SingupModalContent({contentSwitchCallback, closeCallback
 
   return (
     <div className="flex flex-col justify-center text-center my-2 mx-4 gap-4 md:w-[275px]">
-      <ContentHeading as="h2" className="m-0">{t("signup")}</ContentHeading>
+      <ContentHeading as="h2" className="m-0 wrap-anywhere">{t("signup")}</ContentHeading>
       <form className="flex flex-col justify-center gap-4" onSubmit={async (e) => {
         e.preventDefault();
         setMessage("");

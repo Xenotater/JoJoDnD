@@ -63,7 +63,7 @@ export default function SkillsAndSavesBox({data, updateField}: {data: Partial<Ch
             <span>(+{bonusProfs})</span>
           }
         </p>
-        <div className="w-full h-[calc(100%-20px)] border-2 border-l-0 p-[3px] text-[11px] flex gap-1">
+        <div className="w-full h-[calc(100%-20px)] border-2 border-l-0 p-[3px] text-[11px] flex gap-1 text-nowrap">
           <div className="w-1/2 flex flex-col gap-[1px]">
             <label className="flex justify-between items-end">
               <div className="flex gap-[2px]">

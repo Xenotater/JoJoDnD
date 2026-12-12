@@ -19,19 +19,19 @@ export default function StandardPage2({data, updateField}: {data: Partial<Charac
 
   useEffect(() => {
     setStats({
-      Power: parseInt(data[`Sstr-score`] ?? "0"),
-      Speed: parseInt(data[`Swis-score`] ?? "0"),
-      Range: parseInt(data[`Sint-score`] ?? "0"),
-      Durability: parseInt(data[`Scon-score`] ?? "0"),
-      Precision: parseInt(data[`Sdex-score`] ?? "0"),
-      Potential: parseInt(data[`Scha-score`] ?? "0"),
+      [t("power")]: parseInt(data[`Sstr-score`] ?? "0"),
+      [t("speed")]: parseInt(data[`Swis-score`] ?? "0"),
+      [t("range")]: parseInt(data[`Sint-score`] ?? "0"),
+      [t("durability")]: parseInt(data[`Scon-score`] ?? "0"),
+      [t("precision")]: parseInt(data[`Sdex-score`] ?? "0"),
+      [t("potential")]: parseInt(data[`Scha-score`] ?? "0"),
     });
   }, [data, manager.settings.modOnTop]);
 
   return (
     <div className="w-[8.5in] h-[11in] border-2 bg-white p-[32px]">
       <div className="flex justify-center items-end border-b-2 mb-[16px]">
-        <h2 className="font-[sans-serif] m-0 text-[40px]">{t("page2Title")}</h2>
+        <h2 className="font-[sans-serif] m-0 text-[40px] text-nowrap">{t("page2Title")}</h2>
       </div>
       <div className="w-full grid grid-cols-12 gap-x-[24px] gap-y-2">
         <InputWrapper label={t("name")} className="col-span-6 min-w-0">

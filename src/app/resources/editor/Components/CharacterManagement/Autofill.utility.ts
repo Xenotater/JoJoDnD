@@ -323,7 +323,7 @@ function convertMult(mult?: string) {
 
 //update hit dice based on level and class
 function updateHitDice(char: Character, level: number, cls: string) {
-  const classMap = {pow: 12, rng: 8, rmt: 10, abl: 6, enh: 10, rev: 10, ind: 10, hive: 8, act: 8, rip: 10, spin: 8, art: 6, ass: 8, con: 8, heav: 12, ran: 8, sch: 6, war: 10, multi: NaN};
+  const classMap = {pow: 12, rng: 8, rmt: 10, abl: 6, enh: 10, rev: 10, ind: 10, hive: 8, act: 8, div: 6, rip: 10, spin: 8, art: 6, ass: 8, con: 8, heav: 12, ran: 8, sch: 6, war: 10, multi: NaN};
   const die = classMap[cls as keyof typeof classMap];
   if (isNaN(die))
     return;

@@ -241,6 +241,7 @@ export const characterClassMap: Record<string, string> = {
   ind: "Independent",
   hive: "Hive",
   act: "Act",
+  div: "Divination",
   rip: "Ripple",
   spin: "Spin",
   art: "Artisan",

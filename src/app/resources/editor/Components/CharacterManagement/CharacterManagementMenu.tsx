@@ -42,13 +42,13 @@ export default function CharacterManagementMenu({data, updateCallback}: {data: C
       {open &&
         <Modal closeCallback={() => setOpen(false)}>
           <div className="absolute right-1 top-1 border-2 rounded-md bg-jj-mpurple-1 pt-1 pb-1 z-1 text-base leading-5">
-            <a onClick={() => manager.rename(data)} className="cursor-pointer underline ml-2 mr-2 pr-4 hover:text-gray-800">Rename</a>
+            <a onClick={() => manager.rename(data)} className="cursor-pointer underline ml-2 mr-2 pr-4 hover:text-gray-800">{t("renameBtn")}</a>
             <Divider className="mt-1 mb-1"/>
-            <a onClick={() => manager.move(data)} className="cursor-pointer underline ml-2 mr-2 pr-4 hover:text-gray-800">Move</a>
+            <a onClick={() => manager.move(data)} className="cursor-pointer underline ml-2 mr-2 pr-4 hover:text-gray-800">{t("moveBtn")}</a>
             <Divider className="mt-1 mb-1"/>
-            <a onClick={handleDuplicate} className="cursor-pointer underline ml-2 mr-2 pr-4 hover:text-gray-800">Duplicate</a>
+            <a onClick={handleDuplicate} className="cursor-pointer underline ml-2 mr-2 pr-4 hover:text-gray-800">{t("duplicateBtn")}</a>
             <Divider className="mt-1 mb-1"/>
-            <a onClick={() => manager.delete(data)} className="cursor-pointer underline ml-2 mr-2 pr-4 text-red-800 hover:text-gray-700">Delete</a>
+            <a onClick={() => manager.delete(data)} className="cursor-pointer underline ml-2 mr-2 pr-4 text-red-800 hover:text-gray-700">{t("delete")}</a>
           </div>
         </Modal>
       }

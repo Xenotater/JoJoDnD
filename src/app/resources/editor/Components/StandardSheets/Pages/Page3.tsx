@@ -17,7 +17,7 @@ export default function StandardPage3({data, updateField}: {data: Partial<Charac
   return (
     <div className="w-[8.5in] h-[11in] border-2 bg-white p-[32px]">
       <div className="flex justify-center items-end border-b-2 mb-[16px]">
-        <h2 className="font-[sans-serif] m-0 text-[40px]">{t("page3Title")}</h2>
+        <h2 className="font-[sans-serif] m-0 text-[40px] text-nowrap">{t("page3Title")}</h2>
       </div>
       <div className="w-full grid grid-cols-12 gap-x-[24px] gap-y-2">
         <div className="col-span-6 row-span-3 min-w-0">

@@ -133,9 +133,9 @@ export default function EditorMenu() {
               <div className="flex w-full flex-col items-center text-white">
                 <label className="text-lg">{t("ui.stats")}</label>
                 <div className="flex w-full justify-between items-center">
-                  <span className="text-lg text-wrap w-[33%] text-center leading-none">{t("ui.score")}</span>
+                  <span className="text-lg text-wrap wrap-anywhere w-[33%] text-center leading-none">{t("ui.score")}</span>
                   <ToggleSwitch value={manager.settings.modOnTop} width={50} borderColor="black" onColor="mediumpurple" offColor="mediumpurple" callback={() => manager.updateSetting("modOnTop", !manager.settings.modOnTop)} />
-                  <span className="text-lg text-wrap w-[33%] text-center leading-none">{t("ui.mod")}</span>
+                  <span className="text-lg text-wrap wrap-anywhere w-[33%] text-center leading-none">{t("ui.mod")}</span>
                 </div>
               </div>
               <Divider className="border-white mb-2 mt-2" />

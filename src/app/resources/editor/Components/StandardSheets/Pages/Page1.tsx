@@ -34,7 +34,7 @@ export default function StandardPage1({data, updateField}: {data: Partial<Charac
     <div className="w-[8.5in] h-[11in] border-2 bg-white p-[32px]">
       <div className="flex justify-between items-end border-b-2 mb-[16px]">
         <Image className="mb-2" src="/images/logo/icon.webp" loading="eager" alt="icon" width={144} height={60} />
-        <h2 className="font-[sans-serif] m-0 text-[40px]">{t("page1Title")}</h2>
+        <h2 className="font-[sans-serif] m-0 text-[40px] text-right">{t("page1Title")}</h2>
       </div>
       <div className="w-full grid grid-cols-12 gap-x-[24px] gap-y-2">
         <InputWrapper label={t("name")} className="col-span-6 min-w-0">
@@ -83,11 +83,11 @@ export default function StandardPage1({data, updateField}: {data: Partial<Charac
           <div className={`${styles.bigInput} flex p-0`}>
             <div className="border-r flex flex-col justify-between w-1/2 h-full">
               <ScalingInput className="border-0 bg-white w-full h-[36px] text-center flex items-center justify-center" fontmax={24} value={data.won} onBlur={(e) => updateField("won", e.target.value)} />
-              <span className="text-xs">Won</span>
+              <span className="text-xs">{t("won")}</span>
             </div>
             <div className="border-l flex flex-col justify-between w-1/2 h-full">
               <ScalingInput className="border-0 bg-white w-full h-[36px] text-center flex items-center justify-center" fontmax={24} value={data.lost} onBlur={(e) => updateField("lost", e.target.value)} />
-              <span className="text-xs">Lost</span>
+              <span className="text-xs">{t("lost")}</span>
             </div>
           </div>
         </InputWrapper>
