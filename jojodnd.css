@@ -39,6 +39,7 @@ body {
     border-bottom: 2px solid white;
     text-align: center;
     position: fixed;
+    top: 28px;
     width: 100%;
     margin-bottom: 88px;
     z-index: 100;
@@ -394,7 +395,7 @@ h1, h2, h3, th, .th {
 }
 
 #filler {
-    height: 88px;
+    height: calc(88px + 28px);
 }
 
 .thead {
@@ -512,4 +513,17 @@ input:checked + .slider.horizontal:before {
 
 .para {
     margin-bottom: 16px;
+}
+
+.alertBanner {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: lightsalmon;
+    text-align: center;
+    padding: 2px;
+}
+
+.alertBanner p {
+    margin: 0;
 }

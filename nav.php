@@ -15,6 +15,9 @@ if ($_POST["action"] != "nav") {
 </head>
 
 <body>
+    <div class="alertBanner">
+        <p>We're currently working to update the site, some features may be disabled during this process.</p>
+    </div>
     <!-- navbar icons modified from https://freeicons.io/ -->
     <!-- expandable navbar code modified from https://www.w3schools.com/bootstrap4/bootstrap_navbar.asp -->
     <nav class="navbar navbar-expand-custom">
