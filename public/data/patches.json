@@ -4,7 +4,7 @@
       "version": "2.0.0",
       "type": "website",
       "title": "The Rewrite",
-      "date": "2026-12-31",
+      "date": "2026-12-13",
       "notes": [
         {
           "content": "Completely rewrote the entire site from scratch using a new framework",
@@ -42,7 +42,7 @@
       "version": "1.14.0",
       "type": "system",
       "title": "The Big Bad Update",
-      "date": "2026-12-31",
+      "date": "2026-12-13",
       "notes": [
         {
           "content": "Many smaller rules have been changed for better game balance and to encourage creative play!",
