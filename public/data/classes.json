@@ -4412,7 +4412,7 @@
           "desc": "Warriors are those who have studied combat, focusing on technique and repetition to be equally disciplined and deadly. Warriors, while incredibly reliable and effective in combat, tend to lack much usefulness outside of tense situations or the battlefield.",
           "notes": ["When receiving a \"Stat Bonus\" on Level-Up, you gain that bonus to one of your Ability Scores alongside your typical Ability Score Improvement"],
           "hDice": "1d10",
-          "theme": "basic",
+          "theme": "gray",
           "levels": [
             {
               "abilities": ["Damage Minimum", "Supernatural Item (Variant Rule)"],

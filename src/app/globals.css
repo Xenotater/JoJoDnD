@@ -20,6 +20,7 @@ body {
   color: black;
   background: var(--background);
   font-family: var(--font-kameron), 'Times New Roman', Times, serif;
+  font-kerning: none;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -39,6 +40,7 @@ body {
 }
 .font-kameron {
   font-family: var(--font-kameron), 'Times New Roman', Times, serif !important;
+  font-kerning: none;
 }
 
 .contentWrapper {
