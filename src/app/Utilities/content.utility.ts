@@ -121,7 +121,10 @@ export function getFamiliarData(item: string) {
 export function getPatches() {
   return patches.map((p) => ({
       ...p,
-      date: new Date(p.date),
+      date: (() => {
+        const [year, month, day] = p.date.split('-').map(Number);
+        return new Date(year, month - 1, day);
+      })(),
       notes: p.notes,
     } as PatchNote));
 }
