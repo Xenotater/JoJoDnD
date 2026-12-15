@@ -16,6 +16,7 @@ import GenericContentComponent from "./GenericContentComponent";
 import { BsSearch } from "react-icons/bs";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { RulesTabData } from "@/app/Models/Rules.model";
 
 export interface SearchResult {
   name: string;
@@ -36,7 +37,7 @@ export default function ContentSearch({className}: {className?: string}) {
   const [allContent] = useState(() => {
     const contentList: SearchResult[] = [];
 
-    tabs.forEach((tab) => {
+    (tabs as RulesTabData[]).forEach((tab) => {
       contentList.push({
         name: tab.title,
         page: "Rules",
@@ -55,7 +56,7 @@ export default function ContentSearch({className}: {className?: string}) {
           Object.entries(section.extraSearches).forEach(([target, searchTerms]) => {
             const existing = contentList.find((c) => c.name.toLowerCase() === target.toLowerCase() && c.page === "Rules");
             if (existing)
-              existing.extraTerms = [...(existing.extraTerms || []), ...searchTerms];
+              existing.extraTerms = [...(existing.extraTerms || []), ...searchTerms!];
             else
               contentList.push({
                 name: target,
