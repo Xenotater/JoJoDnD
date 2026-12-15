@@ -58,6 +58,8 @@ async function fixOldData(data: CharacterData) {
 export async function doSaveCharacterData(data: Character) {
   const session = await getServerSession(authOptions);
   if (!session?.user?.name) return null;
+  if (!data.data.class)
+    data.data.class = "pow";
   const existing = data.id != -1 ? await getCharacter(data.id) : null;
   if (existing && existing.username != session.user.name) return null;
   if (existing) {

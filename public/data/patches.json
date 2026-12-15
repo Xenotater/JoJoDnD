@@ -10,6 +10,7 @@
           "notes": [
             "Fixed some stability issues that became evident during and after the release process, including an important package update and some database settings.",
             "Fixed the previous PDF versions list being non-functional due to a late change that wasn't tested enough.",
+            "Fixed a few weird isses in the character sheet editor.",
             "The font we're using had some weird kerning that caused certain capital letters to appear not to have a space before them when there was, this custom kerning has been disabled.",
             "Improved the mobile layout for the ____ Feature Abilities."
           ]
