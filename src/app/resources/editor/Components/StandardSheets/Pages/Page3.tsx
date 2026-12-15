@@ -45,7 +45,7 @@ export default function StandardPage3({data, updateField}: {data: Partial<Charac
           </div>
           <div className="w-1/2">
             <p className="text-sm text-center">{t("flaw")}</p>
-            <Textarea className={`${styles.bigInput} border-l-0 h-[100px] text-xs text-left leading-3 p-1 resize-none`} value={data.ideals} onBlur={(e) => updateField("ideals", e.target.value)} />
+            <Textarea className={`${styles.bigInput} border-l-0 h-[100px] text-xs text-left leading-3 p-1 resize-none`} value={data.flaws} onBlur={(e) => updateField("flaws", e.target.value)} />
           </div>
         </div>
         <InputWrapper label={t("weight")} className="col-span-2 row-span-2 min-w-0">

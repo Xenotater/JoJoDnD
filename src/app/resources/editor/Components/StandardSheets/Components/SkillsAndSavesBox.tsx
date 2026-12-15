@@ -157,7 +157,7 @@ export default function SkillsAndSavesBox({data, updateField}: {data: Partial<Ch
             </label>
             <label className="flex justify-between items-end">
               <div className="flex gap-[2px]">
-                <ProficiencySelect name="pres" value={data.perf} onChange={(e) => updateField("ani", e.target.value)}/>
+                <ProficiencySelect name="pres" value={data.perf} onChange={(e) => updateField("perf", e.target.value)}/>
                 <Input className="border-0 self-end mb-[1px] border-black border-b-1 bg-white w-[20px] h-[12px] p-0 text-center" value={data["perf-bonus"]} onBlur={(e) => updateField("perf-bonus", e.target.value)}/>
               </div>
               <p className="text-left w-1/2">{t("presence")}  <small>{t("skillStats.cha")}</small></p>

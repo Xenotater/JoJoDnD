@@ -159,11 +159,11 @@ function updateScore(char: Character, stat: string, diff: number) {
 //propagate score changes to stand using mults
 function updateStandScore(char: Character, stat: string, diff: number) {
   const characterClasses: Record<string, string> = {pow: "Power-Type", rng: "Ranged-Type", rmt: "Remote-Type", abl: "Ability-Type", enh: "Enhancement-Type", rev: "Revenge-Type", ind: "Independent-Type", hive: "Hive-Type", act: "Act-Type", rip: "Ripple", spin: "Spin", art: "Artisan", ass: "Assassin", con: "Consul", heav: "Heavyweight", ran: "Ranger", sch: "Scholar", war: "Warrior", multi: "Other/Multiple"};
-  const mults = (getClassData(characterClasses[char.data.class]))?.mults;
+  const mults = (getClassData(characterClasses[char.data.class ?? "pow"]))?.mults;
   const statIndex = ["Sstr", "Sdex", "Scon", "Sint", "Swis", "Scha"].indexOf(stat);
   if (!mults)
     return;
-  const currentScore = parseInt(char.data[`${stat}-score` as DataField] as string) ?? 0;
+  const currentScore = parseInt(char.data[`${stat}-score` as DataField] as string) || 0;
   updateDataField(char, `${stat}-score` as DataField, currentScore + diff * mults[statIndex]);
   updateMod(char, stat);
 }
