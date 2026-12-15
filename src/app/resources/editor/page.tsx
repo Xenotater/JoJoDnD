@@ -10,9 +10,9 @@ export default async function CharacterEditorPage() {
 
   return (
     <div className="w-full h-full mb-4 flex relative">
-      <div className="w-full">
+      <div className="w-full h-full">
         <PageTitle title={t("title")}/>
-        <div className="content relative h-full">
+        <div className="content relative h-full mb-4">
           <div className="w-full flex flex-col md:flex-row gap-2 md:gap-4 mb-4 md:items-center">
             <CharacterManagementContextProvider bucketUrl={bucketURL}>
               <EditorClient/>

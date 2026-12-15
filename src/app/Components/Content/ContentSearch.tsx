@@ -21,6 +21,8 @@ export interface SearchResult {
   name: string;
   page: string;
   link: string;
+  extraTerms?: string[];
+  selectedTerm?: string;
 }
 
 //TODO: Allow keyboard navigation through search results
@@ -49,6 +51,20 @@ export default function ContentSearch({className}: {className?: string}) {
             link: `/rules/${tab.title}/#${item.subheading.replaceAll(/[^A-z]/g, "")}`
           });
         });
+        if ("extraSearches" in section && section.extraSearches) {
+          Object.entries(section.extraSearches).forEach(([target, searchTerms]) => {
+            const existing = contentList.find((c) => c.name.toLowerCase() === target.toLowerCase() && c.page === "Rules");
+            if (existing)
+              existing.extraTerms = [...(existing.extraTerms || []), ...searchTerms];
+            else
+              contentList.push({
+                name: target,
+                extraTerms: searchTerms,
+                page: `Rules`,
+                link: `/rules/${tab.title}/#${target.replaceAll(/[^A-z]/g, "")}`
+              });
+          });
+        }
       });
     });
 
@@ -182,9 +198,14 @@ export default function ContentSearch({className}: {className?: string}) {
   const getResults = () => {
     setResults([]);
     if (!search) return;
-    const result = [...allContent].filter((item) => {
+    const result = [...allContent].flatMap((item) => {
       const pattern = new RegExp(`.*${search.toLowerCase()}.*`, "g");
-      return  pattern.test(item.name.toLowerCase()) || pattern.test(item.page.toLowerCase());
+      if (pattern.test(item.name.toLowerCase()) || pattern.test(item.page.toLowerCase()))
+        return item;
+      const matchedTerm = item.extraTerms?.find(t => pattern.test(t.toLowerCase()));
+      if (matchedTerm)
+        return {...item, selectedTerm: matchedTerm}
+      return [];
     });
     setResults(result);
   };
@@ -202,7 +223,7 @@ export default function ContentSearch({className}: {className?: string}) {
             {results.map((r, i) => (
               <Link href={r.link} key={`result-${i}`} tabIndex={0} className="result flex flex-col md:flex-row justify-between md:gap-8 not-first:border-t hover:bg-jj-mpurple-2 focus:bg-jj-mpurple-2 p-0.5"
                   onMouseEnter={() => setSelected(r)} onFocus={() => setSelected(r)} onBlur={() => setSelected(undefined)}>
-                <span className="pl-2">{r.name}</span>
+                <span className="pl-2">{r.name}{r.selectedTerm ? <small className="text-xs text-gray-800">{` (${r.selectedTerm})`}</small> : ""}</span>
                 <span className="text-jj-purple-3 pl-2 md:pl-0 md:pr-2"><i>{r.page}</i></span>
               </Link>
             ))}
