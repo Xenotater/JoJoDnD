@@ -1,6 +1,27 @@
 {
   "patches": [
     {
+      "version": "2.0.1",
+      "type": "website",
+      "date": "2026-12-14",
+      "notes": [
+        {
+          "content": "Corrections for a few issues post-rewrite release",
+          "notes": [
+            "Fixed some stability issues that became evident during and after the release process, including an important package update and some database settings.",
+            "Fixed the previous PDF versions list being non-functional due to a late change that wasn't tested enough.",
+            "The font we're using had some weird kerning that caused certain capital letters to appear not to have a space before them when there was, this custom kerning has been disabled.",
+            "Improved the mobile layout for the ____ Feature Abilities."
+          ]
+        },
+        {
+          "content": "Improved the QoL of the global search, with better granularity for specific terms within the rules.",
+          "notes": ["The first example of how much easier it is now to add and tweak functionality and act on feedback."]
+        },
+        "A few smaller clarifications and improvements to formatting."
+      ]
+    },
+    {
       "version": "2.0.0",
       "type": "website",
       "title": "The Rewrite",

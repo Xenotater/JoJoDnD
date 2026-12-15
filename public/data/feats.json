@@ -1173,7 +1173,7 @@
     {
       "name": "Hyperspecialization",
       "desc": "You are so specialized in this ability that you are a paragon in your field. Even other experts may turn to you for guidance.",
-      "effects": ["When you have Mastery in something, you can take this Feat to add your Proficiency Bonus an additional time to that thing (notated as PBx4, PBx5, etc).", "You can use this Feat to gain levels past Mastery, but must take it additional times to do so for each level."],
+      "effects": ["Choose a single thing (Skill, Save, Weapon, etc) that you already have Mastery in and add your Proficiency Bonus an additional time to that thing (notated as PBx4, PBx5, etc).", "You can use this Feat to gain levels past Mastery, but must take it additional times to do so for each level."],
       "tags": ["Passive", "Stat Change", "Stackable"]
     },
     {

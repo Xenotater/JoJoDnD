@@ -41,6 +41,13 @@
         },
         {
           "heading": "Ability Scores",
+          "extraSearches": 
+          {
+            "Physical Stats": ["Strength", "Dexterity", "Constitution", "Str", "Dex", "Con"],
+            "Mental Stats": ["Intelligence", "Wisdom", "Charisma", "Int", "Wis", "Cha"],
+            "Stand Ability Scores and Modifiers": ["Power", "Precision", "Durability", "Range", "Speed", "Stand Energy", "Pow", "Pre", "Dur", "Rng", "Spd", "SE"],
+            "Proficiency Bonus and Levels of Proficiency": ["PB", "Proficiency", "Expertise", "Mastery"]
+          },
           "items": [
             {
               "subheading": "Ability Scores",
@@ -49,11 +56,11 @@
                 "For most Humans, the lowest an Ability Score can naturally be is 6, and the maximum is 20. However, there are ways to increase a Score further through means such as <preview href='/abilities/Undead%20Nature'>Undeath</preview>, <preview href='/classes/Ripple'>The Ripple</preview>, and the <preview href='/feats/Superhuman'>Superhuman</preview> Feat."
               ],
               "compactDetails": [
-                "<u><b>Physical Stats</b></u>",
+                "<u id='PhysicalStats'><b>Physical Stats</b></u>",
                 "<b>Strength (Str):</b> A measure of your ability to lift, move, or perform other feats of physical might. A character with high Strength can lift large rocks, throw a ball a great distance, and have an easier time dealing with effects that would restrict their movement.",
                 "<b>Dexterity (Dex):</b> A measure of your ability to dodge, move swiftly, sneak, balance, and perform delicate tasks. A character with high Dexterity can sneak effectively, walk on a tightrope, pickpocket, and have an easier time dealing with effects that would deal damage in an area like explosives.",
                 "<b>Constitution (Con):</b> A measure of your ability to take hits, shrug off harmful toxins, and exert yourself for long periods. A character with high Constitution can take more damage before going down, run for many kilometers with ease, survive more easily in extreme climates, and have an easier time dealing with toxins and effects that cause decay.",
-                "<br/><u><b>Mental Stats</b></u>",
+                "<br/><u id='MentalStats'><b>Mental Stats</b></u>",
                 "<b>Intelligence (Int):</b> A measure of your ability to recall information, think critically, and deduce information. A character with high Intelligence can recall specific and relevant information, solve a puzzle or mystery, and have an easier time dealing with effects that change their perception or involve illusions or psychic abilities.",
                 "<b>Wisdom (Wis):</b> A measure of your ability to perceive, think creatively, and use practical problem solving skills. A character with high Wisdom can detect someone's movement from several rooms away, think of using a bedsheet as a makeshift rope, track a person or animal, and have an easier time dealing with effects related to someone's willpower.",
                 "<b>Charisma (Cha):</b> A measure of your ability to socially influence others through charm, wit, and a few well-placed words. A character with high Charisma can persuade someone to do them a favor, intimidate someone out of a fight, tell a convincing lie, hold the attention of a group, and have an easier time dealing with effects that would Possess or influence them."
@@ -96,6 +103,10 @@
         },
         {
           "heading": "Skill Checks",
+          "extraSearches": 
+          {
+            "Skill Checks": ["Skill Check", "Check", "Skills", "Skill", "Ability Check", "Ability Checks", "Acrobatics", "Athletics", "Bluff", "Care", "Diplomacy", "Finesse", "Grit", "Intimidate", "Investigation", "Medicine", "Knowledge", "Perception", "Presence", "Science", "Sneak", "Supernatural", "Survival", "Vibe"]
+          },
           "items": [
             {
               "subheading": "Types of Skill Checks",
@@ -186,6 +197,10 @@
         },
         {
           "heading": "Tools",
+          "extraSearches": 
+          {
+            "Types of Tools": ["Artist's Tools", "Blacksmith's Tools", "Chemist's Tools", "Chef's Utensils", "Diviner's Tools", "Engineer's Tools", "Fletcher's Tools", "Gunsmith's Tools", "Herbalism Kits", "Thieves' Tools"]
+          },
           "items": [
             {
               "subheading": "Types of Tools",
@@ -244,6 +259,11 @@
       "sections": [
         {
           "heading": "Character Traits",
+          "extraSearches": 
+          {
+            "Creature Types and Races": ["Beast", "Construct", "Ghost", "Humanoid", "Stand", "Monstrosity", "Plant", "Undead"],
+            "Size": ["Size Category", "Tiny", "Small", "Medium", "Large", "Huge", "Gargantuan"]
+          },
           "items": [
             {
               "subheading": "Passions",
@@ -415,6 +435,9 @@
       "sections": [
         {
           "heading": "Taking your Turn",
+          "extraSearches": {
+            "Parts of the Turn": ["Action", "Bonus Action", "Movement", "Reaction", "Free Action"]
+          },
           "items": [
             {
               "subheading": "When to Take Turns",
@@ -448,6 +471,15 @@
         {
           "heading": "Combat Actions",
           "description": "These actions may be taken by anyone in Combat as one of the specified parts of their Turn.",
+          "extraSearches": {
+            "Action": ["Attack", "Dash", "Disengage", "Dodge", "Help", "Hide", "Revive", "Skill Check"],
+            "Attack": ["Attack", "Grapple/Shove", "Speed Duel", "Taunt", "Extra Bonus Action"],
+            "Bonus Action": ["Dual Wield", "Hasty Skill Check"],
+            "Reaction": ["Identify", "Opportunity Attack"],
+            "Movement": ["Move", "Jump", "Get Up"],
+            "Free Action": ["Talking", "Drop", "Object Interaction"],
+            "Other Actions": ["Hold Turn", "Ready", "Use an Object"]
+          },
           "items": [
             {
               "subheading": "Action",
@@ -521,7 +553,7 @@
               ]
             },
             {
-              "subheading": "Other",
+              "subheading": "Other Actions",
               "details": [
                 "These actions aren't necessarily common parts of your Action Economy and function in unique ways."
               ],
@@ -540,6 +572,11 @@
       "sections": [
         {
           "heading": "Taking Damage",
+          "extraSearches": {
+            "Hit Points": ["HP"],
+            "Temporary Hit Points": ["Temp HP", "THP"],
+            "Damage Types": ["Acid", "Bludgeoning", "Cold", "Fire", "Force", "Lightning", "Necrotic", "Piercing", "Poison", "Psychic", "Radiant", "Slashing", "Thunder"]
+          },
           "items": [
             {
               "subheading": "Hit Points",
@@ -603,6 +640,10 @@
         },
         {
           "heading": "Negative Effects",
+          "extraSearches": {
+            "Saving Throws": ["Strength Saves", "Dexterity Saves", "Constitution Saves", "Intelligence Saves", "Wisdom Saves", "Charisma Saves"],
+            "Conditions": ["Blinded", "Charmed", "Confused", "Deafened", "Decay", "Downed", "Exhausted", "Frightened", "Grappled", "Hypnotized", "Incapacitated", "Invisible", "Overwhelmed", "Petrified", "Poisoned", "Possessed", "Prone", "Restrained", "Staggered", "Stunned", "Taunted"]
+          },
           "items": [
             {
               "subheading": "Saving Throws",
@@ -654,6 +695,9 @@
         },
         {
           "heading": "Recovery",
+          "extraSearches": {
+            "Resting": ["Short Rests", "Long Rests"]
+          },
           "items": [
             {
               "subheading": "Resting",
@@ -678,6 +722,9 @@
       "sections": [
         {
           "heading": "Attacking",
+          "extraSearches": {
+            "Armor Class": ["AC", "Stand AC", "SAC", "Head AC", "HAC"]
+          },
           "items": [
             {
               "subheading": "Armor Class",
@@ -752,6 +799,9 @@
         },
         {
           "heading": "Positioning and Measurement",
+          "extraSearches": {
+            "Area of Effect Shapes": ["Cone", "Cube", "Cylinder", "Line", "Sphere"]
+          },
           "items": [
             {
               "subheading": "Flanking",
@@ -790,6 +840,10 @@
       "sections": [
         {
           "heading": "Rules for Mounts and Vehicles",
+          "extraSearches": {
+            "Example Mount Stats and Actions": ["Training", "Trampling", "Camel", "Donkey", "Elephant", "Horse", "Mule", "Ox"],
+            "Example Vehicle Stats and Actions": ["Hitching", "Ramming", "Skateboard", "Bicycle", "Dog-Pulled Sled", "Chariot", "Dirtbike", "Motorcycle", "ATV", "Compact Car", "Sports Car", "Large Car", "Truck", "SUV", "Semi-Truck", "Oar-Propelled Boat", "Motorboat", "Sailboat", "Small Plane", "Propeller Plane", "Helicopter"]
+          },
           "items": [
             {
               "subheading": "Definition of Mounts and Vehicles",
@@ -804,7 +858,7 @@
               ]
             },
             {
-              "subheading": "Movement",
+              "subheading": "Mount/Vehicle Movement",
               "details": [
                 "Mounts and Vehicles are not able to move as gracefully as creatures on their own. Because of this, their Movement is split into Chunks. Each Movement Chunk can be used to travel that amount of meters in a straight line. You do not have to travel the full distance for each Chunk, but if you stop early or change direction the rest of the Movement for that Chunk is wasted. For example, if you had a 5 meter Chunk, you could move anywhere between 1-5 meters in a single direction before using another Chunk to change direction.",
                 "You and your Mount/Vehicle share a Movement Speed. When you are Mounted/Riding, you can use its Movement Speed in place of your own. Because you have the same Movement Speed, any Movement you spend applies to Movement for the Mount/Vehicle for that Turn, and vice versa. For example, if you had 10 meters of Movement and spent 5m of it to mount a motorcycle, you could only use Half of the motorcycle's Movement Chunks (rounding down) that turn."
@@ -854,6 +908,9 @@
       "sections": [
         {
           "heading": "Environmental Effects",
+          "extraSearches": {
+            "Light and Darkness": ["Bright Light", "Dim Light", "Darkness", "Obscured Space"]
+          },
           "items": [
             {
               "subheading": "Difficult Terrain",
@@ -896,6 +953,9 @@
         },
         {
           "heading": "Interacting with the World",
+          "extraSearches": {
+            "Movement Options": ["Walking", "Burrowing", "Climbing", "Flying", "Swimming"]
+          },
           "items": [
             {
               "subheading": "Occupying Space",

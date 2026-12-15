@@ -17,7 +17,7 @@ export default function RulesContent({data}: {data: RulesTabData | undefined}) {
               <div key={item.subheading + i}>
                 <h4 id={item.subheading.replaceAll(/[^A-z]/g, "")} className="underline mt-2"><b>{item.subheading}</b></h4>
                 {item.details.map((detail, i) => (
-                  <HTMLInclusiveText as="p" className="indent-4" key={item.subheading + "-detail-" + i} text={detail}/>
+                  <HTMLInclusiveText as="div" className="indent-4" key={item.subheading + "-detail-" + i} text={detail}/>
                 ))}
                 {item.compactDetails && 
                   <div className="mt-2">
